@@ -82,3 +82,89 @@ La justice est un concept à la fois moral, social et juridique, qui revêt plus
 -   **Égalité / Identité :** La justice requiert-elle de traiter les gens de manière égale (en respectant leurs différences) ou de manière identique (en niant leurs différences) ?
 -   **Principe / Conséquence :** Une action est-elle juste en principe (parce qu'elle respecte une règle) ou en fonction de ses conséquences (parce qu'elle maximise le bien-être) ?
 -   **Origine / Fondement :** Quelle est l'origine du sentiment de justice (la pitié, la société) et quel est le fondement du droit (la raison, le contrat) ?
+
+---
+
+### <u>5. Approfondissement ENS</u>
+
+#### **5.1. Aristote, Éthique à Nicomaque, livre V : la justice comme vertu totale et ses espèces**
+
+La localisation est vérifiable : *Éthique à Nicomaque*, livre V (1130a-1138a). Trois niveaux :
+
+1. **La justice au sens général** (V, 1-2, 1129b) : la justice est la vertu *complète* à l'égard d'autrui — « la justice est la seule des vertus qui semble être le bien d'autrui, parce qu'elle est relative à autrui ». Elle n'est pas une vertu *parmi* d'autres mais la totalité de la vertu *en tant qu'elle concerne autrui*. Son contraire n'est pas un excès ou un défaut (elle n'est pas une *mésotès* au sens ordinaire) mais l'injustice comme prise de plus que sa part.
+2. **La justice particulière** se divise en deux espèces (V, 2-4, 1130b-1132b) :
+   - **Distributive** : répartition des honneurs, richesses et autres biens divisibles entre les membres de la communauté. Elle suit l'**égalité géométrique** (proportionnelle) : le rapport entre les parts doit égaler le rapport entre les mérites. Elle suppose un critère du mérite, qui varie selon les régimes (liberté dans la démocratie, richesse dans l'oligarchie, noblesse dans l'aristocratie — V, 3, 1131a).
+   - **Corrective** (ou commutative) : elle intervient dans les transactions privées et répare les torts. Elle suit l'**égalité arithmétique** : le juge ne considère pas le mérite des parties mais seulement la perte et le gain, et rétablit l'égalité du milieu (le juge qui condamne un vol de 10 drachmes rend 10 drachmes, que le voleur soit riche ou pauvre).
+3. **La justice comme réciprocité** (V, 5, 1132b-1133b) : Aristote discute la définition pythagoricienne du juste (« souffrir ce qu'on a fait à autrui ») et la corrige : la réciprocité juste n'est pas la simple représaille mais la proportion dans l'échange — c'est le fondement de la justice commerciale et de la monnaie comme mesure conventionnelle.
+
+**L'équité (*epieikeia*)** : V, 10 (1137a-b). L'équité n'est pas une justice différente mais un **correctif de la loi là où la loi fait défaut en raison de sa généralité**. Argument : la loi est nécessairement universelle, mais les cas particuliers ne se laissent pas réduire à la règle ; le législateur a légiféré *pour l'ensemble des cas*, l'équitable corrige « comme le plomb des règles des Lesbiens » (la règle souple qui épouse la pierre). Conséquence : l'équitable est juste, *supérieur même au juste légal*, mais non supérieur au juste en soi. C'est la distinction canonique entre **égalité** (application de la règle) et **équité** (correction de la règle au cas particulier) — ne pas confondre avec l'usage rawlsien de « justice as fairness » (voir 5.2).
+
+**Justice naturelle et justice légale** (V, 7, 1134b) : Aristote admet une part de justice « naturelle » (ayant partout la même force) et une part « légale » (conventionnelle), mais avec une subtilité : même le naturel est *variable* chez nous comme la mesure des corps change selon les lieux. Le droit naturel aristotélicien n'est donc pas un code immuable — nuance importante contre une lecture simpliste de l'opposition nature/convention.
+
+#### **5.2. Rawls, A Theory of Justice (1971) : la justice comme équité**
+
+Localisation vérifiable : *A Theory of Justice*, Harvard University Press, 1971 ; trad. fr. *Théorie de la justice*, Seuil, 1987.
+
+- **La position originelle** (§ 24) : situation hypothétique où des parties libres et rationnelles choisissent les principes de justice des institutions de base de la société. Ce n'est pas un contrat historique mais un **dispositif de représentation** : il modélise ce que des citoyens libres et égaux choisiraient en conditions équitables.
+- **Le voile d'ignorance** : les parties ignorent leur place dans la société, leur classe, leur fortune, leurs talents, leur conception du bien, la génération à laquelle elles appartiennent. Elles savent seulement : la psychologie et la sociologie humaines, le fait du pluralisme des conceptions du bien, et les circonstances de la justice (rareté modérée). Fonction : neutraliser les biais qui rendraient les principes l'expression d'un intérêt particulier. Voir [[Concepts/Voile d'ignorance|Voile d'ignorance]].
+- **Les deux principes** (§ 11) :
+  1. Chaque personne a un droit égal au système le plus étendu de libertés de base égales pour tous, compatible avec le même système pour tous.
+  2. Les inégalités sociales et économiques doivent satisfaire deux conditions : (a) attachées à des positions et fonctions ouvertes à tous selon la **juste égalité des chances** ; (b) au **plus grand bénéfice des membres les moins avantagés** (principe de différence).
+- **Priorité lexicographique** : le premier principe a priorité sur le second, et la juste égalité des chances sur le principe de différence. On ne peut donc pas *acheter* des libertés de base par des gains matériels — c'est ce qui distingue Rawls de tout utilitarisme.
+- **L'équilibre réfléchi** (§ 4) : méthode de justification — ajustement mutuel entre nos jugements intuitifs et les principes, sans privilège absolu ni pour l'intuition ni pour la théorie.
+
+#### **5.3. Rawls contre l'utilitarisme**
+
+Rawls construit sa théorie *contre* l'utilitarisme classique (Bentham, puis Mill dans *Utilitarianism*, 1861). Trois arguments :
+
+1. **La séparabilité des personnes** : l'utilitarisme agrège les satisfactions dans une somme unique et ne reconnaît pas « la distinction entre les personnes » (§ 5). Il peut donc justifier de sacrifier certains au bien-être de la majorité — ce que la position originelle exclut, car sous le voile d'ignorance personne n'accepterait d'être la victime possible de l'agrégation.
+2. **Téléologie vs déontologie** : l'utilitarisme définit le bien (le bonheur agrégé) indépendamment du juste, puis ordonne le juste au bien. Rawls inverse : le juste a priorité, le bien est choisi *sous* contrainte des principes de justice.
+3. **Conséquence** : pour l'utilitarisme, la justice est une vertu *dérivée* (utile en général, sacrifiable en cas particulier) ; pour Rawls, la justice est la *première vertu des institutions sociales* (§ 1) — les vérités et la liberté ne se négocient pas au nom du bien-être agrégé.
+
+**Objection à Rawls** (voir 5.4) : le principe de différence lui-même agrège — il maximise le sort des plus défavorisés sans exiger d'améliorer *chacun*.
+
+#### **5.4. Nozick : la critique libérale (Entitlement Theory)**
+
+Robert Nozick, *Anarchy, State, and Utopia* (1974), ch. 7 (« Distributive Justice »). La théorie du titre (entitlement theory) repose sur trois principes :
+1. **Justice dans l'acquisition** : appropriation originelle légitime si elle respecte la « clause lockéenne » (approprier sans aggraver la situation d'autrui).
+2. **Justice dans le transfert** : tout échange volontaire est juste.
+3. **Redressement** (rectification) : réparation des acquisitions ou transferts injustes passés.
+
+**Argument central contre Rawls :** la distinction entre principes **historiques** (la justice d'une distribution dépend de *comment* elle s'est produite) et principes à **motif** (*patterned*) ou de **fin** (*end-state*) — la distribution rawlsienne est à motif (« à chacun selon la différence »). L'exemple de Wilt Chamberlain : si la distribution D1 est juste et que des millions de spectateurs versent volontairement 25 cents pour voir jouer Chamberlain, la distribution D2 (Chamberlain enrichi) est juste *sans* correspondre au motif — donc toute redistribution pour restaurer le motif viole les droits. Corollaires : l'État minimal seul est légitime ; toute redistribution au-delà est une violation des droits ; imposer le travail d'autrui (par l'impôt sur le revenu) s'apparente à un travail forcé. Contre le principe de différence : traiter les talents comme un « bien commun » revient à traiter les personnes comme des moyens.
+
+**Réplique possible :** les « transferts volontaires » s'inscrivent dans des structures de pouvoir qui rendent le consentement formel inégal — l'argument historique de Nozick suppose un état initial juste dont l'existence est douteuse (et Nozick lui-même admet que la rectification est indéterminée).
+
+#### **5.5. Walzer : les sphères de justice (mention)**
+
+Michael Walzer, *Spheres of Justice* (1983) : il n'existe pas de bien unique de la justice (ni le bien-être utilitariste, ni les droits nozickiens). Les biens sociaux (sécurité, argent, office, éducation, reconnaissance) ont chacun leur **signification sociale** et donc leur **critère distributif propre** : l'argent se distribue par le marché, l'office par la qualification, l'amour par la affection. L'injustice n'est pas l'inégalité mais la **tyrannie** : le passage d'un bien à l'autre (acheter l'office, acheter le pardon) — d'où l'**égalité complexe** : l'inégalité dans une sphère est acceptable si elle ne se convertit pas en domination dans les autres. Walzer s'oppose ainsi à la fois à Rawls (un principe unique) et à Nozick (une seule sphère, le marché).
+
+#### **5.6. Justice procédurale vs justice substantielle**
+
+Distinction transversale :
+- **Substantielle** : la justice d'un résultat est jugée par des critères indépendants de la procédure qui l'a produite (mérite, besoin, égalité).
+- **Procédurale** : la justice dépend de la procédure elle-même. Rawls distingue (TJ, § 28) trois cas : procédure **parfaite** (il existe un critère indépendant et une procédure qui le réalise à coup sûr — ex. le partage du gâteau : couper en deux et choisir), procédure **imparfaite** (critère indépendant mais procédure faillible — le procès pénal : la vérité est le critère, le procès peut condamner un innocent), procédure **pure** (aucun critère indépendant — le pari équitable : le résultat est juste *parce que* la procédure l'a produit).
+
+**Enjeu** : la justice libérale moderne est largement procédurale (élections, marchés, procès équitables) ; la critique marxiste et la critique nozickienne se rejoignent pour dire qu'une procédure équitable peut produire des résultats injustes — mais pour des raisons opposées (Marx : la procédure masque l'exploitation ; Nozick : le résultat juste est celui que la procédure a produit, même inégal).
+
+#### **5.7. Antigone : droit naturel et droit positif**
+
+Tragédie de **Sophocle**, *Antigone* (représentée vers 441 av. J.-C.). Face à Créon, qui a interdit d'ensevelir Polynice au nom de la loi de la cité, Antigone invoque les « lois non écrites et infaillibles des dieux » (v. 450-455 ; numérotation variable selon les éditions). Le conflit n'est pas entre le juste et l'injuste mais entre **deux légitimités** : la loi positive (édictée, datée, révocable) et le droit divin-familial (non écrit, éternel).
+
+**Précision importante (niveau de discours) :** Antigone n'est pas une théoricienne du droit naturel ; c'est un personnage tragique. L'interprétation canonique est celle de **Hegel** (*Phénoménologie de l'Esprit*, section sur l'esprit authentique, et *Esthétique*) : le conflit n'oppose pas le juste au faux mais **deux droits substantiels également légitimes** — la loi divine de la famille et la loi humaine de l'État — dont chacun, en s'absolutisant, devient unilatéral et coupable. La tragédie n'est donc pas la victoire du droit naturel sur le positif, mais la destruction mutuelle de deux justes partiels. Distinguer : ce que dit le texte (revendication d'Antigone) / l'interprétation hégélienne (conflit de droits) / l'usage scolaire (illustration de l'opposition droit naturel-droit positif).
+
+#### **5.8. Justice et égalité : les niveaux d'égalité**
+
+La question « justice = égalité ? » se décompose :
+1. **Égalité des droits** (formelle) : mêmes droits pour tous, indépendamment des personnes (Kant : le droit est la restriction de ma liberté à la condition qu'elle puisse coexister avec la liberté de tous selon une loi universelle — *Doctrine du droit*, 1797).
+2. **Égalité des chances** : neutraliser les avantages de départ (Rawls, principe 2a).
+3. **Égalité des conditions** : égaliser les résultats (critique marxiste de l'égalité formelle : le droit bourgeois est égal *formellement* mais appliqué à des inégaux réels — *Critique du programme de Gotha*, 1875 : le droit égal est un « droit inégal » pour des individus inégaux).
+4. **Équité** : correction de la règle générale au cas particulier (Aristote, 5.1) ou traitement différencié au bénéfice des plus défavorisés (principe de différence).
+
+**Formule de synthèse** : la justice n'est pas l'égalité *identique* (traiter tout le monde pareil) mais une égalité *rapportée* — à la règle (droits), aux mérites (distribution), aux besoins (équité). Le désaccord entre les théories porte sur *ce à quoi* l'égalité doit être rapportée.
+
+#### **5.9. Objections et débats pour la dissertation**
+
+- **Contre le droit naturel** : si le droit naturel est accessible à la raison, pourquoi les sociétés divergent-elles ? (réponse aristotélicienne : le naturel est variable ; réponse rawlsienne : le voile d'ignorance ne suppose pas une nature mais une procédure).
+- **Contre le positivisme (Kelsen)** : les procès de Nuremberg ont jugé des lois *légales* comme crimes — le droit positif seul suffit-il ? (distinction : validité du droit / légitimité du droit).
+- **Contre Rawls** : la position originelle encode-t-elle déjà des conclusions libérales-égalitaires ? (critique communautarienne de Sandel, *Liberalism and the Limits of Justice*, 1982 : le « moi désencombré » du voile d'ignorance est une fiction incohérente — le moi est constitué par ses fins).
+- **Contre Nozick** : l'acquisition originelle juste existe-t-elle jamais ? (Nozick admet que la théorie de la rectification est la partie la plus indéterminée).
