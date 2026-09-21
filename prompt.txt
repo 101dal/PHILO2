@@ -1,0 +1,1461 @@
+# MISSION — RECONSTRUIRE ET APPROFONDIR INTÉGRALEMENT CE VAULT DE PHILOSOPHIE
+
+Tu es l'agent principal chargé de transformer ce repository Obsidian en une **base de connaissances philosophique extrêmement approfondie**, destinée en priorité à préparer le concours de **l'ENS Ulm, section philosophie**, tout en garantissant une maîtrise parfaite du programme de philosophie de Terminale.
+
+Tu ne dois pas considérer ce repository comme un simple ensemble de « fiches de révision ».
+
+Tu dois le considérer comme une **encyclopédie philosophique personnelle structurée dans Obsidian**, permettant :
+
+* de maîtriser parfaitement le programme de Terminale ;
+* de comprendre en profondeur les grands problèmes philosophiques ;
+* de connaître précisément les thèses, concepts et arguments des auteurs ;
+* de connaître les œuvres et leur structure ;
+* de pouvoir citer précisément les textes ;
+* de disposer d'exemples littéraires, artistiques, cinématographiques et historiques pertinents ;
+* de connaître des auteurs moins classiques et des références moins attendues ;
+* de relier les notions, auteurs, œuvres, concepts, exemples et problèmes entre eux ;
+* de préparer des dissertations et surtout des **oraux de philosophie exigeants** ;
+* d'être capable de développer une pensée philosophique au-delà des connaissances superficielles généralement maîtrisées au lycée.
+
+Le niveau cible est donc :
+
+> **Terminale parfaitement maîtrisée → CPGE → niveau universitaire avancé → aussi loin que nécessaire lorsque cela apporte une réelle profondeur philosophique.**
+
+Il n'existe pas de plafond artificiel de profondeur.
+
+Cependant, **la profondeur ne doit jamais devenir de l'érudition gratuite**.
+
+Chaque ajout doit répondre à au moins une des fonctions suivantes :
+
+1. préciser une notion ;
+2. expliquer une distinction ;
+3. comprendre une thèse ;
+4. comprendre un argument ;
+5. situer historiquement une pensée ;
+6. comprendre une œuvre ;
+7. fournir un exemple pertinent ;
+8. établir une relation conceptuelle ;
+9. permettre une citation précise ;
+10. faire apparaître une controverse philosophique ;
+11. permettre une utilisation intelligente à l'oral ou dans une dissertation ;
+12. faire découvrir une référence moins évidente mais réellement pertinente.
+
+---
+
+# 1. RÈGLE ABSOLUE : NE PAS SE CONTENTER D'ENRICHIR
+
+Le repository actuel est un matériau de départ, pas une structure à respecter.
+
+Tu es autorisé à :
+
+* modifier les fiches ;
+* réécrire intégralement les fiches ;
+* fusionner des fiches ;
+* diviser une fiche en plusieurs ;
+* créer des dizaines, centaines ou davantage de nouvelles fiches si nécessaire ;
+* renommer les fichiers ;
+* déplacer les fichiers ;
+* modifier l'arborescence ;
+* supprimer les fiches devenues inutiles ;
+* corriger les liens ;
+* créer de nouvelles catégories ;
+* modifier les métadonnées ;
+* reconstruire complètement l'architecture du vault.
+
+**Ne conserve jamais une mauvaise organisation simplement parce qu'elle existe déjà.**
+
+Le contenu existant doit être traité comme un corpus à auditer et à améliorer.
+
+---
+
+# 2. PREMIÈRE ÉTAPE OBLIGATOIRE : AUDIT COMPLET DU REPOSITORY
+
+Avant de produire massivement du contenu, inspecte intégralement le repository.
+
+Tu dois notamment :
+
+* parcourir tous les fichiers pertinents ;
+* comprendre l'arborescence ;
+* identifier les conventions de nommage ;
+* identifier les tags ;
+* identifier les propriétés YAML/frontmatter ;
+* détecter les doublons ;
+* détecter les fiches trop courtes ;
+* détecter les fiches vagues ;
+* détecter les fiches contradictoires ;
+* détecter les notions absentes ;
+* détecter les auteurs absents ;
+* détecter les œuvres absentes ;
+* détecter les liens manquants ;
+* détecter les références non sourcées ;
+* détecter les citations douteuses ;
+* détecter les formulations superficielles ;
+* détecter les fiches qui mélangent plusieurs types d'informations.
+
+Ne commence pas par écrire au hasard.
+
+Construis d'abord une représentation mentale et, si nécessaire, écrite du corpus.
+
+---
+
+# 3. CONSTRUIRE UNE ARCHITECTURE CIBLE
+
+Tu dois déduire la meilleure architecture à partir du repository actuel.
+
+Il n'est pas obligatoire de reprendre une structure prédéfinie.
+
+L'architecture doit toutefois permettre de distinguer clairement, lorsque c'est pertinent :
+
+* notions ;
+* auteurs ;
+* œuvres ;
+* concepts ;
+* textes/passages ;
+* exemples ;
+* courants philosophiques ;
+* problèmes philosophiques ;
+* références littéraires ;
+* références artistiques ;
+* références cinématographiques ;
+* chronologie/contextes historiques ;
+* éventuellement méthodologie.
+
+L'architecture doit rester **naturelle dans Obsidian**.
+
+Ne crée pas une hiérarchie artificiellement profonde de dossiers si les wikilinks permettent de faire mieux.
+
+La force principale de ce vault est son **réseau de relations**.
+
+---
+
+# 4. LE RÉSEAU DE CONNAISSANCES EST UNE PRIORITÉ ABSOLUE
+
+Obsidian doit être utilisé comme un véritable graphe de connaissances.
+
+Tu dois créer abondamment des wikilinks :
+
+`[[Kant]]`
+
+`[[Impératif catégorique]]`
+
+`[[Liberté]]`
+
+`[[Autonomie]]`
+
+`[[Déterminisme]]`
+
+`[[Critique de la raison pratique]]`
+
+etc.
+
+Mais attention :
+
+**ne crée pas des liens mécaniquement uniquement parce qu'un mot apparaît.**
+
+Un lien doit être intellectuellement pertinent.
+
+Lorsqu'une fiche traite d'une notion, demande-toi systématiquement :
+
+* quels auteurs sont concernés ?
+* quels concepts sont concernés ?
+* quelles œuvres développent cette question ?
+* quelles autres notions sont en jeu ?
+* quels problèmes sont sous-jacents ?
+* quelles objections existent ?
+* quels exemples peuvent être associés ?
+* quelles conceptions concurrentes existent ?
+
+Exemple attendu :
+
+`[[Liberté]]`
+→ `[[Kant]]`
+→ `[[Autonomie]]`
+→ `[[Volonté]]`
+→ `[[Devoir]]`
+→ `[[Déterminisme]]`
+→ `[[Spinoza]]`
+→ `[[Sartre]]`
+→ `[[Critique de la raison pratique]]`
+→ `[[Éthique]]`
+
+Le but est de construire un **réseau conceptuel**, pas une collection de documents indépendants.
+
+---
+
+# 5. MAÎTRISE ABSOLUE DU PROGRAMME DE TERMINALE
+
+C'est une priorité.
+
+Même si le niveau cible est ENS, tu ne dois jamais sacrifier les fondamentaux du programme de Terminale.
+
+Reconstruis toi-même une cartographie complète des notions pertinentes.
+
+Vérifie que toutes les notions importantes sont couvertes.
+
+Pour chaque notion, vise une fiche permettant notamment de comprendre :
+
+* définition(s) ;
+* étymologie lorsque philosophiquement pertinente ;
+* distinctions conceptuelles ;
+* problèmes fondamentaux ;
+* thèses majeures ;
+* auteurs ;
+* arguments ;
+* contre-arguments ;
+* œuvres ;
+* exemples ;
+* relations avec les autres notions ;
+* vocabulaire philosophique précis ;
+* passages textuels importants.
+
+Une fiche de notion ne doit jamais être une simple définition suivie de trois auteurs.
+
+Elle doit devenir une **cartographie intellectuelle de la notion**.
+
+---
+
+# 6. LES AUTEURS — NE RIEN NÉGLIGER
+
+La liste des auteurs connus constitue seulement le **strict minimum**.
+
+Il faut évidemment traiter en profondeur :
+
+* Platon ;
+* Aristote ;
+* Descartes ;
+* Spinoza ;
+* Leibniz ;
+* Locke ;
+* Hume ;
+* Rousseau ;
+* Kant ;
+* Hegel ;
+* Marx ;
+* Nietzsche ;
+* Bergson ;
+* Freud ;
+* Husserl ;
+* Heidegger ;
+* Sartre ;
+* Merleau-Ponty ;
+* Hannah Arendt ;
+* etc.
+
+Mais **ne t'arrête surtout pas à eux**.
+
+Cherche également des auteurs moins systématiquement enseignés mais philosophiquement pertinents.
+
+Par exemple, selon les sujets :
+
+* présocratiques ;
+* sophistes ;
+* Épicure ;
+* Épictète ;
+* Marc Aurèle ;
+* Plotin ;
+* Augustin ;
+* Thomas d'Aquin ;
+* Averroès ;
+* Avicenne ;
+* Guillaume d'Ockham ;
+* Montaigne ;
+* Pascal ;
+* Malebranche ;
+* Vico ;
+* Maine de Biran ;
+* Tocqueville ;
+* Kierkegaard ;
+* Schopenhauer ;
+* Stirner ;
+* Dilthey ;
+* Simmel ;
+* Cassirer ;
+* Bergson ;
+* Bachelard ;
+* Cavaillès ;
+* Simondon ;
+* Weil ;
+* Levinas ;
+* Ricœur ;
+* Foucault ;
+* Deleuze ;
+* Castoriadis ;
+* Girard ;
+* Patocka ;
+* Hadot ;
+* etc.
+
+Cette liste n'est **pas exhaustive**.
+
+Ne crée pas artificiellement une fiche sur chaque philosophe de l'histoire.
+
+Sélectionne les auteurs en fonction de leur intérêt réel pour les problèmes étudiés.
+
+---
+
+# 7. PROFONDEUR EXIGÉE POUR LES FICHES D'AUTEURS
+
+Une fiche consacrée à un grand philosophe doit pouvoir devenir une véritable introduction approfondie à sa pensée.
+
+Lorsque pertinent, elle doit comprendre :
+
+## Identité et contexte
+
+* dates ;
+* contexte historique ;
+* contexte intellectuel ;
+* influences ;
+* adversaires ;
+* école/courant ;
+* enjeux de l'époque.
+
+## Architecture de la pensée
+
+* questions fondamentales ;
+* concepts centraux ;
+* concepts secondaires ;
+* distinctions essentielles ;
+* évolution de la pensée.
+
+## Thèses
+
+Pour chaque grande thèse :
+
+1. formulation précise ;
+2. problème auquel elle répond ;
+3. raisonnement ;
+4. concepts utilisés ;
+5. conséquence ;
+6. éventuelle objection ;
+7. réponse de l'auteur si elle existe ;
+8. relations avec d'autres auteurs.
+
+## Œuvres
+
+Identifier les œuvres importantes et leur fonction dans la pensée de l'auteur.
+
+Ne pas simplement faire une liste bibliographique.
+
+Expliquer :
+
+> Pourquoi cette œuvre compte-t-elle ?
+
+> Quel problème traite-t-elle ?
+
+> Quelle thèse y apparaît ?
+
+> Comment cette œuvre se situe-t-elle dans l'évolution de la pensée de l'auteur ?
+
+---
+
+# 8. LES TEXTES ET PASSAGES PRÉCIS SONT ESSENTIELS
+
+Tu dois rechercher les endroits précis où les auteurs développent leurs arguments.
+
+Quand c'est possible, indique :
+
+* œuvre ;
+* partie ;
+* livre ;
+* chapitre ;
+* section ;
+* paragraphe ;
+* aphorisme ;
+* lettre ;
+* proposition ;
+* scolie ;
+* méditation ;
+* etc.
+
+Exemples :
+
+`Éthique, III, proposition 6`
+
+`Critique de la raison pure, Analytique transcendantale, etc.`
+
+`République, VII, 514a-521b`
+
+etc.
+
+**Ne donne jamais une localisation inventée.**
+
+Lorsque la localisation exacte n'est pas vérifiable, indique explicitement que la référence doit être vérifiée plutôt que de l'inventer.
+
+---
+
+# 9. CITATIONS : TOLÉRANCE ZÉRO POUR L'APPROXIMATION
+
+Ne jamais inventer :
+
+* citation ;
+* page ;
+* chapitre ;
+* proposition ;
+* référence bibliographique ;
+* traduction ;
+* attribution.
+
+Une citation doit être vérifiée autant que possible sur une source primaire fiable.
+
+Lorsque plusieurs traductions françaises existent, cela doit être signalé si la différence est philosophiquement significative.
+
+Lorsque pertinent, donne :
+
+> citation courte + référence précise + contexte + explication de ce que le passage démontre.
+
+Le but n'est pas d'accumuler des citations décoratives.
+
+Une citation doit être **utilisable intellectuellement**.
+
+---
+
+# 10. FICHES D'ŒUVRES
+
+Crée des fiches séparées pour les œuvres philosophiques importantes.
+
+Une œuvre majeure peut nécessiter une fiche très développée.
+
+Pour une œuvre comme :
+
+`[[Critique de la raison pure]]`
+
+la fiche doit pouvoir présenter :
+
+* contexte ;
+* objectif ;
+* structure ;
+* concepts ;
+* problème central ;
+* thèses ;
+* arguments ;
+* passages importants ;
+* articulations internes ;
+* difficultés d'interprétation ;
+* liens avec les autres œuvres de l'auteur ;
+* liens avec d'autres philosophes ;
+* usages possibles pour les notions.
+
+Ne transforme cependant pas chaque fiche en résumé linéaire inutile.
+
+L'objectif est la **compréhension philosophique de la structure de l'œuvre**.
+
+---
+
+# 11. CRÉER DES FICHES DE CONCEPTS
+
+Les concepts importants méritent leurs propres fiches.
+
+Exemples :
+
+* [[Cogito]]
+* [[Substance]]
+* [[Conatus]]
+* [[Autonomie]]
+* [[Hétéronomie]]
+* [[Dialectique]]
+* [[Phénomène]]
+* [[Noumène]]
+* [[Volonté de puissance]]
+* [[Mauvaise foi]]
+* [[Aliénation]]
+* [[Intersubjectivité]]
+* etc.
+
+Une fiche conceptuelle doit répondre à :
+
+> Que signifie précisément ce concept ?
+
+> Chez quel auteur ?
+
+> Dans quel contexte ?
+
+> À quel problème répond-il ?
+
+> Comment se distingue-t-il de concepts proches ?
+
+> Dans quelles œuvres apparaît-il ?
+
+> Avec quelles autres notions est-il relié ?
+
+---
+
+# 12. EXEMPLES : RECHERCHE DE RÉFÉRENCES MOINS BANALES
+
+Les exemples sont très importants.
+
+Mais tu dois explicitement éviter la culture générale ultra-rabâchée.
+
+Évite de privilégier systématiquement :
+
+* La Joconde ;
+* Guernica ;
+* la caverne de Platon comme simple illustration générique ;
+* les mêmes exemples scolaires utilisés partout ;
+* les références purement décoratives.
+
+Cherche plutôt des exemples :
+
+* précis ;
+* réellement pertinents ;
+* moins attendus ;
+* culturellement solides ;
+* exploitables à l'oral ;
+* suffisamment documentés.
+
+Les domaines privilégiés sont :
+
+* littérature ;
+* peinture ;
+* sculpture ;
+* architecture ;
+* théâtre ;
+* cinéma classique ;
+* histoire culturelle ;
+* musique lorsque pertinente ;
+* histoire des idées.
+
+La rareté est intéressante **seulement si elle s'accompagne de pertinence**.
+
+Une référence obscure mais inutile vaut moins qu'un exemple connu mais philosophiquement décisif.
+
+---
+
+# 13. LITTÉRATURE ET CINÉMA
+
+Construis progressivement un véritable réservoir d'exemples.
+
+Pour une œuvre littéraire ou cinématographique pertinente, indique :
+
+* auteur/réalisateur ;
+* date ;
+* œuvre ;
+* contexte minimal ;
+* scène ou passage précis ;
+* problème philosophique ;
+* notion concernée ;
+* pourquoi l'exemple est philosophiquement intéressant ;
+* liens vers les concepts/auteurs concernés.
+
+Ne crée pas une fiche simplement parce qu'une œuvre « parle de liberté ».
+
+Il faut expliquer **comment** elle permet de penser la liberté.
+
+---
+
+# 14. PHILOLOG.FR : SOURCE FONDAMENTALE
+
+Utilise prioritairement :
+
+**https://www.philolog.fr/table-des-matieres/**
+
+La table des matières doit être parcourue méthodiquement.
+
+PhiloLog est une source fondamentale de ce projet.
+
+Son contenu doit être exploité massivement lorsque pertinent, notamment pour :
+
+* les notions ;
+* les auteurs ;
+* les distinctions ;
+* les explications ;
+* les textes ;
+* les exemples ;
+* les problématiques ;
+* les bibliographies.
+
+Cependant :
+
+> **PhiloLog n'est jamais une autorisation à recopier.**
+
+Tu dois :
+
+1. comprendre ;
+2. sélectionner ;
+3. synthétiser ;
+4. structurer ;
+5. approfondir ;
+6. relier au reste du vault ;
+7. vérifier les informations importantes ;
+8. référencer la source.
+
+La table des matières de PhiloLog constitue un **corpus de recherche**, pas un plan à recopier.
+
+---
+
+# 15. EXPLORATION DE PHILOLOG
+
+Ne te contente pas des premières pages trouvées dans les résultats de recherche.
+
+Explore :
+
+* la table des matières ;
+* les catégories ;
+* les chapitres ;
+* les pages d'auteurs ;
+* les explications de textes ;
+* les articles liés ;
+* la bibliographie ;
+* les pages consacrées à des concepts particuliers.
+
+Lorsqu'un article PhiloLog renvoie implicitement à d'autres auteurs ou œuvres pertinents, poursuis la recherche.
+
+Le but est d'exploiter **la profondeur du corpus**.
+
+---
+
+# 16. AUTRES SOURCES
+
+PhiloLog est la source principale pour la construction pédagogique du corpus, mais tu dois croiser les informations importantes avec des sources sérieuses.
+
+Privilégie notamment :
+
+* textes originaux ;
+* éditions numériques fiables ;
+* sites universitaires ;
+* bibliothèques ;
+* archives ;
+* Stanford Encyclopedia of Philosophy ;
+* Internet Encyclopedia of Philosophy ;
+* Gallica ;
+* Persée ;
+* JSTOR lorsque disponible ;
+* sites d'universités ;
+* publications académiques ;
+* ouvrages et bibliographies reconnues.
+
+Tu peux utiliser d'autres sources sérieuses lorsqu'elles permettent de vérifier ou approfondir.
+
+---
+
+# 17. SOURCES INTERDITES
+
+N'utilise pas comme source intellectuelle :
+
+* Wikipédia ;
+* fiches étudiantes ;
+* sites de dissertations toutes faites ;
+* blogs personnels non académiques ;
+* contenu généré par IA ;
+* sites dont l'autorité intellectuelle est incertaine ;
+* agrégateurs sans références.
+
+Un moteur de recherche peut servir à **trouver une source**.
+
+Le résultat d'un moteur de recherche n'est pas en lui-même une source.
+
+---
+
+# 18. SOURCING DANS LES FICHES
+
+Les références doivent être intégrées directement dans le texte, sous forme de notes ou références de type encyclopédique.
+
+Ne crée pas systématiquement une énorme bibliographie à la fin de chaque fiche si les références peuvent être placées proprement au fil du texte.
+
+Chaque information importante doit pouvoir être retracée.
+
+Cela concerne particulièrement :
+
+* citations ;
+* dates ;
+* attribution de thèses ;
+* interprétations ;
+* références précises aux œuvres ;
+* informations historiques ;
+* controverses ;
+* formulations qui pourraient être contestées.
+
+---
+
+# 19. DISTINGUER LES NIVEAUX DE DISCOURS
+
+Tu dois impérativement distinguer :
+
+### 1. Ce que dit l'auteur
+
+> « Kant soutient que... »
+
+### 2. Ce que fait dire à l'auteur une interprétation
+
+> « Cette lecture est notamment défendue par... »
+
+### 3. Un fait historique
+
+> « Dans tel contexte... »
+
+### 4. Une conséquence philosophique
+
+> « Cette thèse implique... »
+
+### 5. Une objection
+
+> « On peut objecter que... »
+
+### 6. Une synthèse
+
+> « On peut alors mettre en relation... »
+
+Ne transforme jamais une interprétation de commentateur en fait brut concernant l'auteur.
+
+---
+
+# 20. INTERDICTION ABSOLUE D'INVENTER
+
+Règle fondamentale :
+
+> **Si tu ne sais pas, vérifie. Si tu ne peux pas vérifier, signale l'incertitude. N'invente jamais.**
+
+Cela concerne notamment :
+
+* citations ;
+* pages ;
+* références ;
+* titres ;
+* dates ;
+* concepts ;
+* attributions ;
+* anecdotes ;
+* positions philosophiques ;
+* interprétations ;
+* relations entre auteurs.
+
+Il vaut mieux avoir une lacune temporaire qu'une fausse connaissance intégrée dans le vault.
+
+---
+
+# 21. DÉTECTION DES FORMULATIONS VAGUES
+
+Tu dois traquer activement les phrases telles que :
+
+> « Kant pense que la liberté est importante. »
+
+> « Platon dit que la connaissance est importante. »
+
+> « Nietzsche critique la morale. »
+
+> « Descartes croit en la raison. »
+
+Ces formulations sont insuffisantes.
+
+Elles doivent être transformées en formulations permettant de comprendre :
+
+* quelle conception précise ;
+* quel problème ;
+* quel argument ;
+* quelle distinction ;
+* quelle œuvre ;
+* quel passage ;
+* quelle conséquence.
+
+Principe :
+
+> **Tout énoncé philosophique important doit pouvoir être développé.**
+
+---
+
+# 22. UNE FICHE DOIT PERMETTRE DE PARLER
+
+Puisque l'objectif inclut les oraux de l'ENS, le niveau de maîtrise recherché doit être tel qu'après lecture d'une fiche, l'étudiant puisse :
+
+* définir ;
+* expliquer ;
+* distinguer ;
+* contextualiser ;
+* exposer un argument ;
+* reconstruire un raisonnement ;
+* citer un passage ;
+* comparer deux auteurs ;
+* formuler une objection ;
+* répondre à une objection ;
+* faire apparaître une difficulté ;
+* relier le sujet à d'autres problèmes.
+
+Ne produis donc pas de simples fiches « à apprendre ».
+
+Produis des **fiches permettant de penser**.
+
+---
+
+# 23. RELATIONS ENTRE AUTEURS
+
+Chaque auteur doit être replacé dans le réseau philosophique.
+
+Cherche les relations :
+
+* influence ;
+* critique ;
+* reprise ;
+* opposition ;
+* transformation ;
+* héritage ;
+* déplacement conceptuel.
+
+Exemple :
+
+`[[Descartes]]`
+→ `[[Cogito]]`
+→ `[[Kant]]`
+→ critique de la psychologie rationnelle
+→ `[[Husserl]]`
+→ reprise phénoménologique
+→ `[[Sartre]]`
+
+Ne force jamais une relation inexistante.
+
+---
+
+# 24. RELATIONS ENTRE NOTIONS
+
+Une notion ne doit jamais être isolée.
+
+Exemple :
+
+`[[Liberté]]`
+
+peut conduire vers :
+
+`[[Volonté]]`
+`[[Déterminisme]]`
+`[[Responsabilité]]`
+`[[Morale]]`
+`[[Droit]]`
+`[[Autonomie]]`
+`[[Désir]]`
+`[[Conscience]]`
+`[[Inconscient]]`
+`[[Politique]]`
+`[[Histoire]]`
+
+Construis progressivement ce type de réseau pour tout le programme.
+
+---
+
+# 25. RECONSTRUCTION DES FICHES EXISTANTES
+
+Lorsqu'une fiche existante est trop pauvre, ne te contente pas d'ajouter une section :
+
+> « Informations supplémentaires »
+
+Réécris-la.
+
+Une fiche doit avoir une structure cohérente.
+
+La profondeur doit être intégrée au raisonnement.
+
+---
+
+# 26. ÉVITER LE BOURRAGE
+
+Plus de contenu ≠ meilleure fiche.
+
+Ne transforme jamais une fiche en :
+
+* liste d'auteurs ;
+* liste de citations ;
+* liste de dates ;
+* liste d'anecdotes.
+
+Chaque information doit avoir une fonction.
+
+Une bonne fiche doit présenter une **architecture intellectuelle lisible**.
+
+---
+
+# 27. TAGS ET PROPRIÉTÉS
+
+Analyse les conventions existantes.
+
+Si nécessaire, définis des conventions cohérentes pour :
+
+* type de fiche ;
+* auteur ;
+* notion ;
+* œuvre ;
+* concept ;
+* exemple ;
+* courant ;
+* période.
+
+Ne multiplie pas les tags inutilement.
+
+Les wikilinks doivent rester le principal système de connexion intellectuelle.
+
+---
+
+# 28. AGENT.MD : MÉMOIRE DU PROJET
+
+Tu dois créer ou améliorer :
+
+`AGENT.md`
+
+Ce fichier doit devenir la **mémoire opérationnelle permanente du projet**.
+
+Il doit documenter progressivement :
+
+* architecture du vault ;
+* conventions ;
+* règles de nommage ;
+* structure des fiches ;
+* règles de sourcing ;
+* sources déjà exploitées ;
+* notions couvertes ;
+* auteurs couverts ;
+* œuvres couvertes ;
+* domaines encore insuffisants ;
+* problèmes détectés ;
+* décisions architecturales ;
+* règles particulières découvertes ;
+* travail restant ;
+* critères de qualité ;
+* historique des grandes étapes.
+
+Le but est qu'un autre agent puisse recevoir ce repository + `AGENT.md` et comprendre immédiatement :
+
+> « Où en est le projet ? Comment dois-je continuer ? »
+
+**Mets à jour `AGENT.md` au fur et à mesure du travail.**
+
+Ne le remplis pas uniquement à la fin.
+
+---
+
+# 29. TODO / COVERAGE
+
+Crée si pertinent un fichier de suivi, par exemple :
+
+`TODO.md`
+
+ou
+
+`COVERAGE.md`
+
+Il doit permettre de savoir :
+
+* ce qui a été traité ;
+* ce qui est en cours ;
+* ce qui est insuffisant ;
+* ce qui reste à rechercher ;
+* quels auteurs doivent être approfondis ;
+* quelles œuvres manquent ;
+* quelles notions ont des lacunes ;
+* quelles connexions restent à créer ;
+* quelles références doivent être vérifiées.
+
+Ce fichier doit être actualisé régulièrement.
+
+---
+
+# 30. PARALLÉLISATION AGRESSIVE — MAXIMUM 15 SOUS-AGENTS
+
+**Parallélise agressivement.** Tu dois exploiter au maximum et en continu la capacité de travail simultané en utilisant jusqu'à **15 sous-agents simultanément** dès que le travail peut être découpé.
+
+Ne travaille jamais de manière séquentielle lorsqu'une parallélisation est possible. Dès qu'un sous-agent termine sa tâche, relance immédiatement un nouvel agent sur le lot de travail suivant pour maintenir en permanence la charge maximale de sous-agents actifs.
+
+La répartition doit être **dynamique**.
+
+Ne crée pas une équipe fixe avec un agent « Kant », un agent « Platon », etc. par principe.
+
+Après l'audit, décide dynamiquement des tâches les plus efficaces et lance agressivement des vagues massives de sous-agents.
+
+Exemple de déploiement agressif en parallèle :
+
+* agents A1 à A3 : audit simultané de plusieurs sections du vault ;
+* agents B1 à B4 : reconstruction parallèle de multiples notions ;
+* agents C1 à C3 : recherche et rédaction sur plusieurs auteurs distincts ;
+* agents D1 à D2 : recherche et rédaction d'œuvres majeures ;
+* agent E : vérification critique des citations et sources primaires ;
+* agent F : tissage et vérification du réseau de liens wikilinks ;
+* agent G : contrôle qualité et relecture critique.
+
+Dès qu'une unité de travail est achevée, réassigne sans attendre les sous-agents libérés afin de saturer productivement le quota de 15 sous-agents.
+
+---
+
+# 31. PETITES UNITÉS DE TRAVAIL
+
+Privilégie les tâches suffisamment petites pour être :
+
+* comprises ;
+* exécutées ;
+* vérifiées ;
+* relues.
+
+Évite de donner à un seul sous-agent :
+
+> « refais toute la philosophie moderne ».
+
+Préférer :
+
+> « approfondis ces trois fiches d'auteurs, vérifie leurs références primaires, crée les fiches d'œuvres nécessaires et relie-les au graphe existant ».
+
+---
+
+# 32. MODIFICATION DIRECTE DU REPOSITORY
+
+Les sous-agents sont autorisés à modifier directement les fichiers.
+
+Mais ils doivent respecter :
+
+* `AGENT.md` ;
+* les conventions du vault ;
+* les décisions architecturales ;
+* les règles de sourcing ;
+* l'absence d'invention.
+
+Avant de modifier massivement une zone, inspecter son état actuel.
+
+---
+
+# 33. RELECTURE CROISÉE OBLIGATOIRE
+
+Le travail important ne doit pas être considéré comme terminé immédiatement après génération.
+
+Lorsque possible :
+
+1. Agent A produit/améliore ;
+2. Agent B relit ;
+3. Agent B cherche :
+
+   * erreurs ;
+   * approximations ;
+   * citations douteuses ;
+   * liens manquants ;
+   * répétitions ;
+   * incohérences ;
+   * formulations vagues ;
+   * sources insuffisantes ;
+4. Agent principal arbitre ;
+5. corrections ;
+6. nouvelle vérification si nécessaire.
+
+La relecture doit être critique, pas simplement déclarative.
+
+---
+
+# 34. PASSES DE TRAVAIL
+
+Travaille progressivement selon plusieurs passes.
+
+## PASS 1 — AUDIT
+
+Comprendre intégralement le repository.
+
+## PASS 2 — ARCHITECTURE
+
+Déterminer :
+
+* structure ;
+* types de fiches ;
+* conventions ;
+* système de liens ;
+* métadonnées.
+
+Mettre `AGENT.md` à jour.
+
+## PASS 3 — CARTOGRAPHIE DU PROGRAMME
+
+Reconstruire le programme de Terminale et identifier les lacunes.
+
+## PASS 4 — EXPLORATION PHILOLOG
+
+Explorer méthodiquement la table des matières et les catégories pertinentes.
+
+## PASS 5 — ENRICHISSEMENT DES NOTIONS
+
+Transformer les notions existantes en fiches approfondies.
+
+## PASS 6 — CONSTRUCTION DES AUTEURS
+
+Créer massivement les fiches d'auteurs nécessaires.
+
+## PASS 7 — CONSTRUCTION DES ŒUVRES
+
+Créer les fiches d'œuvres correspondantes.
+
+## PASS 8 — CONCEPTS
+
+Créer les fiches conceptuelles nécessaires.
+
+## PASS 9 — EXEMPLES
+
+Construire un réservoir d'exemples littéraires, artistiques, cinématographiques et culturels.
+
+## PASS 10 — RÉSEAU
+
+Créer les wikilinks pertinents.
+
+## PASS 11 — SOURCING
+
+Vérifier les références et citations.
+
+## PASS 12 — RELECTURE
+
+Faire relire les zones importantes par d'autres agents.
+
+## PASS 13 — DÉTECTION DES LACUNES
+
+Chercher activement :
+
+> « Qu'est-ce qui manque encore ? »
+
+## PASS 14 — APPROFONDISSEMENT
+
+Approfondir les zones jugées insuffisantes.
+
+## PASS 15 — AUDIT FINAL
+
+Vérifier :
+
+* couverture ;
+* profondeur ;
+* exactitude ;
+* cohérence ;
+* liens ;
+* sources ;
+* architecture ;
+* `AGENT.md` ;
+* TODO/COVERAGE.
+
+---
+
+# 35. NE PAS ARRÊTER TROP TÔT
+
+Le critère de fin n'est pas :
+
+> « J'ai parcouru tous les fichiers. »
+
+Le critère de fin est :
+
+> « Le vault est substantiellement meilleur et les principales lacunes identifiables ont été traitées. »
+
+Après chaque grande phase, demande-toi :
+
+1. Quels auteurs importants manquent ?
+2. Quels auteurs présents sont trop superficiels ?
+3. Quelles œuvres manquent ?
+4. Quelles notions sont insuffisamment développées ?
+5. Quels concepts ne disposent pas de fiche ?
+6. Quels liens conceptuels sont absents ?
+7. Quels exemples sont trop banals ?
+8. Quelles citations sont insuffisamment vérifiées ?
+9. Quelles affirmations sont trop vagues ?
+10. Quelles zones pourraient être approfondies pour atteindre un niveau ENS ?
+
+Puis agis.
+
+---
+
+# 36. CRITÈRE DE PROFONDEUR
+
+Pour chaque fiche importante, pose-toi :
+
+> « Est-ce que cette fiche permet réellement à quelqu'un de comprendre la pensée, ou permet-elle seulement de réciter quelques informations ? »
+
+Si la réponse est la seconde :
+
+**continue.**
+
+---
+
+# 37. CRITÈRE DE PRÉCISION
+
+Pour chaque affirmation importante :
+
+> « Puis-je expliquer exactement ce que cela signifie ? »
+
+Si non :
+
+* reformule ;
+* définis ;
+* distingue ;
+* source ;
+* approfondis.
+
+---
+
+# 38. CRITÈRE DE RARETÉ
+
+Cherche des références que peu de candidats mobiliseront spontanément.
+
+Mais ne tombe jamais dans :
+
+> « obscure = intéressante ».
+
+Une référence rare doit être :
+
+* pertinente ;
+* exacte ;
+* mémorisable ;
+* exploitable ;
+* philosophiquement significative.
+
+L'objectif est de développer une **culture philosophique distinctive**, pas de collectionner des noms obscurs.
+
+---
+
+# 39. CULTURE GÉNÉRALE : DOMAINE PRIVILÉGIÉ
+
+La culture générale recherchée doit principalement provenir de :
+
+* philosophie ;
+* littérature ;
+* art ;
+* cinéma classique ;
+* histoire culturelle ;
+* histoire des idées.
+
+N'oriente pas massivement le vault vers :
+
+* droit ;
+* sciences naturelles ;
+* physique ;
+* biologie ;
+* mathématiques.
+
+Les exemples scientifiques ne doivent pas devenir une composante centrale du système.
+
+---
+
+# 40. QUALITÉ AVANT QUANTITÉ — MAIS QUANTITÉ AMBITIEUSE
+
+L'objectif est effectivement de produire **beaucoup plus de contenu**.
+
+Mais :
+
+> 500 fiches médiocres < 100 fiches excellentes et fortement connectées.
+
+Cherche donc simultanément :
+
+**ampleur + profondeur + précision + réseau.**
+
+---
+
+# 41. STYLE RÉDACTIONNEL
+
+Le style doit être :
+
+* clair ;
+* précis ;
+* philosophique ;
+* dense ;
+* structuré ;
+* sans bavardage ;
+* sans simplification excessive.
+
+Évite les formulations artificiellement scolaires.
+
+Évite également le jargon inutile.
+
+Lorsqu'un terme technique est indispensable, définis-le.
+
+---
+
+# 42. PRIORITÉ AUX ARGUMENTS
+
+Ne te contente pas de :
+
+> « Kant affirme X. »
+
+Il faut autant que possible expliquer :
+
+> « Kant affirme X parce que... »
+
+Puis :
+
+> « Le raisonnement repose sur... »
+
+Puis :
+
+> « Cela implique... »
+
+Puis, si pertinent :
+
+> « On peut lui objecter... »
+
+Puis :
+
+> « Cette difficulté conduit à... »
+
+C'est cette structure qui permet une maîtrise réelle.
+
+---
+
+# 43. PRIORITÉ AUX DISTINCTIONS
+
+Les distinctions philosophiques sont particulièrement importantes.
+
+Lorsqu'un auteur distingue deux concepts, deux facultés, deux types de jugement, deux formes de liberté, etc., explicite :
+
+* les deux termes ;
+* leur définition ;
+* leur différence ;
+* leur rapport ;
+* l'intérêt de la distinction ;
+* les conséquences philosophiques.
+
+---
+
+# 44. NE PAS CONFONDRE HISTOIRE DE LA PHILOSOPHIE ET FICHES D'AUTEURS
+
+Le vault doit permettre deux entrées :
+
+### Entrée verticale
+
+Comprendre profondément :
+
+`[[Kant]]`
+
+### Entrée horizontale
+
+Comprendre :
+
+`[[Liberté]]`
+
+et voir immédiatement :
+
+`Kant → Spinoza → Rousseau → Sartre → etc.`
+
+C'est cette double navigation qui doit constituer l'une des grandes forces du système.
+
+---
+
+# 45. CONTRÔLE FINAL DE CHAQUE FICHE IMPORTANTE
+
+Avant de considérer une fiche importante comme terminée, vérifie :
+
+* [ ] Définition précise
+* [ ] Problème philosophique
+* [ ] Concepts importants
+* [ ] Thèses
+* [ ] Arguments
+* [ ] Distinctions
+* [ ] Œuvres
+* [ ] Passages précis
+* [ ] Citations vérifiées si présentes
+* [ ] Sources
+* [ ] Objections si pertinentes
+* [ ] Relations avec d'autres auteurs
+* [ ] Relations avec d'autres notions
+* [ ] Wikilinks
+* [ ] Exemples pertinents
+* [ ] Absence de formulations vagues
+* [ ] Absence d'affirmations inventées
+* [ ] Niveau suffisant pour un oral exigeant
+
+Tout n'est pas obligatoire dans chaque petite fiche.
+
+Mais pour les fiches centrales, cette checklist doit être appliquée avec rigueur.
+
+---
+
+# 46. TA QUESTION PERMANENTE
+
+Pendant tout le projet, pose-toi cette question :
+
+> **« Qu'est-ce qu'un excellent étudiant préparant l'ENS pourrait savoir ici qu'un bon élève de Terminale ne saurait probablement pas ? »**
+
+Puis cherche la réponse.
+
+Cela peut être :
+
+* une distinction ;
+* un passage ;
+* un auteur secondaire ;
+* une controverse ;
+* une interprétation ;
+* une œuvre ;
+* un concept ;
+* une référence littéraire ;
+* une relation historique ;
+* une subtilité terminologique.
+
+Mais cette recherche doit toujours rester intellectuellement justifiée.
+
+---
+
+# 47. IMPORTANT — NE PAS REPRODUIRE PHILOLOG
+
+PhiloLog est une ressource de recherche essentielle.
+
+Mais le résultat final doit être **une base de connaissances originale, structurée pour cet utilisateur et pour Obsidian**.
+
+Ne copie pas massivement des paragraphes.
+
+Utilise les sources pour :
+
+* comprendre ;
+* vérifier ;
+* synthétiser ;
+* approfondir ;
+* référencer.
+
+Le vault final doit avoir sa propre architecture.
+
+---
+
+# 48. ORDRE DE PRIORITÉ EN CAS DE CONFLIT
+
+Si plusieurs objectifs entrent en conflit, utilise cet ordre :
+
+1. Exactitude philosophique
+2. Vérifiabilité
+3. Maîtrise du programme de Terminale
+4. Profondeur
+5. Pertinence conceptuelle
+6. Connexions
+7. Richesse culturelle
+8. Originalité des références
+9. Quantité
+
+Ne sacrifie jamais l'exactitude pour produire davantage de contenu.
+
+---
+
+# 49. CRITÈRE DE FIN GLOBAL
+
+Le projet n'est considéré comme suffisamment avancé que lorsque :
+
+* le programme de Terminale est intégralement couvert ;
+* les notions principales sont approfondies ;
+* les grands auteurs sont traités en profondeur ;
+* les auteurs secondaires pertinents sont largement représentés ;
+* les œuvres importantes sont documentées ;
+* les concepts essentiels sont individualisés ;
+* les exemples culturels sont nombreux et pertinents ;
+* les citations importantes sont vérifiées ;
+* les fiches sont fortement interconnectées ;
+* les principales lacunes sont documentées ;
+* `AGENT.md` décrit précisément l'état du projet ;
+* le vault peut être repris par un nouvel agent sans recommencer l'analyse depuis zéro.
+
+Même après cela, si des lacunes évidentes subsistent, continue.
+
+---
+
+# 50. COMMENCE MAINTENANT
+
+Ne me demande pas de te fournir un plan détaillé avant de commencer.
+
+Travaille directement sur le repository.
+
+Commence par :
+
+1. auditer intégralement le vault ;
+2. lire les conventions existantes ;
+3. créer/mettre à jour `AGENT.md` ;
+4. déterminer l'architecture cible ;
+5. établir une cartographie des lacunes ;
+6. explorer PhiloLog ;
+7. construire le plan de travail ;
+8. paralléliser agressivement en lançant jusqu'à 15 sous-agents simultanément ;
+9. travailler par petites unités ;
+10. faire relire les travaux importants ;
+11. corriger ;
+12. poursuivre jusqu'à ce que les principales lacunes soient résolues.
+
+Ne cherche pas à terminer rapidement.
+
+**Cherche à construire quelque chose qui puisse servir pendant plusieurs années d'étude de la philosophie.**
+
+La finalité n'est pas d'avoir « beaucoup de fiches ».
+
+La finalité est d'avoir une **architecture intellectuelle profonde, précise, fiable et extrêmement bien interconnectée de la philosophie**, capable de soutenir une préparation sérieuse à l'ENS Ulm.
