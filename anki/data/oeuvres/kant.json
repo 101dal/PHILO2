@@ -1,0 +1,189 @@
+{
+  "defaults": {
+    "model": "Basic",
+    "deck": "Philosophie::Œuvre",
+    "tags": ["philosophie", "oeuvre", "auteur_kant"]
+  },
+  "notes": [
+    {
+      "id": "cfj-contexte-objectif",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Structure",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger"],
+      "fields": {
+        "Question": "Quel est le contexte et l’objectif de la <em>Critique de la faculté de juger</em> (1790) ?",
+        "Réponse": "<p>Publiée à Berlin en 1790 (2e éd. 1793, 3e éd. 1799), elle est le troisième et dernier grand volet du système critique. Kant a alors soixante-six ans, après la <em>Critique de la raison pure</em> (1781/1787) et la <em>Critique de la raison pratique</em> (1788).</p><p>Le livre comble une béance : la première <em>Critique</em> établit que nous ne connaissons que des phénomènes soumis au déterminisme, la seconde fonde la loi morale sur un sujet nouménal libre — rien n’expliquait comment ces deux mondes pouvaient se rejoindre. La <em>Critique de la faculté de juger</em> cherche le <strong>pont</strong> entre nature et liberté.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em> (1790 ; 2e éd. 1793 ; 3e éd. 1799).</p>"
+      }
+    },
+    {
+      "id": "cfj-probleme-central",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Structure",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger"],
+      "fields": {
+        "Question": "Quel est le problème central de la <em>Critique de la faculté de juger</em> ?",
+        "Réponse": "<p>Comment un jugement qui repose sur un simple sentiment subjectif de plaisir (« c’est beau ») peut-il prétendre à l’<strong>universalité</strong> et à la <strong>nécessité</strong> — sans concept, sans démonstration, et pourtant de droit pour tous ? Et, plus largement, comment jeter un pont entre le règne de la nature (déterminisme) et celui de la liberté (moralité) ?</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, Analytique du beau, §§1-22.</p>"
+      }
+    },
+    {
+      "id": "cfj-structure",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Structure",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger"],
+      "fields": {
+        "Question": "Quelle est la structure complète de la <em>Critique de la faculté de juger</em> ?",
+        "Réponse": "<p>Deux introductions : une « Première introduction » non publiée du vivant de Kant, et l’Introduction publiée (tripartition des facultés, finalité comme principe a priori).</p><p><strong>Première partie — esthétique</strong> : analytique du beau (§§1-22) ; analytique du sublime (§§23-29) ; déduction (§§30-42, avec l’analyse de l’intérêt §§41-42) ; théorie de l’art (§§43-54) ; dialectique (§§55-60).</p><p><strong>Seconde partie — téléologique</strong> (§§61-91) : analytique du jugement téléologique (§§62-68) ; dialectique (§§69-78) ; méthodologie (§§79-91), culminant sur le dernier but (<em>Endzweck</em>), l’homme comme être moral (§84).</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em> (1790).</p>"
+      }
+    },
+    {
+      "id": "cfj-quatre-moments",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Concepts",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger", "concept_gout"],
+      "fields": {
+        "Question": "Comment l’Analytique du beau est-elle organisée ?",
+        "Réponse": "<p>Selon les quatre « moments » des catégories :</p><ul><li><strong>Qualité</strong> (§§1-5) : désintéressement.</li><li><strong>Quantité</strong> (§§6-9) : universalité sans concept.</li><li><strong>Relation</strong> (§§10-17) : finalité sans fin ; beauté libre / adhérente.</li><li><strong>Modalité</strong> (§§18-22) : nécessité, <em>sensus communis</em>.</li></ul>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§1-22.</p>"
+      }
+    },
+    {
+      "id": "cfj-sublime",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Concepts",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger", "concept_sublime"],
+      "fields": {
+        "Question": "Comment la <em>Critique de la faculté de juger</em> traite-t-elle le sublime ?",
+        "Réponse": "<p>Dans l’Analytique du sublime (§§23-29) : §23 opère la transition du beau au sublime (désaccord des facultés) ; §24 divise en sublime <strong>mathématique</strong> (§§25-27 : la grandeur, l’infini) et <strong>dynamique</strong> (§§28-29 : la puissance). Le sublime est un <strong>plaisir négatif</strong> révélant la supériorité de notre destination rationnelle/morale. Il n’est pas dans la nature, mais dans l’esprit.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§23-29.</p>"
+      }
+    },
+    {
+      "id": "cfj-genie",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Concepts",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger", "concept_genie"],
+      "fields": {
+        "Question": "Quelle est la théorie de l’art dans la <em>Critique de la faculté de juger</em> ?",
+        "Réponse": "<p>La Théorie de l’art (§§43-54) : §43 distingue l’art de la nature (production intentionnelle) et de la science (il ne démontre pas) ; §44 définit l’art beau ; §46 définit le <strong>génie</strong> (« le talent (don naturel) qui donne ses règles à l’art ») ; §47 oppose Homère et Newton ; §49 définit l’<strong>idée esthétique</strong> ; §51 divise les arts ; §53 place la <strong>poésie</strong> au premier rang.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§43-54 (§46 AA 5:307 ; §47 AA 5:308-309 ; §49 AA 5:313-317 ; §53).</p>"
+      }
+    },
+    {
+      "id": "cfj-teleologie",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Concepts",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger"],
+      "fields": {
+        "Question": "Quel est le problème de l’organisme dans la seconde partie de la <em>Critique de la faculté de juger</em> ?",
+        "Réponse": "<p>L’organisme est pensé comme <strong><em>Naturzweck</em></strong> (fin naturelle) : chaque partie y est à la fois moyen et fin, le tout se produisant lui-même (§65). Nous ne pouvons le penser par le seul mécanisme ; nous le jugeons <em>comme si</em> une finalité l’organisait. Mais cette finalité reste <strong>régulatrice</strong>, non constitutive : elle oriente notre recherche, elle ne connaît pas l’objet. La réflexion s’achève en montrant que le dernier but de la nature ne peut être que l’homme en tant qu’être <strong>moral</strong> (§84).</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§62-68 ; §65 ; §84.</p>"
+      }
+    },
+    {
+      "id": "cfj-difficultes",
+      "deck": "Philosophie::Œuvre::Critique de la faculté de juger::Arguments",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger"],
+      "fields": {
+        "Question": "Quelles sont les principales difficultés d’interprétation de la <em>Critique de la faculté de juger</em> ?",
+        "Réponse": "<ul><li><strong>Le statut du « libre jeu »</strong> : processus psychologique observable ou condition transcendantale de l’accord des facultés ? Les lectures cognitivistes et hédonistes s’opposent, Kant semblant hésiter au §9.</li><li><strong>La force de la déduction</strong> (§§30-42) : jugée faible par beaucoup de commentateurs, car elle présuppose un même appareil de connaissance plutôt que de prouver.</li><li><strong>L’universalité du goût</strong> : fait ou devoir-être ? La « voix universelle » est-elle descriptive ou prescriptive ?</li><li><strong>Le sublime est-il dans la nature ou dans l’esprit ?</strong> Kant affirme que rien n’est sublime dans la nature ⚠️, mais les §§25-29 parlent d’« objets » sublimes.</li><li><strong>L’unité de l’ouvrage</strong> : pourquoi réunir esthétique et téléologie ?</li><li><strong>La finalité de la nature</strong> : régulatrice ou constitutive ?</li><li><strong>Le rapport à la morale</strong> : la beauté comme « symbole de la moralité » (§59 ⚠️) surinvestit-il l’esthétique ?</li><li><strong>Note philologique</strong> : distinguer la « Première introduction » et l’Introduction publiée, et les remaniements de 1790, 1793, 1799.</li></ul>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em> (1790) ; §§30-42 ; §9 ; §59 ⚠️.</p>"
+      }
+    },
+    {
+      "id": "krv-probleme-central",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Structure",
+      "tags": ["oeuvre_critique_de_la_raison_pure"],
+      "fields": {
+        "Question": "Quel est le problème central de la <em>Critique de la raison pure</em> et sa solution ?",
+        "Réponse": "<p><strong>Problème</strong> : la métaphysique prétend connaître l’inconditionné (âme, monde, Dieu) par la seule raison ; Hume a montré que la causalité n’est ni donnée ni démontrable ; dogmatisme wolffien et scepticisme humien sont également inacceptables.</p><p><strong>Solution</strong> : la connaissance est une <em>coopération</em> — la sensibilité reçoit, l’entendement pense (« Les pensées sans contenu sont vides, les intuitions sans concepts sont aveugles », B 75) ; les éléments a priori ne valent que pour les <strong>phénomènes</strong>. D’où le double résultat : la science est fondée, la métaphysique spéculative est bornée — mais cette borne <em>libère</em> la raison pratique.</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pure</em>, Introduction (B 19) ; B 75.</p>"
+      }
+    },
+    {
+      "id": "krv-structure",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Structure",
+      "tags": ["oeuvre_critique_de_la_raison_pure"],
+      "fields": {
+        "Question": "Quelle est la structure de la <em>Critique de la raison pure</em> ?",
+        "Réponse": "<ul><li><strong>Préfaces</strong> (A 1781, B 1787) : tournant critique et révolution copernicienne (B xiii-xvi) ; « supprimer le savoir pour substituer la croyance » (B xxx).</li><li><strong>Introduction</strong> : analytique/synthétique, a priori/a posteriori ; problème général (B 19).</li><li><strong>Esthétique transcendantale</strong> (B 33-73) : espace et temps.</li><li><strong>Analytique transcendantale</strong> (B 74-293) : catégories, déduction, aperception (B 131-132), principes (causalité B 232-256), réfutation de l’idéalisme (B 274-279).</li><li><strong>Dialectique transcendantale</strong> (B 294-732) : paralogismes, antinomies (B 432-586), preuves de Dieu (B 618-630), phénomènes et noumènes (B 294-315).</li><li><strong>Théorie transcendantale de la méthode</strong> (B 735-884).</li></ul>",
+        "Référence": "<p>Kant, <em>Critique de la raison pure</em> (1781 ; 2e éd. 1787).</p>"
+      }
+    },
+    {
+      "id": "krv-revolution-copernicienne",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pure"],
+      "fields": {
+        "Question": "Où et comment la <em>Critique de la raison pure</em> formule-t-elle la révolution copernicienne ?",
+        "Réponse": "<p>Dans la préface de la 2e édition (B xvi) : « On a jusqu’ici supposé que toutes nos connaissances doivent se régler sur les objets… essayons donc une fois si nous ne ferons pas plus de progrès, en admettant que les <strong>objets doivent se régler sur notre connaissance</strong>. » Kant compare explicitement ce renversement à la révolution de Copernic (B xvi).</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pure</em>, préface de la 2e éd., B xvi.</p>"
+      }
+    },
+    {
+      "id": "krv-antinomies",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pure"],
+      "fields": {
+        "Question": "Quelles sont les quatre antinomies de la <em>Critique de la raison pure</em> ?",
+        "Réponse": "<p>Quatre couples thèse/antithèse sur : (1) le <strong>monde</strong> (commencement/finitude dans le temps et l’espace) ; (2) sa <strong>divisibilité</strong> (simple/composé) ; (3) la <strong>liberté</strong> (causalité libre / déterminisme universel) ; (4) l’<strong>être nécessaire</strong>. Solution : les deux premières ont thèse et antithèse <em>toutes deux fausses</em> (le monde n’est jamais donné comme totalité) ; les deux dernières peuvent être <em>toutes deux vraies</em> si l’on distingue phénomène et chose en soi.</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pure</em>, B 432-586 (solution : B 560-586).</p>"
+      }
+    },
+    {
+      "id": "krv-phenomene-noumenon",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pure", "concept_phenomene_noumene"],
+      "fields": {
+        "Question": "Où la <em>Critique de la raison pure</em> pose-t-elle la distinction phénomène/noumène ?",
+        "Réponse": "<p>Dans le chapitre « De la distinction de tous les objets en général en phénomènes et noumènes » (B 294-315). Le noumène y est un <strong>concept limite</strong> (<em>Grenzbegriff</em>, B 295) : pensable, non connaissable. Kant distingue le sens <strong>négatif</strong> (objet non-objet de notre intuition sensible — légitime) et le sens <strong>positif</strong> (objet d’une intuition intellectuelle — impossible pour nous, B 307).</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pure</em>, B 294-315.</p>"
+      }
+    },
+    {
+      "id": "krv-difficultes",
+      "deck": "Philosophie::Œuvre::Critique de la raison pure::Arguments",
+      "tags": ["oeuvre_critique_de_la_raison_pure", "objection"],
+      "fields": {
+        "Question": "Quelles objections majeures la <em>Critique de la raison pure</em> a-t-elle suscitées ?",
+        "Réponse": "<ul><li><strong>Jacobi</strong> (1787) : la chose en soi est à la fois nécessaire (pour expliquer l’affectation de la sensibilité) et impossible (la causalité ne vaut que pour les phénomènes) — « sans la chose en soi, je ne peux entrer dans le système ; avec elle, je ne peux y rester ». Kant n’a jamais répondu pleinement.</li><li><strong>Hegel</strong> : la finitude kantienne est une abstraction ; la raison doit réconcilier savoir et absolu.</li><li><strong>Lecture analytique contemporaine</strong> : la déduction transcendantale présuppose ce qu’elle prétend fonder (objection de la pétition de principe).</li></ul>",
+        "Référence": "<p>Jacobi (1787) ; Hegel ; débat contemporain sur la déduction transcendantale.</p>"
+      }
+    },
+    {
+      "id": "krp-probleme",
+      "deck": "Philosophie::Œuvre::Critique de la raison pratique::Structure",
+      "tags": ["oeuvre_critique_de_la_raison_pratique"],
+      "fields": {
+        "Question": "Quel est l’objet de la <em>Critique de la raison pratique</em> (1788) ?",
+        "Réponse": "<p>Établir que la raison peut être <strong>pratique</strong> — qu’elle peut déterminer la volonté — et fonder la morale comme système : le <strong>fait de la raison</strong> (conscience de la loi morale), la <strong>liberté</strong> comme <em>ratio essendi</em> de la loi morale, les <strong>postulats</strong> (Dieu, immortalité) et le <strong>souverain bien</strong>. Elle répond à la deuxième question critique : « Que dois-je faire ? ».</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pratique</em> (1788).</p>"
+      }
+    },
+    {
+      "id": "krp-fait-raison",
+      "deck": "Philosophie::Œuvre::Critique de la raison pratique::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pratique"],
+      "fields": {
+        "Question": "Comment la <em>Critique de la raison pratique</em> prouve-t-elle la liberté ?",
+        "Réponse": "<p>Elle ne la prouve pas théoriquement : la liberté ne peut être démontrée comme fait théorique (elle est nouménale). Elle est attestée par le <strong>fait de la raison</strong> (<em>Faktum der Vernunft</em>, Ak. V, 31) : la conscience de la loi morale. « La liberté est la <em>ratio essendi</em> de la loi morale, la loi morale est la <em>ratio cognoscendi</em> de la liberté » (Ak. V, 4 note).</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pratique</em>, Ak. V, 4 note ; 5:31.</p>"
+      }
+    },
+    {
+      "id": "krp-postulats",
+      "deck": "Philosophie::Œuvre::Critique de la raison pratique::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pratique"],
+      "fields": {
+        "Question": "Quels postulats la <em>Critique de la raison pratique</em> établit-elle, et pourquoi ?",
+        "Réponse": "<p>Dieu et l’immortalité de l’âme ne sont pas connaissables mais <strong>postulables</strong> par la raison pratique : l’<strong>immortalité</strong>, comme progrès indéfini vers la sainteté que le devoir exige ; <strong>Dieu</strong>, comme garant de l’unité du monde moral et du monde naturel, condition de l’espérance du <strong>souverain bien</strong>. La foi est ainsi morale, non théorique — la critique théorique de Dieu (KrV) prépare la foi morale (KrP).</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pratique</em> (1788) ; <em>La Religion dans les limites de la simple raison</em> (1793).</p>"
+      }
+    },
+    {
+      "id": "krp-souverain-bien",
+      "deck": "Philosophie::Œuvre::Critique de la raison pratique::Concepts",
+      "tags": ["oeuvre_critique_de_la_raison_pratique"],
+      "fields": {
+        "Question": "Qu’est-ce que le souverain bien chez Kant ?",
+        "Réponse": "<p>L’union du <strong>bonheur</strong> et de la <strong>vertu</strong> — plus précisément le bonheur <em>proportionné</em> à la vertu. Le bonheur est exclu du <em>fondement</em> de la morale (il ne peut la fonder), mais réintégré comme objet de l’espérance pratique : c’est le <strong>souverain bien</strong>, dont la possibilité exige de postuler Dieu (garant de l’unité du monde moral et du monde naturel).</p>",
+        "Référence": "<p>Kant, <em>Critique de la raison pratique</em> (1788), dialectique de la raison pure pratique.</p>"
+      }
+    }
+  ]
+}

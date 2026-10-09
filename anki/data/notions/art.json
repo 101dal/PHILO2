@@ -1,0 +1,672 @@
+{
+  "defaults": {
+    "model": "Basic",
+    "deck": "Philosophie::Notion::Art",
+    "tags": ["philosophie", "notion", "notion_art"]
+  },
+  "notes": [
+    {
+      "id": "art-definition-etymologie",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition"],
+      "fields": {
+        "Concept": "Art : étymologie et sens originel",
+        "Définition": "<p>Le latin <em>ars, artis</em> traduit le grec <em>technè</em>. Le mot ne renvoie pas d’abord au beau, mais à la <strong>maîtrise réglée d’un procédé</strong> : un savoir-faire ajusté, enseignable, évaluable par la conformité du produit à un modèle.</p>",
+        "Distinction": "<p>L’opposition pertinente n’est pas antique entre art et esthétique, mais entre <em>arts libéraux</em> (grammaire, rhétorique, dialectique, arithmétique, géométrie, astronomie, musique) et <em>arts mécaniques</em> (serviles). La peinture et la sculpture, activités manuelles, relèvent longtemps des arts mécaniques.</p>",
+        "Explication": "<p>Le latin <em>ars</em> est rattaché à la racine indo-européenne *h₂er- « ajuster, assembler, ordonner » (grec <em>harmonia</em>, latin <em>artus</em>, <em>arma</em>) : l’art est d’abord l’action de bien ajuster. C’est seulement au XVIIIe siècle que « art » cessera de signifier « manière de faire » pour signifier « activité dont le produit vise une satisfaction esthétique ».</p>",
+        "Référence": "<p>Aristote, <em>Éthique à Nicomaque</em>, VI, 3-7 (1139b14-1141b8).</p>"
+      }
+    },
+    {
+      "id": "art-definition-techne",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition", "auteur_aristote"],
+      "fields": {
+        "Concept": "Technè (Aristote)",
+        "Définition": "<p>Chez Aristote, la <em>technè</em> est l’un des cinq modes du savoir, avec l’<em>epistèmè</em> (science démonstrative), la <em>phronèsis</em> (prudence), la <em>sophia</em> (sagesse) et le <em>nous</em> (intellection). C’est un <strong>savoir-faire productif</strong> : « toute <em>technè</em> porte sur ce qui peut être autrement et a trait à la production ».</p>",
+        "Distinction": "<p>La <em>technè</em> se distingue de l’<em>epistèmè</em> (qui porte sur le nécessaire) et de la <em>phronèsis</em> (qui porte sur l’action). Elle est <strong>évaluable</strong> : jugée par la conformité du produit à un modèle.</p>",
+        "Explication": "<p>La question esthétique moderne (« qu’est-ce que le beau ? ») est étrangère à cette économie productive : la <em>technè</em> ne vise pas le beau mais la réussite d’une œuvre (<em>ergon</em>).</p>",
+        "Référence": "<p>Aristote, <em>Éthique à Nicomaque</em>, VI, 4 (1140a).</p>"
+      }
+    },
+    {
+      "id": "art-definition-poiesis-praxis",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition", "auteur_aristote"],
+      "fields": {
+        "Concept": "Poièsis et praxis",
+        "Définition": "<p>Distinction cardinale d’Aristote : la <strong>poièsis</strong> (production) a son <em>telos</em> hors de l’agent, dans l’œuvre (<em>ergon</em>) ; la <strong>praxis</strong> (action) a son <em>telos</em> en elle-même.</p>",
+        "Distinction": "<p>Produire n’est pas agir : l’art-artisanat se juge à son produit, tandis que l’action morale se juge à elle-même. L’art relève donc de la <em>poièsis</em>.</p>",
+        "Explication": "<p>Cette distinction fonde la possibilité d’une évaluation technique de l’art, et explique pourquoi la philosophie antique ne fait pas de l’art une activité autonome vouée au beau.</p>",
+        "Référence": "<p>Aristote, <em>Éthique à Nicomaque</em>, VI, 4 (1140a1-23).</p>"
+      }
+    },
+    {
+      "id": "art-definition-ars-medieval",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition"],
+      "fields": {
+        "Question": "Comment le Moyen Âge définit-il l’<em>ars</em>, et comment le classe-t-il ?",
+        "Réponse": "<p>Chez Thomas d’Aquin, l’<em>ars</em> est la <strong><em>recta ratio factibilium</em></strong> — « droite raison des choses à faire » —, à opposer à la <em>recta ratio agibilium</em> (la prudence). Le mot ne désigne donc que le <strong>faire réglé</strong>.</p><p>La classification oppose les <strong>arts libéraux</strong> (grammaire, rhétorique, dialectique, arithmétique, géométrie, astronomie, musique) aux <strong>arts mécaniques</strong> (serviles, « vulgaires ») : peinture et sculpture, activités manuelles, sont rangées du côté des arts mécaniques.</p>",
+        "Référence": "<p>Thomas d’Aquin ; repère conceptuel : <em>ars</em> / prudence. Jusqu’au XVIIIe siècle, peintres et sculpteurs travaillent dans des corporations.</p>"
+      }
+    },
+    {
+      "id": "art-definition-beaux-arts-rupture",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition", "courant_lumieres"],
+      "fields": {
+        "Question": "Quand et comment naît le concept moderne de « beaux-arts » ?",
+        "Réponse": "<p>Au milieu du <strong>XVIIIe siècle</strong>, par deux inventions presque simultanées :</p><ul><li><strong>Les « Beaux-Arts »</strong> : Charles Batteux, <em>Les Beaux-Arts réduits à un même principe</em> (1746), fixe la liste (peinture, sculpture, musique, poésie, danse) et le principe unique — l’imitation de la belle nature.</li><li><strong>L’« esthétique »</strong> : Alexander Gottlieb Baumgarten forge le terme <em>aesthetica</em> en 1735 et le définit en 1750 comme science de la connaissance sensible.</li></ul><p>« Art » cesse alors de signifier « manière de faire » pour signifier « activité dont le produit vise une satisfaction esthétique ».</p>",
+        "Référence": "<p>Batteux, <em>Les Beaux-Arts réduits à un même principe</em> (1746) ; Baumgarten, <em>Meditationes</em> (1735), §CXVI ; <em>Aesthetica</em> (1750), §1.</p>"
+      }
+    },
+    {
+      "id": "art-definition-esthetique-mot",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition", "concept_esthetique", "auteur_baumgarten"],
+      "fields": {
+        "Question": "Qui forge le mot « esthétique », quand et avec quel sens premier ?",
+        "Réponse": "<p><strong>Alexander Gottlieb Baumgarten</strong> forge le terme <em>aesthetica</em> en <strong>1735</strong> (<em>Meditationes</em>, §CXVI), puis le définit en <strong>1750</strong> (<em>Aesthetica</em>, §1) comme <strong><em>scientia cognitionis sensitivae</em></strong> — science de la connaissance sensible, <em>gnoseologia inferior</em>, « art de l’analogue de la raison » (<em>analogon rationis</em>).</p><p>Le beau y est la <strong>perfection de la connaissance sensible</strong> (<em>Aesthetica</em>, §14). L’esthétique naît donc comme <strong>épistémologie du sensible</strong>, non d’abord comme philosophie de l’art.</p>",
+        "Référence": "<p>Baumgarten, <em>Meditationes</em> (1735), §CXVI ; <em>Aesthetica</em> (1750), §1 et §14 ; <em>Metaphysica</em>, §533.</p>"
+      }
+    },
+    {
+      "id": "art-definition-sens-moderne",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition"],
+      "fields": {
+        "Concept": "Art (sens moderne) et sa construction historique",
+        "Définition": "<p>Ensemble d’activités séparées de la technique et vouées au beau, dont le produit vise une <strong>satisfaction esthétique</strong>.</p>",
+        "Explication": "<p>Selon Larry Shiner (<em>The Invention of Art</em>, 2001 ; trad. fr. <em>L’Invention de l’art</em>, 2013), la triade moderne <strong>artiste / œuvre autonome / spectateur désintéressé</strong> est une construction historique de la modernité européenne, non un invariant anthropologique.</p>",
+        "Référence": "<p>Shiner, <em>The Invention of Art: A Cultural History</em>, Chicago, 2001.</p>"
+      }
+    },
+    {
+      "id": "art-definition-concept-contemporain",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["definition"],
+      "fields": {
+        "Question": "Pourquoi le concept d’art devient-il énigmatique au XXe siècle ?",
+        "Réponse": "<p>Parce que son extension s’élargit jusqu’au <em>ready-made</em> (Duchamp, <em>Fontaine</em>, 1917), au <em>pop art</em> (Warhol, <em>Brillo Box</em>, 1964), à l’art conceptuel et à la <em>performance</em>. Le résultat est un <strong>paradoxe constitutif</strong> : plus le mot « art » s’étend, plus sa définition devient énigmatique.</p><p>La question se déplace de « qu’est-ce que le beau ? » vers « <strong>qu’est-ce qui fait qu’une chose est de l’art ?</strong> ».</p>",
+        "Référence": "<p>Duchamp, <em>Fontaine</em> (1917) ; Warhol, <em>Brillo Box</em> (1964).</p>"
+      }
+    },
+    {
+      "id": "art-distinction-art-technique",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["distinction"],
+      "fields": {
+        "Concept": "Art / technique",
+        "Définition": "<p>Le savoir-faire productif réglé (<em>technè</em>, <em>ars</em>) s’oppose à l’activité gratuite visant la beauté.</p>",
+        "Distinction": "<p>L’artiste invente son idée en la réalisant ; l’artisan exécute une idée préconçue (Alain, <em>Système des Beaux-Arts</em>, 1920).</p>",
+        "Explication": "<p>Enjeu : l’art est-il réglé ou libre ? Kant distingue l’art de la nature (production intentionnelle) et de la science (il ne démontre pas) ; mais la frontière art/technique reste un problème historique, puisque « art » désignait d’abord tout savoir-faire.</p>",
+        "Référence": "<p>Alain, <em>Système des Beaux-Arts</em> (1920) ; Kant, <em>Critique de la faculté de juger</em>, §43.</p>"
+      }
+    },
+    {
+      "id": "art-distinction-imitation-creation",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["distinction"],
+      "fields": {
+        "Concept": "Imitation / création",
+        "Définition": "<p><em>Mimésis</em> (reproduction, représentation) vs <em>poièsis</em> / production d’une forme nouvelle.</p>",
+        "Explication": "<p>Deux positions : Platon fait de l’imitation un éloignement du vrai (l’image est « imitation d’imitation ») ; Aristote en fait une <strong>connaissance</strong> de l’universel. Le romantisme renverse ensuite le primat de l’imitation au profit de la création et de l’expression.</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 596a-598c ; Aristote, <em>Poétique</em>, 4 et 9.</p>"
+      }
+    },
+    {
+      "id": "art-distinction-beau-agreable-bien",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["distinction", "auteur_kant"],
+      "fields": {
+        "Concept": "Beau / agréable / utile / bien (Kant)",
+        "Définition": "<p>Quatre satisfactions hétérogènes. L’<strong>agréable</strong> plaît par sensation et engage un intérêt des sens ; l’<strong>utile</strong> plaît comme moyen ; le <strong>bien</strong> plaît par concept (intérêt rationnel, moral ou utilitaire) ; seul le <strong>beau</strong> plaît <em>librement et universellement</em>, sans intérêt ni concept.</p>",
+        "Explication": "<p>Le désintéressement est la clé de l’universalité : un plaisir intéressé est privé (chacun a ses intérêts), un plaisir désintéressé peut être exigé de tous.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§2-5 (désintéressement, §2, AA 5:204).</p>"
+      }
+    },
+    {
+      "id": "art-distinction-autographique-allographe",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["distinction", "auteur_goodman"],
+      "fields": {
+        "Concept": "Autographique / allographique (Goodman)",
+        "Définition": "<p>Est <strong>autographique</strong> un art dont l’œuvre s’identifie à un objet singulier (peinture) ; est <strong>allographique</strong> un art dont l’œuvre s’identifie à une structure reproductible, notée ou non (musique, littérature).</p>",
+        "Explication": "<p>Conséquence : la question de l’authenticité (original/copie) ne se pose pas de la même façon dans les deux cas. Reprise par Genette (<em>L’Œuvre de l’art</em>, 1994-1997) sous les notions d’immanence et de transcendance.</p>",
+        "Référence": "<p>Goodman, <em>Langages de l’art</em> (1968) ; Genette, <em>L’Œuvre de l’art</em> (1994-1997).</p>"
+      }
+    },
+    {
+      "id": "art-distinction-genie-talent-gout",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Définitions",
+      "tags": ["distinction", "auteur_kant", "concept_genie", "concept_gout"],
+      "fields": {
+        "Concept": "Génie / talent / goût",
+        "Définition": "<p>Le <strong>génie</strong> est le don naturel donnant ses règles à l’art ; le <strong>talent</strong> une aptitude remarquable mais imitable ; le <strong>goût</strong> la faculté de juger le beau (non de produire).</p>",
+        "Explication": "<p>Chez Kant, le goût <em>juge</em> et le génie <em>produit</em> (§§46-50) : on peut avoir du génie sans goût et du goût sans génie. Nietzsche (<em>Humain, trop humain</em>, 1878) et Alain démystifieront le génie comme nom mythique du travail.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§46-50 (§46, AA 5:307).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-platon-these",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_platon"],
+      "fields": {
+        "Question": "Quelle est la thèse de Platon sur l’art imitatif ?",
+        "Réponse": "<p>L’art imitatif (<em>mimétique</em>) produit des <strong>apparences</strong> qui éloignent de la vérité et <strong>nourrissent la partie irrationnelle de l’âme</strong> ; il doit donc être soumis à la cité, voire expulsé.</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 595a-608b (expulsion : 607b ; exception si la poésie se justifie : 607c-d).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-platon-trois-lits",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_platon", "argument"],
+      "fields": {
+        "Question": "Qu’est-ce que l’argument des trois lits chez Platon ?",
+        "Réponse": "<p>Il y a trois degrés (<em>République</em>, X, 596a-598c) : le lit réel (l’Idée), le lit fabriqué par l’artisan, le lit peint. L’œuvre picturale est une <strong>« imitation d’imitation »</strong>, troisième rang après la vérité : le peintre « ne connaît pas la chose, il en fait une apparence » (598b).</p><p>Complément : l’<strong>argument du miroir</strong> (596d-e) — on peut « produire » le soleil avec un miroir, mais une apparence sans science (598e-599a).</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 596a-598c ; 596d-e.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-platon-passions",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_platon", "argument"],
+      "fields": {
+        "Question": "Quel est l’argument psychologique de Platon contre la poésie imitative ?",
+        "Réponse": "<p>La poésie imitative flatte la part concupiscible de l’âme et « nourrit et arrose les passions » au lieu de les assécher (<em>République</em>, X, 605a-606b) ; d’où l’expulsion de la cité (607b), sauf si la poésie se justifie (607c-d).</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 605a-606b ; 607b-607d.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-platon-nuances",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_platon"],
+      "fields": {
+        "Question": "Platon condamne-t-il toute beauté sensible ?",
+        "Réponse": "<p>Non. Le <em>Banquet</em> (210a-212a) fait de la beauté sensible le <strong>premier degré d’une ascension</strong> vers le Beau en soi ; le <em>Phèdre</em> (249d-251a) en fait la Forme la plus manifeste, objet de réminiscence ; le <em>Sophiste</em> (235d-236c) distingue l’<em>eikastikè</em> (copie fidèle) de la <em>phantastikè</em> (simulacre ajusté au regard).</p><p>La condamnation porte sur l’art <em>imitatif</em> et sur son effet psychologique, non sur la beauté comme voie d’accès au vrai.</p>",
+        "Référence": "<p>Platon, <em>Banquet</em>, 210a-212a ; <em>Phèdre</em>, 249d-251a ; <em>Sophiste</em>, 235d-236c.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-aristote-mimesis",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_aristote"],
+      "fields": {
+        "Question": "En quel sens l’art est-il « plus philosophique » que l’histoire selon Aristote ?",
+        "Réponse": "<p>Imiter n’est pas copier : c’est <strong>dégager l’universel de l’action</strong>. La mimésis est naturelle et cognitive — nous prenons plaisir aux images car « apprendre est très agréable » (<em>Poétique</em>, 4, 1448b5-17). La tragédie imite non des hommes mais des <strong>actions</strong> organisées en un tout nécessaire (6-7). D’où la formule : « la poésie est plus philosophique et plus noble que l’histoire, car la poésie exprime l’universel et l’histoire le particulier » (9, 1451a36-b11).</p>",
+        "Référence": "<p>Aristote, <em>Poétique</em>, 4 ; 6-7 ; 9 (1451a36-b11).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-aristote-catharsis",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_aristote", "concept_catharsis"],
+      "fields": {
+        "Question": "Qu’est-ce que la catharsis chez Aristote ?",
+        "Réponse": "<p>La tragédie, « par la pitié et la peur, accomplit la <strong>purification</strong> de ces émotions » (<em>Poétique</em>, 6, 1449b24-28).</p><p>Point décisif : le terme n’est <strong>jamais expliqué</strong> ailleurs dans le traité — d’où la controverse entre lecture médicale (purgation, J. Bernays, 1857) et lecture morale/cognitive (Lessing, Else, Halliwell).</p>",
+        "Référence": "<p>Aristote, <em>Poétique</em>, 6 (1449b24-28) ; <em>Politique</em>, VIII, 6-7 (1341b-1342a).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-plotin",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_plotin"],
+      "fields": {
+        "Question": "Quelle est la conception plotinienne de la beauté et de l’art ?",
+        "Réponse": "<p>Le beau est la <strong>participation à la Forme</strong> ; l’âme, enlaidie par la matière, doit se purifier pour remonter au Beau premier, identifié au Bien (<em>Ennéades</em> I.6). L’art n’est pas une copie dégradée : il <strong>remonte aux <em>logoi</em></strong> (raisons formelles) — Phidias sculpte le Zeus non d’après un modèle sensible, mais d’après l’idée (<em>Ennéades</em> V.8.1). Plotin prépare ainsi la réhabilitation de l’artiste comme créateur.</p>",
+        "Référence": "<p>Plotin, <em>Ennéades</em>, I.6 (Du Beau) ; V.8 (De la beauté intelligible), V.8.1.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-kant-jugement-gout",
+      "model": "Concept",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_kant", "concept_gout", "concept_beau"],
+      "fields": {
+        "Concept": "Kant : le jugement de goût",
+        "Définition": "<p>Le beau n’est ni une propriété objective des choses, ni un simple plaisir privé : il est l’objet d’un <strong>jugement de goût</strong> à la fois <strong>subjectif</strong> (il repose sur un sentiment) et <strong>universel</strong> (il prétend à l’assentiment de tous), <strong>sans concept</strong>.</p>",
+        "Explication": "<p>Cette universalité est <em>subjective</em> : on « exige » l’accord de tous, on parle « d’une voix universelle » (§8, AA 5:216). Le plaisir procède du <strong>libre jeu</strong> (<em>freies Spiel</em>) de l’imagination et de l’entendement (§9, AA 5:217).</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em> (1790), §§1-9 ; §6 ; §8 (AA 5:216) ; §9 (AA 5:217).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-kant-quatre-moments",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_kant", "concept_gout", "argument"],
+      "fields": {
+        "Question": "Quels sont les quatre moments du jugement de goût chez Kant ?",
+        "Réponse": "<ul><li><strong>Qualité</strong> (§§1-5) : désintéressé — « Le plaisir qui détermine le jugement de goût est sans aucun intérêt » (§2, AA 5:204).</li><li><strong>Quantité</strong> (§§6-9) : « Est beau ce qui plaît universellement sans concept » (§6) ; universalité subjective, « voix universelle » (§8, AA 5:216) ; libre jeu (§9, AA 5:217).</li><li><strong>Relation</strong> (§§10-17) : finalité sans fin, <em>Zweckmäßigkeit ohne Zweck</em> (§10, AA 5:219-220) ; définition du beau (§17, AA 5:236) ; beauté libre / adhérente (§16).</li><li><strong>Modalité</strong> (§§18-22) : nécessaire, fondé sur l’idée d’un sens commun esthétique (<em>sensus communis</em>, §§20-22).</li></ul>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, Analytique du beau, §§1-22.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-kant-sublime",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_kant", "concept_sublime"],
+      "fields": {
+        "Question": "Qu’est-ce que le sublime chez Kant, et en quoi diffère-t-il du beau ?",
+        "Réponse": "<p>Contrairement au beau (jeu harmonieux devant la forme), le sublime naît d’un <strong>désaccord</strong> : l’imagination échoue devant l’immense (sublime <strong>mathématique</strong>, §§25-27) ou la puissance menaçante (sublime <strong>dynamique</strong>, §§28-29) ; mais ce heurt révèle la supériorité de notre destination <strong>rationnelle/morale</strong>.</p><p>Le sublime est un <strong>plaisir négatif</strong> : un déplaisir (écrasement) converti en plaisir (conscience de la supériorité de la raison). Il n’est pas proprement dans la nature, mais dans l’esprit qui l’éprouve.</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§23-29 (division §24 ; §§25-27 ; §§28-29).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-kant-genie",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_kant", "concept_genie"],
+      "fields": {
+        "Question": "Comment Kant définit-il le génie ?",
+        "Réponse": "<p>Le génie est « le talent (don naturel) qui <strong>donne ses règles à l’art</strong> » (§46, AA 5:307) : il est inexplicable et inimitable. Kant oppose Newton, dont on peut exposer la méthode, à Homère, qui ne peut enseigner son art (§47, AA 5:308-309).</p><p>Le génie produit des <strong>idées esthétiques</strong> (§49) : « une représentation de l’imagination qui donne beaucoup à penser sans qu’aucun concept déterminé puisse y être adéquat ».</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em>, §§46-49 (§46, AA 5:307 ; §47, AA 5:308-309 ; §49, AA 5:313-317).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-schiller",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_schiller"],
+      "fields": {
+        "Question": "Quel rôle Schiller assigne-t-il à l’art ?",
+        "Réponse": "<p>Dans les <em>Lettres sur l’éducation esthétique de l’homme</em> (1795), l’expérience esthétique <strong>réconcilie</strong> la contrainte sensible (pulsion matérielle, <em>Stofftrieb</em>) et la contrainte morale (pulsion formelle, <em>Formtrieb</em>) grâce à la <strong>pulsion de jeu</strong> (<em>Spieltrieb</em>) ; la beauté est « forme vivante » (<em>lebende Gestalt</em>).</p><p>L’art est ainsi la <strong>voie vers la liberté</strong> : l’« État esthétique » prépare l’État rationnel.</p>",
+        "Référence": "<p>Schiller, <em>Lettres sur l’éducation esthétique de l’homme</em> (1795) ; <em>De la grâce et de la dignité</em> (1793).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-hegel-definition",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_hegel"],
+      "fields": {
+        "Question": "Comment Hegel définit-il le beau artistique ?",
+        "Réponse": "<p>Le beau artistique est « <strong>l’apparition sensible de l’Idée</strong> » — <em>das sinnliche Scheinen der Idee</em>. L’art « ne pense pas par signes arbitraires » : dans le symbole artistique, le <strong>fond est inséparable de la forme</strong>.</p>",
+        "Référence": "<p>Hegel, <em>Esthétique</em> (cours de Berlin 1820-1829, éd. Hotho 1835/1842), Partie I, chap. I, §3 (Werke 13:151 ; trad. Knox, t. 1, p. 111). <em>Attention</em> : cette formule serait pour partie une reformulation de Hotho (débat A. Gethmann-Siefert).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-hegel-fin-art",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_hegel"],
+      "fields": {
+        "Question": "Que signifie la thèse hégélienne de la « fin de l’art » ?",
+        "Réponse": "<p>« Dans tous ces rapports, l’art, en tant qu’il est attaché à sa destination la plus haute, est et demeure <strong>pour nous une chose du passé</strong> » (<em>Einleitung</em>, Werke 13:25 ; l’allemand dit <em>ist und bleibt … ein Vergangenes</em>).</p><p>Interprétations concurrentes : (a) l’art cède au concept, relayé par la religion puis la philosophie (lecture systémique) ; (b) crise moderne d’un art devenu réflexif (lecture historiciste, reprise par Danto) ; (c) fin de l’art <em>comme absolu</em>, non de toute production artistique (lecture minimale).</p>",
+        "Référence": "<p>Hegel, <em>Esthétique</em>, Introduction (Werke 13:25). Ne pas confondre : le terme <em>Kunstreligion</em> appartient à la <em>Phénoménologie de l’esprit</em> (1807), non à l’<em>Esthétique</em>.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-hegel-trois-formes",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_hegel"],
+      "fields": {
+        "Question": "Quelles sont les trois formes d’art chez Hegel ?",
+        "Réponse": "<ul><li><strong>Symbolique</strong> (architecture) : l’Idée déborde sa matière.</li><li><strong>Classique</strong> (sculpture) : adéquation parfaite de la forme sensible et du spirituel.</li><li><strong>Romantique</strong> (peinture, musique, poésie) : l’esprit excède toute matière.</li></ul>",
+        "Référence": "<p>Hegel, <em>Esthétique</em>, système des arts (architecture, sculpture, peinture, musique, poésie).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-schopenhauer",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_schopenhauer"],
+      "fields": {
+        "Question": "Quel est le rôle de l’art chez Schopenhauer ?",
+        "Réponse": "<p>L’art <strong>suspend le vouloir</strong> : dans la contemplation désintéressée, le sujet devient « pur sujet de la connaissance », délivré un instant de la souffrance. Hiérarchie : architecture, peinture, poésie — au sommet la <strong>musique</strong>, qui « n’est pas une copie des Idées mais une copie immédiate de la Volonté elle-même » (§52).</p>",
+        "Référence": "<p>Schopenhauer, <em>Le Monde comme volonté et représentation</em> (1819), I, §§34-52 (musique : §52).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-nietzsche",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_nietzsche"],
+      "fields": {
+        "Question": "Quelle est la conception nietzschéenne de l’art dans <em>La Naissance de la tragédie</em> ?",
+        "Réponse": "<p>L’art est la <strong>justification esthétique de l’existence</strong> : le monde n’est justifié que comme phénomène esthétique. Le couple <strong>apollinien / dionysiaque</strong> oppose l’apparence belle (songes, forme, individuation) à l’ivresse de la démesure (musique, dissolution de l’individu). La tragédie grecque naît de leur union.</p><p>Contre l’« esthétique socratique » (l’art doit comprendre, non jouir), Nietzsche réhabilite la <strong>puissance d’illusion</strong> comme condition de la vie.</p>",
+        "Référence": "<p>Nietzsche, <em>La Naissance de la tragédie</em> (1872).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-heidegger",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_heidegger"],
+      "fields": {
+        "Question": "Comment Heidegger pense-t-il l’essence de l’œuvre d’art ?",
+        "Réponse": "<p>L’œuvre ne représente pas, elle <strong>fait événement</strong> : l’essence de l’art est le « <strong>se-mettre-en-œuvre de la vérité</strong> » (<em>das Sich-ins-Werk-Setzen der Wahrheit</em>). L’analyse du temple grec montre que l’œuvre <strong>ouvre un monde</strong> et <strong>dispose la terre</strong> (couples monde / terre, éclairci / retrait).</p>",
+        "Référence": "<p>Heidegger, <em>L’Origine de l’œuvre d’art</em> (conférence de 1935-36, in <em>Chemins qui ne mènent nulle part</em>).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-benjamin",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_benjamin", "concept_aura"],
+      "fields": {
+        "Question": "Que devient l’œuvre d’art à l’époque de sa reproductibilité technique selon Benjamin ?",
+        "Réponse": "<p>La reproduction technique (photographie, cinéma) détruit l’<strong>aura</strong> de l’œuvre — « l’apparition unique d’un lointain, si proche soit-il ». L’original a une <strong>valeur cultuelle</strong> (lié au rituel) ; la reproduction tend vers une <strong>valeur d’exposition</strong>.</p><p>Politiquement, la reproductibilité libère l’art de la tradition mais permet l’<strong>esthétisation de la politique</strong> (fascisme), à laquelle répond la <strong>politisation de l’art</strong>.</p>",
+        "Référence": "<p>Benjamin, <em>L’Œuvre d’art à l’époque de sa reproductibilité technique</em> (versions de 1935-36 et 1939).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-adorno",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_adorno"],
+      "fields": {
+        "Question": "Comment Adorno pense-t-il l’art et l’industrie culturelle ?",
+        "Réponse": "<p>L’œuvre authentique est <strong>à la fois autonome et fait social</strong> : elle ne se dissout pas dans son contexte, mais le critique par sa forme. L’art a un <strong>contenu de vérité</strong> (<em>Wahrheitsgehalt</em>) et un <strong>caractère énigmatique</strong> (<em>Rätselcharakter</em>) ; il porte une « promesse de bonheur » non tenue.</p><p>Contre l’<strong>industrie culturelle</strong> qui standardise et « pseudo-individualise » les productions, Adorno défend une modernité négative. Objection : élitisme.</p>",
+        "Référence": "<p>Adorno, <em>Théorie esthétique</em> (posthume 1970) ; <em>La Dialectique de la raison</em> (avec Horkheimer, 1947).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-bourdieu",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_bourdieu", "concept_habitus", "objection"],
+      "fields": {
+        "Question": "Quelle est la thèse de Bourdieu sur le jugement de goût ?",
+        "Réponse": "<p>Le « jugement de goût pur » de Kant n’est pas universel : il est le produit d’un <strong>habitus</strong> de classe, d’une éducation, d’un <strong>capital culturel</strong>. La « contemplation désintéressée » suppose une distance à la nécessité (loisir, sécurité, culture) que seules les classes dominantes possèdent. Les goûts fonctionnent comme des <strong>marqueurs de distinction</strong>.</p>",
+        "Référence": "<p>Bourdieu, <em>La Distinction. Critique sociale du jugement</em> (1979). <em>Correction de source</em> : la sociologie des musées relève de <em>L’Amour de l’art</em> (avec A. Darbel, 1966), non des <em>Héritiers</em> (1964), qui porte sur les étudiants.</p>"
+      }
+    },
+    {
+      "id": "art-auteur-danto",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_danto"],
+      "fields": {
+        "Question": "Quelle est la thèse de Danto sur ce qui fait qu’une chose est de l’art ?",
+        "Réponse": "<p>Méthode des <strong>indiscernables</strong> : deux objets identiques, un seul est de l’art → les propriétés perceptibles ne suffisent pas. Est art ce qui est <strong>« à propos de »</strong> quelque chose et <strong>incarne un sens</strong> (<em>embodied meaning</em>). Le « <strong>monde de l’art</strong> » (<em>artworld</em>) est l’« atmosphère de théorie de l’art » qui rend possible cette transfiguration.</p><p>Objections : conditions seulement nécessaires ; circularité du monde de l’art ; mauvais ajustement à la musique.</p>",
+        "Référence": "<p>Danto, « The Artworld » (1964) ; <em>La Transfiguration du banal</em> (1981) ; <em>L’Art après la fin de l’art</em> (1997).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-dickie",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_dickie"],
+      "fields": {
+        "Question": "Qu’est-ce que la définition institutionnelle de l’art (Dickie) ?",
+        "Réponse": "<p>Est une œuvre un <strong>artefact</strong> auquel une <strong>instance du monde de l’art</strong> confère le statut de candidat à l’appréciation. Objection : <strong>circularité</strong> (artiste, œuvre, monde de l’art et public s’impliquent mutuellement) ; le monde de l’art peut se tromper.</p>",
+        "Référence": "<p>Dickie, <em>Art and the Aesthetic</em> (1974) ; <em>The Art Circle</em> (1984).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-goodman",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_goodman"],
+      "fields": {
+        "Question": "Quelle est la thèse de Goodman dans <em>Langages de l’art</em> ?",
+        "Réponse": "<p>L’esthétique est une branche de l’<strong>épistémologie</strong> ; l’œuvre est un <strong>symbole</strong>. Il distingue la désignation (<em>denotation</em>) et l’<strong>exemplification</strong> (« possession plus référence »), et les arts <strong>autographiques</strong> (peinture) des arts <strong>allographiques</strong> (musique). « Il n’y a pas d’<strong>œil innocent</strong> » : la perception est saturée de concepts.</p><p>La question se déplace : non « qu’est-ce que l’art ? » mais « <strong>quand y a-t-il art ?</strong> » (dans <em>Manières de faire des mondes</em>, 1978).</p>",
+        "Référence": "<p>Goodman, <em>Langages de l’art</em> (1968) ; <em>Manières de faire des mondes</em> (1978).</p>"
+      }
+    },
+    {
+      "id": "art-auteur-ranciere",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Auteurs",
+      "tags": ["auteur_ranciere"],
+      "fields": {
+        "Question": "Qu’est-ce que le « partage du sensible » chez Rancière ?",
+        "Réponse": "<p>Le <strong>partage du sensible</strong> désigne la distribution implicite du visible, du dicible et du pensable. L’art est identifiable selon trois <strong>régimes</strong> : le régime <strong>éthique des images</strong> (l’image jugée par son effet sur le corps social), le régime <strong>représentatif</strong> ou poétique (l’art comme fiction réglée, hiérarchie des genres), le régime <strong>esthétique</strong> (l’art identifié par sa singularité, depuis le XVIIIe siècle). L’art est politique <em>par cette reconfiguration du sensible</em>, non par son message.</p>",
+        "Référence": "<p>Rancière, <em>Le Partage du sensible</em> (2000) ; <em>Aisthesis</em> (2011).</p>"
+      }
+    },
+    {
+      "id": "art-argument-platon-autorefutation",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Arguments",
+      "tags": ["argument", "auteur_platon", "objection"],
+      "fields": {
+        "Question": "Quelle objection adresse-t-on à la condamnation platonicienne de l’imitation ?",
+        "Réponse": "<p>Platon se condamne lui-même : ses dialogues sont des <strong>imitations dramatiques</strong>. La réponse classique (le dialogue est un « mythe rationnel ») reste fragile.</p>",
+        "Référence": "<p>Voir <em>République</em>, X, 595a-608b, confronté à la forme dialoguée de l’œuvre de Platon.</p>"
+      }
+    },
+    {
+      "id": "art-objection-bourdieu-kant",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Arguments",
+      "tags": ["objection", "auteur_bourdieu", "auteur_kant"],
+      "fields": {
+        "Question": "Quelle objection sociologique oppose-t-on à l’universalité kantienne du goût ?",
+        "Réponse": "<p>L’universalité revendiquée par le jugement de goût « pur » serait un <strong>acquis de classe</strong> : la contemplation désintéressée suppose une éducation et un loisir (Bourdieu, <em>La Distinction</em>, 1979).</p><p>Contre-objection kantisante : décrire la <strong>genèse sociale</strong> d’un jugement n’invalide pas sa <strong>validité</strong>. Bourdieu conteste précisément que la validité soit autre chose qu’un masque de la domination.</p>",
+        "Référence": "<p>Bourdieu, <em>La Distinction</em> (1979) ; Kant, <em>Critique de la faculté de juger</em>, §§6-9.</p>"
+      }
+    },
+    {
+      "id": "art-objection-institutionnalisme",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Arguments",
+      "tags": ["objection", "auteur_dickie"],
+      "fields": {
+        "Question": "Quelle est l’objection de circularité faite à la définition institutionnelle de l’art ?",
+        "Réponse": "<p>La définition suppose ce qu’elle prétend définir : l’artiste, l’œuvre, le monde de l’art et le public se définissent mutuellement. À la limite, elle rend l’art dépendant d’une <strong>décision institutionnelle</strong> qui peut se tromper — et ne dit plus ce qui <em>mérite</em> l’appréciation.</p>",
+        "Référence": "<p>Dickie, <em>Art and the Aesthetic</em> (1974) ; <em>The Art Circle</em> (1984).</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-republique-x",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_republique", "auteur_platon"],
+      "fields": {
+        "Question": "Quel est le passage central de la <em>République</em> sur l’art, et que contient-il ?",
+        "Réponse": "<p><em>République</em>, X, 595a-608b : les <strong>trois lits</strong> (596a-598c), l’<strong>argument du miroir</strong> (596d-e), l’<strong>argument psychologique</strong> sur les passions (605a-606b), l’<strong>expulsion</strong> des poètes (607b), avec l’exception si la poésie se justifie (607c-d).</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 595a-608b.</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-poetique",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_poetique", "auteur_aristote"],
+      "fields": {
+        "Question": "Quels passages de la <em>Poétique</em> d’Aristote faut-il maîtriser ?",
+        "Réponse": "<ul><li>chap. 4 (1448b) : mimésis naturelle et cognitive, plaisir d’apprendre.</li><li>chap. 6 (1449b) : définition de la tragédie ; <strong>catharsis</strong> (1449b24-28).</li><li>chap. 9 (1451b) : la poésie plus philosophique que l’histoire.</li><li>chap. 13 (1453a) : <em>hamartia</em>.</li><li>chap. 24 (1460a) : le vraisemblable possible.</li></ul>",
+        "Référence": "<p>Aristote, <em>Poétique</em> ; <em>Politique</em>, VIII, 6-7 (catharsis musicale).</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-cfj",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_critique_de_la_faculte_de_juger", "auteur_kant"],
+      "fields": {
+        "Question": "Quelle est l’architecture de la <em>Critique de la faculté de juger</em> (1790) ?",
+        "Réponse": "<p><strong>Première partie — esthétique</strong> : analytique du beau (§§1-22, les quatre moments) ; analytique du sublime (§§23-29) ; déduction (§§30-42) ; théorie de l’art (§§43-54 : génie §46, Homère/Newton §47, idée esthétique §49) ; dialectique (§§55-60, antinomies du goût).</p><p><strong>Seconde partie — téléologique</strong> (§§61-91) : l’organisme comme <em>Naturzweck</em> (§§62-68) ; le dernier but (<em>Endzweck</em>), l’homme moral (§84).</p>",
+        "Référence": "<p>Kant, <em>Critique de la faculté de juger</em> (1790 ; 2e éd. 1793 ; 3e éd. 1799).</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-esthetique-hegel",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_esthetique_hegel", "auteur_hegel"],
+      "fields": {
+        "Question": "Qu’est-ce que l’<em>Esthétique</em> de Hegel ?",
+        "Réponse": "<p>Cours professés à Berlin de 1820 à 1829, publiés par Hotho en 1835/1842. Hegel y définit le beau artistique comme apparition sensible de l’Idée, expose les trois formes d’art (symbolique, classique, romantique), le système des arts (architecture, sculpture, peinture, musique, poésie) et la thèse de la « fin de l’art ».</p>",
+        "Référence": "<p>Hegel, <em>Esthétique</em> (éd. Hotho, 1835/1842) ; Introduction (Werke 13:25) ; Partie I, chap. I, §3.</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-origine-oeuvre-art",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_origine_de_l_oeuvre_d_art", "auteur_heidegger"],
+      "fields": {
+        "Question": "Que soutient Heidegger dans <em>L’Origine de l’œuvre d’art</em> ?",
+        "Réponse": "<p>Que l’essence de l’art est le « <strong>se-mettre-en-œuvre de la vérité</strong> ». L’œuvre ouvre un monde et dispose la terre ; elle fait événement plutôt que de représenter. Le texte analyse un temple grec, puis les souliers de Van Gogh.</p><p>Controverse d’interprétation : M. Schapiro (« The Still Life as a Personal Object », 1968) soutient qu’il s’agit des chaussures de Van Gogh lui-même, non d’une paysanne ; Heidegger répond par une note marginale (1960) ; Derrida analyse ce conflit d’attributions (<em>La vérité en peinture</em>, 1978, « Restitutions »).</p>",
+        "Référence": "<p>Heidegger, <em>L’Origine de l’œuvre d’art</em> (1935-36).</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-reproductibilite",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_oeuvre_d_art_a_l_epoque_de_sa_reproductibilite_technique", "auteur_benjamin"],
+      "fields": {
+        "Question": "Quelle est la thèse centrale de <em>L’Œuvre d’art à l’époque de sa reproductibilité technique</em> ?",
+        "Réponse": "<p>La reproduction technique détruit l’<strong>aura</strong> de l’œuvre. L’original a une valeur cultuelle, la reproduction une valeur d’exposition. La reproductibilité libère l’art de la tradition mais ouvre la voie à l’<strong>esthétisation de la politique</strong> (fascisme), à quoi doit répondre la <strong>politisation de l’art</strong>.</p>",
+        "Référence": "<p>Benjamin, <em>L’Œuvre d’art à l’époque de sa reproductibilité technique</em> (1935-36 ; 1939).</p>"
+      }
+    },
+    {
+      "id": "art-oeuvre-distinction",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Œuvres",
+      "tags": ["oeuvre_la_distinction", "auteur_bourdieu"],
+      "fields": {
+        "Question": "Que démontre Bourdieu dans <em>La Distinction</em> (1979) ?",
+        "Réponse": "<p>Que les jugements de goût fonctionnent comme des <strong>marqueurs de distinction</strong> : le goût « pur » et désintéressé est le goût des dominants, qui dénient toute fonction à l’art pour marquer leur distance au besoin. L’universalité revendiquée est un effet de l’<strong>arbitraire culturel</strong> érigé en norme.</p>",
+        "Référence": "<p>Bourdieu, <em>La Distinction. Critique sociale du jugement</em> (1979).</p>"
+      }
+    },
+    {
+      "id": "art-problematique-fin-plaisir",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique"],
+      "fields": {
+        "Question": "Problématique : « L’art n’a-t-il pour fin que le plaisir ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Thèse du plaisir</strong> : le beau plaît désintéressément (Kant, §2) ; l’art vise une satisfaction esthétique (concept moderne). <strong>Objections</strong> : l’art est aussi cognitif (Aristote, la mimésis instruit ; Bergson, l’artiste fait voir ; Heidegger, l’art met en œuvre la vérité) ; il peut être moral ou politique (Schiller, l’éducation esthétique ; Benjamin, politisation de l’art). <strong>Sortie</strong> : distinguer le plaisir esthétique (désintéressé) de l’agrément, et le rôle de l’art de sa fin.</p>",
+        "Référence": "<p>Kant, CFJ, §2 ; Aristote, <em>Poétique</em>, 4 ; Bergson, <em>Le Rire</em> ; Heidegger, <em>L’Origine de l’œuvre d’art</em>.</p>"
+      }
+    },
+    {
+      "id": "art-problematique-imiter-nature",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique"],
+      "fields": {
+        "Question": "Problématique : « L’art doit-il imiter la nature ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Oui</strong> : la mimésis est naturelle et cognitive (Aristote) ; Batteux en fait le principe unificateur des beaux-arts (imitation de la belle nature, 1746). <strong>Non</strong> : imiter n’est pas copier (Aristote déjà) ; Plotin fait remonter l’art aux <em>logoi</em> ; le romantisme lui substitue la création et l’expression ; le <em>ready-made</em> ruine le critère mimétique. <strong>Enjeu</strong> : si l’art n’imite plus, qu’est-ce qui le définit (génie, monde de l’art, institution) ?</p>",
+        "Référence": "<p>Aristote, <em>Poétique</em>, 4 et 9 ; Batteux, <em>Les Beaux-Arts…</em> (1746) ; Plotin, <em>Ennéades</em>, V.8 ; Danto, « The Artworld » (1964).</p>"
+      }
+    },
+    {
+      "id": "art-problematique-jugement-objectif",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique"],
+      "fields": {
+        "Question": "Problématique : « Le jugement de goût est-il objectif ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Objectivisme</strong> : le beau est propriété de l’être (Platon, Thomas, <em>integritas/consonantia/claritas</em>). <strong>Subjectivisme</strong> : la beauté n’existe que dans l’esprit qui contemple (Hume), mais un standard dérivé existe (le « joint verdict » des vrais juges). <strong>Universalité subjective</strong> : Kant — le jugement de goût est subjectif et pourtant exige l’assentiment de tous, sans concept. <strong>Critique sociale</strong> : Bourdieu — l’universel est la croyance des dominants.</p>",
+        "Référence": "<p>Platon, <em>Banquet</em>, 210a-212a ; Thomas, ST I, q.39, a.8 ; Hume, « Of the Standard of Taste » (1757) ; Kant, CFJ, §§6-9 ; Bourdieu, <em>La Distinction</em> (1979).</p>"
+      }
+    },
+    {
+      "id": "art-problematique-genie-don-travail",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique", "concept_genie"],
+      "fields": {
+        "Question": "Problématique : « Le génie est-il un don ou un travail ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Don</strong> : Kant — le génie est un don naturel donnant ses règles à l’art, inexplicable et inimitable (§46). <strong>Travail</strong> : Nietzsche — le culte du génie est un effet de l’envie et de la paresse, le génie est le nom d’un travail occulté (<em>Humain, trop humain</em>, 1878) ; Alain — l’idée vient en faisant, l’art est effort. <strong>Enjeu</strong> : nommer « génie », est-ce expliquer ou avouer qu’on ne peut expliquer ?</p>",
+        "Référence": "<p>Kant, CFJ, §46 ; Nietzsche, <em>Humain, trop humain</em> (1878) ; Alain, <em>Système des Beaux-Arts</em> (1920).</p>"
+      }
+    },
+    {
+      "id": "art-problematique-art-immoral",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique"],
+      "fields": {
+        "Question": "Problématique : « L’art peut-il être immoral ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Oui, et c’est un problème</strong> : Platon condamne la poésie qui nourrit les passions et l’expulse (607b) ; le <em>Portrait de Dorian Gray</em> de Wilde lie beauté et immoralité. <strong>Non / autonomie de l’art</strong> : le jugement esthétique est désintéressé et ne se règle pas sur le concept moral (Kant, §2) ; l’art a sa valeur propre (Adorno, contenu de vérité). <strong>Enjeu</strong> : si l’art est autonome, sur quoi fonder une éventuelle censure ?</p>",
+        "Référence": "<p>Platon, <em>République</em>, X, 605a-607d ; Kant, CFJ, §2 ; Adorno, <em>Théorie esthétique</em>.</p>"
+      }
+    },
+    {
+      "id": "art-problematique-tout-est-art",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Problématiques",
+      "tags": ["problematique"],
+      "fields": {
+        "Question": "Problématique : « Tout est-il art ? / Peut-on tout dire et tout faire en art ? » — quels axes mobiliser ?",
+        "Réponse": "<p><strong>Extension</strong> : <em>ready-made</em> (Duchamp, 1917), <em>pop art</em> (Warhol, 1964), art conceptuel — si tout peut être art, le critère n’est plus perceptible mais intentionnel ou institutionnel (Danto, Dickie). <strong>Limites</strong> : le critère intentionnel/institutionnel est-il suffisant (déclaration) ? l’originalité suffit-elle ? <strong>Enjeu</strong> : le passage du <em>quoi</em> (qu’est-ce que le beau ?) au <em>qui/comment</em> (qui décide, à quelles conditions ?).</p>",
+        "Référence": "<p>Duchamp, <em>Fontaine</em> (1917) ; Warhol, <em>Brillo Box</em> (1964) ; Danto, « The Artworld » (1964) ; Dickie, <em>Art and the Aesthetic</em> (1974).</p>"
+      }
+    },
+    {
+      "id": "art-exemple-fontaine-duchamp",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Exemples",
+      "tags": ["exemple", "auteur_danto", "auteur_dickie"],
+      "fields": {
+        "Question": "Que permet de penser <em>Fontaine</em> de Duchamp (1917) ?",
+        "Réponse": "<p>Le <em>ready-made</em> : un urinoir exposé comme œuvre. Si tout peut être art, le critère n’est plus perceptible mais <strong>intentionnel ou institutionnel</strong> (Danto, Dickie, Goodman). Limite : la <em>déclaration</em> suffit-elle à faire œuvre ?</p>",
+        "Référence": "<p>Duchamp, <em>Fontaine</em> (1917).</p>"
+      }
+    },
+    {
+      "id": "art-exemple-brillo-box",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Exemples",
+      "tags": ["exemple", "auteur_danto"],
+      "fields": {
+        "Question": "Que permet de penser <em>Brillo Box</em> de Warhol (1964) ?",
+        "Réponse": "<p>La <strong>méthode des indiscernables</strong> : deux objets perceptivement identiques, l’un art, l’autre non — ce qui force à chercher la différence <strong>hors de la perception</strong> (dans le « monde de l’art », Danto).</p>",
+        "Référence": "<p>Warhol, <em>Brillo Box</em> (1964) ; Danto, « The Artworld » (1964).</p>"
+      }
+    },
+    {
+      "id": "art-exemple-souliers-van-gogh",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Exemples",
+      "tags": ["exemple", "auteur_heidegger"],
+      "fields": {
+        "Question": "Que permet de penser l’exemple des souliers de Van Gogh chez Heidegger ?",
+        "Réponse": "<p>L’œuvre comme « mise en œuvre de la vérité » : les souliers ouvrent le monde de la paysanne et disposent la terre. Mais l’exemple engage aussi l’<strong>attribution</strong> du sujet (paysanne ou peintre lui-même ?) : Schapiro contre Heidegger, puis Derrida analyse ce conflit — l’interprétation est elle-même en jeu.</p>",
+        "Référence": "<p>Heidegger, <em>L’Origine de l’œuvre d’art</em> ; M. Schapiro (1968) ; Derrida, <em>La vérité en peinture</em> (1978).</p>"
+      }
+    },
+    {
+      "id": "art-exemple-zeuxis-parrhasios",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Exemples",
+      "tags": ["exemple"],
+      "fields": {
+        "Question": "Que permet de penser l’épisode de Zeuxis et Parrhasios ?",
+        "Réponse": "<p>L’<strong>illusion parfaite</strong> : Zeuxis trompe les oiseaux par des raisins peints ; Parrhasios trompe Zeuxis lui-même par un rideau peint. L’art vise-t-il l’apparence ou la vérité de l’apparence ? L’exemple interroge la mimésis et la tromperie.</p>",
+        "Référence": "<p>Pline l’Ancien, <em>Histoire naturelle</em>, XXXV.</p>"
+      }
+    },
+    {
+      "id": "art-exemple-cezanne",
+      "model": "Basic",
+      "deck": "Philosophie::Notion::Art::Exemples",
+      "tags": ["exemple", "auteur_merleau_ponty"],
+      "fields": {
+        "Question": "Que permet de penser Cézanne selon Merleau-Ponty ?",
+        "Réponse": "<p>La peinture comme <strong>rendre visible</strong> : l’art ne copie pas un donné déjà là, il fait apparaître le monde. « La peinture ne célèbre jamais d’autre énigme que celle de la visibilité. »</p>",
+        "Référence": "<p>Merleau-Ponty, <em>Le doute de Cézanne</em> (1945) ; <em>L’Œil et l’Esprit</em> (1961).</p>"
+      }
+    }
+  ]
+}

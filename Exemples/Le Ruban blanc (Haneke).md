@@ -32,7 +32,7 @@ Le film est construit comme une série d'actes de violence *non résolus* : le d
 ## Notions et concepts concernés
 
 - [[Notions/Devoir|Devoir]] — le devoir comme alibi ; agir par devoir vs selon le devoir.
-- [[Notions/État|État]] — l'autorité patriarcale et religieuse comme matrice de l'autorité politique.
+- [[Notions/Etat|État]] — l'autorité patriarcale et religieuse comme matrice de l'autorité politique.
 - [[Notions/Justice|Justice]] — la punition sans coupable ; la responsabilité diffuse.
 - [[Notions/Conscience|Conscience]] — la honte comme technique de formation du sujet.
 - [[Auteurs/Kant|Kant]] — l'éducation, le devoir, la personne comme fin.

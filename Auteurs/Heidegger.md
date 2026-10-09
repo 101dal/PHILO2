@@ -113,7 +113,7 @@ La fiche ne tranche pas : la controverse est ouverte. Ce qui est établi : les f
 ## 11. Relations aux auteurs
 
 - **[[Husserl]]** : élève puis transformation (voir §7).
-- **[[Hannah Arendt]]** : élève (1924-1926), liaison personnelle, puis critique. Arendt retourne l'Être-et-temps : le Dasein heideggérien est un être **seul** (être-pour-la-mort individualise), tandis que la condition humaine est la **pluralité** ; le monde heideggérien est un horizon de souci, tandis que le monde arendtien est un **espace public**. Arendt voit dans le rectorat le symptôme de la confusion entre pensée et action : le philosophe qui veut « agir » par la pensée devient tyrannique.
+- **[[Auteurs/Hannah Arendt|Arendt]]** : élève (1924-1926), liaison personnelle, puis critique. Arendt retourne l'Être-et-temps : le Dasein heideggérien est un être **seul** (être-pour-la-mort individualise), tandis que la condition humaine est la **pluralité** ; le monde heideggérien est un horizon de souci, tandis que le monde arendtien est un **espace public**. Arendt voit dans le rectorat le symptôme de la confusion entre pensée et action : le philosophe qui veut « agir » par la pensée devient tyrannique.
 - **[[Descartes]]** : critique du sujet pensant (le Dasein n'est pas une res cogitante), de la primauté de la connaissance théorique, de la vérité comme certitude.
 - **[[Kant]]** : lecture de la Critique de la raison pure comme ontologie finie (le temps comme forme de l'intuition), mais critique du subjectivisme transcendantal.
 - **[[Nietzsche]]** : lecture comme « dernier métaphysicien » (la volonté de puissance comme dernier mode de l'être) — lecture contestée mais structurante pour la pensée de l'être.

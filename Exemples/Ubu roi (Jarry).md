@@ -29,7 +29,7 @@ Drame d'Alfred Jarry, créé le 10 décembre 1896 au Théâtre de l'Œuvre (dire
 
 ## Notions et concepts concernés
 
-- [[Notions/État|État]] — le pouvoir sans légitimation, l'État comme machine de prédation.
+- [[Notions/Etat|État]] — le pouvoir sans légitimation, l'État comme machine de prédation.
 - [[Notions/Justice|Justice]] — la justice comme instrument du pouvoir ; la corbeille.
 - [[Notions/Art|Art]] — le grotesque comme forme de critique politique ; rire et jugement.
 - [[Notions/Liberté|Liberté]] — l'absence totale de loi comme servitude universelle.

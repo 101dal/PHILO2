@@ -106,7 +106,7 @@ L'héritage le plus profond : Hobbes invente la **théorie de l'État moderne co
 
 ## 11. Pour la dissertation
 
-- **[[Notions/État|État]]** : l'État comme artifice, la souveraineté absolue, la sécurité comme fin.
+- **[[Notions/Etat|État]]** : l'État comme artifice, la souveraineté absolue, la sécurité comme fin.
 - **[[Notions/Justice|Justice]]** : la justice comme convention, non comme nature (contre Platon et Aristote).
 - **[[Notions/Liberté|Liberté]]** : la liberté comme absence d'obstacle, la liberté politique comme sphère laissée par la loi.
 - **[[Notions/Nature|Nature]]** : l'état de nature comme construction, la nature humaine comme mécanisme.

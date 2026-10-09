@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "b149accd22e65e80",
+        "id": "a8a0b5e73e7f48c6",
         "type": "tabs",
         "children": [
           {
-            "id": "17cb577079577eb4",
+            "id": "08818a662aaaab44",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chapitres/Chapitre 3.md",
+                "file": "Cours/Cours - Etat et Justice.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Chapitre 3"
+              "title": "Cours - Etat et Justice"
+            }
+          },
+          {
+            "id": "6ee5e41887b6bd65",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Résumés de cours/Résumé - Etat et Justice.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Résumé - Etat et Justice"
+            }
+          },
+          {
+            "id": "987c5160534695e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Repères/Propriété - possession.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Propriété - possession"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -41,7 +70,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorateur de fichiers"
@@ -155,9 +186,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
@@ -166,43 +197,44 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "17cb577079577eb4",
+  "active": "6ee5e41887b6bd65",
   "lastOpenFiles": [
-    "Fiches révision/Chapitre 3.md",
-    "Chapitres/Chapitre 6.md",
-    "Chapitres/Plans.md",
-    "Chapitres/Chapitre 7.md",
-    "Chapitres/Chapitre 1.md",
-    "Notions/Conscience.md",
-    "graphify-out/cache/stat-index.w3q48mel.tmp",
-    "graphify-out/cache/ast/v0.8.39/e1f9ce9855a027e74893d1a73b4a42f33011147a61b0a6226e239ae15685e71c.json",
-    "graphify-out/cache/ast/v0.8.39/e904f85f36dc7d8ac8f5ea7c83debada861087097ef9d5b89aed4a46d2054b5e.json",
-    "graphify-out/cache/ast/v0.8.39/1c965ca80b84e60223f72bdbc6bc3d1b240b83128a07bc3d25e00d7c17d251dd.json",
-    "graphify-out/cache/ast/v0.8.39/2e49dbc9dd9036655c7d9d7ff73a0d148dafc67a93ff99bde97bac0539a31ccd.json",
-    "graphify-out/cache/ast/v0.8.39/2483f712f6e79042558f3feac852ed03abff0afdcf95cc8e2920ee394b3a4311.json",
-    "graphify-out/cache/ast/v0.8.39/8b23bfd52b4f6537518d804382073dc27d9c075c397d4d46da33bc52aacb10ec.json",
-    "graphify-out/cache/ast/v0.8.39/03c725b6e96f6eaddfdc690ac44d0ede7255abcb922df9da4f4ad76ec0f7132d.json",
-    "graphify-out/cache/ast/v0.8.39/3763503cbe5076b95f1ea84290c5c04ed3f7b15eed857421be17de3d9a91303f.json",
-    "graphify-out/cache/ast/v0.8.39/ca4c3601646bbdfb81e1560ea38f235519a0efe81013f91f2369f97a6d98aa3b.json",
-    "Exemples.md",
-    "Notions/Bonheur.md",
-    "Notions/Art.md",
-    "Méthodoloqie/La dissertation.md",
-    "Méthodoloqie/Explication de texte.md",
-    "Méthodoloqie/Problématisation.md",
+    "Cours/Cours - Etat et Justice.md",
+    "Résumés de cours/Résumé - Etat et Justice.md",
+    "Repères/Propriété - possession.md",
+    "Repères/Origine - Fondement.md",
+    "Repères/Individu - Communauté.md",
+    "Repères/Public - Privé.md",
+    "Repères/Universel - Particulier.md",
+    "Repères/En fait - En droit.md",
+    "Notions/Liberté.md",
+    "Repères/Contrainte - Obligation.md",
+    "Repères/Droit naturel - Droit positif.md",
+    "Repères/Légal - Légitime.md",
     "Travaux écrits/La raison est-elle la clé du bonheur.md",
     "Travaux écrits/Rédaction paragraphe Marx.md",
     "Travaux écrits/Rédaction Léviathan.md",
-    "Chapitres/Chapitre 2.md",
-    "Chapitres/Chapitre 5.md",
-    "Chapitres/Chapitre 4.md",
-    "Chapitres/Chapitre 3.md",
-    "Notions/Vérité.md",
-    "Notions/Travail.md",
-    "Notions/Temps.md",
-    "Notions/Technique.md",
-    "Notions/Science.md",
-    "Notions/Religion.md",
+    "Résumés de cours",
+    "Auteurs/Bodin.md",
+    "Auteurs/Weber.md",
+    "Auteurs/Kelsen.md",
+    "Repères/Égalité - Équité.md",
+    "Œuvres/Théorie de la justice.md",
+    "Sans titre.md",
+    "Notions/Etat.md",
+    "Cours",
+    "Nouveau dossier",
+    "Auteurs/Bentham.md",
+    "Notions/Justice.md",
+    "prompt_anki.txt",
+    "Nouveau Document texte.txt",
+    "anki/Philosophie.apkg",
+    "anki/Kant - objections.csv",
+    "anki/Kant - citations.csv",
+    "anki/Kant - oeuvres.csv",
+    "Notions/Art.md",
+    "anki/Kant - concepts.csv",
+    "Auteurs/Kant.md",
     "source/quartz/static/og-image.png",
     "source/quartz/static/icon.png",
     "source/docs/images/quartz-layout-tablet.png",

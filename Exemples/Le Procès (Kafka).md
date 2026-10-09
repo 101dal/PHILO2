@@ -30,7 +30,7 @@ Roman inachevé de Franz Kafka, publié en 1925 à Berlin (Verlag Die Schmiede) 
 ## Notions et concepts concernés
 
 - [[Notions/Justice|Justice]] — culpabilité sans accusation, procès sans juge, droit sans loi.
-- [[Notions/État|État]] — la bureaucratie comme forme moderne du pouvoir ; l'État sans sujet.
+- [[Notions/Etat|État]] — la bureaucratie comme forme moderne du pouvoir ; l'État sans sujet.
 - [[Notions/Liberté|Liberté]] — la liberté comme forme de la soumission ; la complicité de l'accusé.
 - [[Notions/Vérité|Vérité]] — l'indécidabilité herméneutique (« Devant la loi »).
 - [[Auteurs/Kant|Kant]] — le droit comme condition de la liberté ; objection kafkaïenne.

@@ -1,170 +1,221 @@
-## <center>Notion 7 : La justice</center>
-
-### <u>1. Définitions et Distinctions Fondamentales</u>
-
-La justice est un concept à la fois moral, social et juridique, qui revêt plusieurs significations.
-
-**A. La justice comme institution**
--   C'est l'ensemble des **institutions judiciaires** (tribunaux, magistrats) chargées d'appliquer le droit et de trancher les litiges dans une société.
--   Elle vise à faire respecter la **légalité**, c'est-à-dire la conformité aux lois écrites (le droit positif).
--   Son rôle est de passer de la vengeance privée (subjective et disproportionnée) à la **punition publique** (objective, impartiale et régulée par la loi).
-
-**B. La justice comme vertu morale**
--   C'est une **disposition intérieure**, une qualité morale qui pousse un individu à agir de manière juste et équitable, à "rendre à chacun son dû".
--   Pour **Platon**, la justice dans l'individu est l'harmonie entre les trois parties de l'âme (raison, courage, désirs), où chaque partie accomplit sa fonction sans empiéter sur les autres.
--   Pour **Aristote**, c'est une vertu du juste milieu (*mésotès*), qui consiste à trouver l'équilibre dans les relations avec autrui.
-
-**C. La justice comme idéal ou principe**
--   C'est un **idéal normatif**, un principe supérieur qui permet de juger si les lois et les actions sont justes ou non.
--   C'est au nom de cet idéal de justice que l'on peut critiquer des lois existantes et les considérer comme "injustes" (ex: les lois de Nuremberg).
--   Cette distinction est au cœur de l'opposition entre le **droit positif** (les lois telles qu'elles sont) et le **droit naturel** (les principes de justice universels et immuables).
-
+---
+type: notion
+tags: [justice, droit, politique, vertu]
 ---
 
-### <u>2. Problématiques Centrales</u>
+# La justice
 
--   **Qu'est-ce qu'une loi juste ?** Une loi est-elle juste parce qu'elle est légale, ou doit-elle être conforme à un idéal de justice supérieur ?
--   **Le droit peut-il être injuste ?** A-t-on le droit, voire le devoir, de désobéir à une loi que l'on juge injuste (droit de résistance, désobéissance civile) ?
--   **La justice consiste-t-elle dans l'égalité ou l'équité ?** Faut-il traiter tout le monde de la même manière (égalité stricte) ou faut-il tenir compte des différences et des mérites de chacun (équité, proportionnalité) ?
--   **La justice est-elle naturelle ou conventionnelle ?** Le sens de la justice est-il inné en l'homme, ou est-il une pure construction sociale et culturelle ?
+## 1. Définition et étymologie
 
----
+**Grec : *dikē* et *themis*.** *Themis* (θέμις, de *tithenai*, « poser, établir ») est l'**ordre établi**, la règle immémoriale et divine, antérieure à toute décision humaine ; chez Homère, elle est le domaine des rois et de Zeus. *Dikē* (δίκη, rattaché à *deiknymi*, « montrer, indiquer » — étymologie discutée, ⚠️ À vérifier) est l'indication du droit, le jugement qui tranche un litige, puis la justice comme vertu et comme ordre. Hésiode fait de *Dikē* la fille de Zeus et de Thémis. Le grec superpose donc un **ordre sacré** (*themis*) et un **acte de partage et de jugement** (*dikē*) manifesté dans les conflits.
 
-### <u>3. Grandes Thèses et Auteurs</u>
+**Latin : *ius*, *iustum*, *iustitia*.** De *ius* (le droit, ce qui est dû ; étymologie incertaine, ⚠️ À vérifier) viennent *iustus* et *iustitia*. Deux formules romaines canoniques : « *Ius est ars boni et aequi* » — « le droit est l'art du bon et de l'équitable » (Ulpien, *Digeste*, I, 1, 1) — et « *Iustitia est constans et perpetua voluntas ius suum cuique tribuendi* » — « la volonté constante de rendre à chacun son droit » (*Digeste*, I, 1, 10).
 
-#### **I. Le fondement de la justice et du droit**
+**Allemand : *Recht*.** *Gerechtigkeit* est la justice (vertu, idéal) ; *Recht* recouvre à la fois le **droit objectif**, le **droit subjectif** et le sens de « juste, rectiligne » (racine *rectus*). Cette indissociation du légal et du juste explique que [[Auteurs/Kant|Kant]] et [[Auteurs/Hegel|Hegel]] pensent le droit comme *existence de la liberté*.
 
--   **Platon et la justice comme ordre naturel**
-    -   Dans *La République*, Platon établit un parallèle entre la justice dans l'âme et la justice dans la Cité. Une Cité juste est une Cité où chaque classe (gardiens, guerriers, producteurs) accomplit la fonction qui lui est propre par nature, sous la direction des plus sages (les philosophes-rois).
-    -   La justice n'est pas une convention, mais la réalisation d'un **ordre idéal et naturel**. Les lois de la Cité doivent être le reflet de cette Idée de Justice.
-    -   **Mythe de Gygès :** Glaucon raconte ce mythe pour défendre la thèse selon laquelle personne n'est juste volontairement. Si l'on avait un anneau d'invisibilité, même le plus juste des hommes commettrait des injustices, car il n'aurait plus à craindre la punition. Cela suggère que c'est la contrainte des lois, et non un sens inné de la justice, qui nous pousse à agir justement.
+**Trois sens et ambiguïtés.** 1) **Vertu morale** : disposition à rendre à chacun son dû. 2) **Institution** : appareil judiciaire qui applique le droit positif et substitue à la vengeance privée une punition publique réglée. 3) **Idéal normatif** : principe supérieur au nom duquel on juge une loi juste ou injuste. Le mot *décrit* et *prescrit*, d'où trois confusions : réduire la justice à la **légalité** ; à l'**égalité**, alors que le grec la pense comme ordre et proportion ; à la vertu individuelle, alors que le sens moderne est institutionnel. Tenir ensemble vertu, institution et idéal est déjà philosopher : Platon a bâti sa théorie sur leur analogie.
 
--   **Les théories du contrat social (Hobbes, Locke, Rousseau)**
-    -   La justice et le droit ne sont pas naturels mais **conventionnels**, issus d'un **contrat social**.
-    -   Pour **Locke**, l'État est institué pour garantir la justice en remplaçant la vengeance privée par un **arbitre impartial**. Sa fonction est de protéger les droits naturels (vie, liberté, propriété) que les individus possèdent déjà. La loi est juste si elle respecte ces droits.
-    -   Pour **Rousseau**, la justice émane de la **volonté générale**, qui est toujours droite et vise le bien commun. La loi est l'expression de cette volonté, donc être juste, c'est obéir à la loi que l'on s'est donnée en tant que citoyen.
+## 2. Problématiques fondamentales
 
--   **Le positivisme juridique (Hans Kelsen)**
-    -   Cette approche refuse de fonder le droit sur la morale ou un droit naturel.
-    -   Une norme juridique (une loi) est valide non pas parce qu'elle est juste, mais parce qu'elle a été produite conformément à une norme supérieure (la Constitution, par exemple).
-    -   La justice est une notion relative et subjective, elle ne peut pas être le fondement de la validité du droit. Le droit est un système de normes hiérarchisées, indépendant de la morale.
+- **Droit naturel ou positif ?** Des principes universels antérieurs aux lois, ou rien de juste hors de ce que la loi déclare tel ? Peut-on dire une loi *injuste* sans étalon supérieur au droit écrit ?
+- **Juste et légal coïncident-ils ?** « Juste » = « conforme à la loi », ou la loi doit-elle être jugée à l'aune d'un juste qu'elle ne crée pas ? Matrice du droit de résistance et de la [[Concepts/Désobéissance civile|désobéissance civile]].
+- **Égalité ou équité ?** Traiter tous de la même façon (égalité arithmétique) ou proportionner au mérite, au besoin, à la contribution (égalité géométrique, équité) ? Voir [[Repères/Égalité - Équité|Égalité / Équité]].
+- **Justice ou force ?** Thrasymaque (la justice = l'intérêt du plus fort), Calliclès (*Gorgias*, 483a-484c), Thucydide (dialogues des Méliens : « les forts font ce qu'ils peuvent, les faibles subissent ce qu'ils doivent », *Histoire*, V, 89 — réformulation), Pascal (« la justice sans la force est impuissante, la force sans la justice est tyrannique », *Pensées*).
+- **Juste ou utile ?** Une règle est juste parce qu'elle maximise le bonheur, ou parce qu'elle respecte des droits indépendants du calcul ? Conflit du conséquentialisme et de la déontologie.
+- **Universalisme ou relativisme ?** Exigence valable partout, ou conception propre à chaque société ?
+- **Justice et bien ?** Neutralité entre les conceptions du bien, ou présupposé d'un bien commun (communautariens, [[Auteurs/Hegel|Hegel]]) ?
 
-#### **II. Les formes de la justice : Égalité et Équité**
+## 3. Distinctions conceptuelles
 
--   **Aristote et la distinction des justices**
-    -   Dans *l'Éthique à Nicomaque*, Aristote distingue deux formes principales de justice :
-        1.  **La justice corrective (ou commutative) :** Elle règle les échanges et répare les torts. Elle suit une **égalité arithmétique (stricte)**. Si A vole 10 à B, la justice corrective consiste à rendre 10 à B, sans considération de leur statut social ou de leur mérite.
-        2.  **La justice distributive :** Elle règle la répartition des biens, des honneurs et des charges dans la Cité. Elle suit une **égalité géométrique (proportionnelle)**. Il s'agit de distribuer "à chacun selon son mérite". Il serait injuste de donner la même part à celui qui a beaucoup contribué et à celui qui n'a rien fait.
+- **Juste / légal.** *Légal* = conforme au droit positif ; *juste* = mesurable à un critère supérieur. La notion de justice peut être retournée contre la loi : « *lex injusta non est lex* » (formule scolastique, ⚠️ À vérifier dans sa lettre).
+- **Légal / légitime.** Conformité à une norme juridique / justification d'un pouvoir ou d'une norme. Un ordre peut être légal sans être légitime ; une action illégale (désobéissance) peut être légitime. Voir [[Concepts/Légitimité|Légitimité]] et [[Repères/Légal - Légitime|Légal / Légitime]].
+- **Égalité / équité.** L'égalité applique la règle uniformément ; l'équité la corrige au cas singulier (Aristote, *Éthique à Nicomaque*, V, 10) ou, chez Rawls, traite différemment au bénéfice des défavorisés.
+- **Distributive / corrective.** La première répartit selon une égalité *géométrique* (proportionnelle au mérite) ; la seconde répare les échanges selon une égalité *arithmétique*, sans considérer les personnes.
+- **Procédurale / substantielle.** Le résultat est jugé par la procédure (élections, marché, procès) / par des critères indépendants (mérite, besoin, égalité). Rawls distingue procédure *parfaite*, *imparfaite*, *pure*.
+- **En fait / en droit.** De fait, inégalités et injustices ; en droit, liberté et égalité proclamées. Le passage de l'un à l'autre est le problème politique. Voir [[Repères/En fait - En droit|En fait / En droit]].
+- **Justice / charité.** La justice est **due** : exigible, coercitive ; la charité est **gratuite**, sans droit corrélatif. Confondre les deux transforme le don en dette ou dissout la justice dans la bienfaisance.
 
--   **John Rawls et la théorie de la justice comme équité**
-    -   Pour déterminer les principes d'une société juste, Rawls imagine une situation hypothétique, la **"position originelle"**, où des individus doivent choisir ces principes sous un **"voile d'ignorance"**. Ils ignorent leur future place dans la société, leur classe sociale, leurs talents, leur sexe, etc.
-    -   Placés dans cette situation d'impartialité, les individus choisiraient deux principes :
-        1.  **Le principe d'égale liberté :** Chaque personne doit avoir un droit égal à l'ensemble le plus étendu de libertés fondamentales, compatible avec les mêmes libertés pour tous.
-        2.  **Le principe de différence :** Les inégalités sociales et économiques ne sont justifiées que si elles sont (a) attachées à des positions ouvertes à tous dans des conditions d'égalité des chances, et (b) au plus grand bénéfice des membres les plus désavantagés de la société.
-    -   La justice n'est donc pas l'égalité stricte, mais une **équité** qui accepte certaines inégalités si elles améliorent le sort des plus démunis.
+## 4. Histoire conceptuelle
 
-#### **III. La critique de la justice**
+**Hésiode et Anaximandre.** Chez Hésiode (*Travaux et Jours*), *Dikē* est l'ordre voulu par Zeus : à la violence du faucon répond la justice du travail et du serment. Chez Anaximandre (fragment B 1), les choses « paient mutuellement le châtiment et la réparation de leur injustice selon l'ordre du temps » : la *dikē* devient **loi cosmique** — naître, c'est sortir de l'illimité (*apeiron*) et devoir réparation.
 
--   **Karl Marx et la justice comme idéologie bourgeoise**
-    -   Le droit et la justice ne sont pas des idéaux neutres. Dans une société capitaliste, ils sont des instruments de la **superstructure idéologique** qui servent à maintenir et à légitimer la domination de la bourgeoisie.
-    -   L'idée d'égalité des droits est une fiction qui masque l'inégalité réelle des conditions matérielles. Parler de justice dans un système intrinsèquement fondé sur l'exploitation est un leurre. La vraie justice passe par l'abolition des classes sociales.
+**Platon.** Après le défi de Glaucon (II, 357a-362c) et l'anneau de Gygès (359d-360b), Socrate définit la justice comme « faire son propre travail et ne pas se mêler de celui d'autrui » (IV, 433a), par analogie entre les trois parties de l'âme et les trois classes de la cité : **harmonie fonctionnelle**, non convention.
 
--   **Nietzsche et la justice comme expression de la force**
-    -   La justice n'est pas un idéal transcendant. Elle est toujours l'expression d'un rapport de forces. Dans l'histoire, ce sont les puissants (les "maîtres") qui ont d'abord défini ce qui était juste, en fonction de leurs propres intérêts. La justice est ce qui est utile à la préservation et à l'accroissement de leur puissance.
+**Aristote.** La justice devient une **vertu éthique** : justice générale (la vertu tout entière envers autrui), justice particulière distributive et corrective, équité comme correctif de la loi, partage du juste naturel et du juste légal (*Éthique à Nicomaque*, V, 1130a-1138a).
 
----
+**Stoïciens et Cicéron.** Le stoïcisme fonde la justice sur la **loi naturelle** : la droite raison répandue dans la nature, identique à la raison divine. Cicéron : « la vraie loi est la droite raison conforme à la nature, répandue en tous, constante, éternelle » (*De re publica*, III, 22, 33 ; *De legibus*, I, 6, 18 — ⚠️ traduction à recouper).
 
-### <u>4. Repères Conceptuels à Mobiliser</u>
+**Droit romain.** Ulpien fixe les *praecepta iuris* — « vivre honnêtement, ne pas léser autrui, rendre à chacun son dû » (*Digeste*, I, 1, 10, 1) — et la définition de la justice citée plus haut ; la justice devient vertu du juriste, articulée à l'*aequitas*.
 
--   **Légal / Légitime :** La distinction centrale. La justice institutionnelle vise la légalité, mais celle-ci est-elle toujours légitime ?
--   **En fait / En droit :** En fait, des injustices existent. En droit, tous les hommes sont égaux. Comment passer de l'un à l'autre ?
--   **Universel / Particulier :** La justice est-elle un principe universel ou est-elle toujours relative à une société particulière ?
--   **Égalité / Identité :** La justice requiert-elle de traiter les gens de manière égale (en respectant leurs différences) ou de manière identique (en niant leurs différences) ?
--   **Principe / Conséquence :** Une action est-elle juste en principe (parce qu'elle respecte une règle) ou en fonction de ses conséquences (parce qu'elle maximise le bien-être) ?
--   **Origine / Fondement :** Quelle est l'origine du sentiment de justice (la pitié, la société) et quel est le fondement du droit (la raison, le contrat) ?
+**Augustin et Thomas d'Aquin.** La justice véritable est amour de Dieu et conformité à l'ordre divin : « la justice ôtée, que sont les royaumes sinon de grandes brigandages ? » (*La Cité de Dieu*, IV, 4). Thomas hiérarchise la loi — *aeterna*, *naturalis*, *humana*, *divina* — et la définit comme « ordonnance de la raison en vue du bien commun, promulguée par celui qui a charge de la communauté » (*Somme théologique*, I-II, q. 90, a. 4).
 
----
+**Ockham, Grotius.** Le volontarisme nominaliste fait dépendre la justice du **commandement divin**. Puis *De iure belli ac pacis* (1625) fonde un droit naturel valable « même si nous accordions qu'il n'y a pas de Dieu » (*etiamsi daremus Deum non esse*, Prolégomènes, §11) : sécularisation décisive.
 
-### <u>5. Approfondissement ENS</u>
+**Contractualismes.** Pas de juste hors de la loi du souverain ([[Auteurs/Hobbes|Hobbes]]) ; protection des droits naturels ([[Auteurs/Locke|Locke]]) ; justice issue de la [[Concepts/Volonté générale|volonté générale]] ([[Auteurs/Rousseau|Rousseau]]).
 
-#### **5.1. Aristote, Éthique à Nicomaque, livre V : la justice comme vertu totale et ses espèces**
+**Kant et Hegel.** Kant pense la justice comme **droit** : conditions de coexistence des libertés selon une loi universelle, la coercition la distinguant de la morale. Hegel l'inscrit dans l'**esprit objectif** : elle s'accomplit dans la *Sittlichkeit* (famille, société civile, État), non dans la seule légalité.
 
-La localisation est vérifiable : *Éthique à Nicomaque*, livre V (1130a-1138a). Trois niveaux :
+**Critiques.** [[Auteurs/Bentham|Bentham]] rabat la justice sur l'utilité, [[Auteurs/Mill|Mill]] la concilie avec l'utilité ; [[Auteurs/Marx|Marx]] la dénonce comme **idéologie** de classe, [[Auteurs/Nietzsche|Nietzsche]] comme **rapport de forces**.
 
-1. **La justice au sens général** (V, 1-2, 1129b) : la justice est la vertu *complète* à l'égard d'autrui — « la justice est la seule des vertus qui semble être le bien d'autrui, parce qu'elle est relative à autrui ». Elle n'est pas une vertu *parmi* d'autres mais la totalité de la vertu *en tant qu'elle concerne autrui*. Son contraire n'est pas un excès ou un défaut (elle n'est pas une *mésotès* au sens ordinaire) mais l'injustice comme prise de plus que sa part.
-2. **La justice particulière** se divise en deux espèces (V, 2-4, 1130b-1132b) :
-   - **Distributive** : répartition des honneurs, richesses et autres biens divisibles entre les membres de la communauté. Elle suit l'**égalité géométrique** (proportionnelle) : le rapport entre les parts doit égaler le rapport entre les mérites. Elle suppose un critère du mérite, qui varie selon les régimes (liberté dans la démocratie, richesse dans l'oligarchie, noblesse dans l'aristocratie — V, 3, 1131a).
-   - **Corrective** (ou commutative) : elle intervient dans les transactions privées et répare les torts. Elle suit l'**égalité arithmétique** : le juge ne considère pas le mérite des parties mais seulement la perte et le gain, et rétablit l'égalité du milieu (le juge qui condamne un vol de 10 drachmes rend 10 drachmes, que le voleur soit riche ou pauvre).
-3. **La justice comme réciprocité** (V, 5, 1132b-1133b) : Aristote discute la définition pythagoricienne du juste (« souffrir ce qu'on a fait à autrui ») et la corrige : la réciprocité juste n'est pas la simple représaille mais la proportion dans l'échange — c'est le fondement de la justice commerciale et de la monnaie comme mesure conventionnelle.
+**XXᵉ siècle et contemporains.** [[Auteurs/Kelsen|Kelsen]] sépare **validité** et **justice** ; [[Auteurs/Herbert Hart|Hart]] distingue droit et morale tout en admettant un « contenu minimal » de droit naturel ; [[Auteurs/Ronald Dworkin|Dworkin]] réintroduit l'interprétation morale (« le droit comme intégrité »). Puis [[Auteurs/Rawls|Rawls]], [[Auteurs/Nozick|Nozick]], [[Auteurs/Michael Walzer|Walzer]], les communautariens ([[Auteurs/Michael Sandel|Sandel]], MacIntyre), Sen (capabilités) et les féministes (Okin, Nussbaum).
 
-**L'équité (*epieikeia*)** : V, 10 (1137a-b). L'équité n'est pas une justice différente mais un **correctif de la loi là où la loi fait défaut en raison de sa généralité**. Argument : la loi est nécessairement universelle, mais les cas particuliers ne se laissent pas réduire à la règle ; le législateur a légiféré *pour l'ensemble des cas*, l'équitable corrige « comme le plomb des règles des Lesbiens » (la règle souple qui épouse la pierre). Conséquence : l'équitable est juste, *supérieur même au juste légal*, mais non supérieur au juste en soi. C'est la distinction canonique entre **égalité** (application de la règle) et **équité** (correction de la règle au cas particulier) — ne pas confondre avec l'usage rawlsien de « justice as fairness » (voir 5.2).
+## 5. Grandes conceptions
 
-**Justice naturelle et justice légale** (V, 7, 1134b) : Aristote admet une part de justice « naturelle » (ayant partout la même force) et une part « légale » (conventionnelle), mais avec une subtilité : même le naturel est *variable* chez nous comme la mesure des corps change selon les lieux. Le droit naturel aristotélicien n'est donc pas un code immuable — nuance importante contre une lecture simpliste de l'opposition nature/convention.
+### 5.1 Platon : la justice comme ordre fonctionnel
 
-#### **5.2. Rawls, A Theory of Justice (1971) : la justice comme équité**
+**Thèse.** La justice est l'ordre qui fait que chaque partie d'un tout — âme ou cité — accomplit sa fonction propre. **Problème (Glaucon).** Pourquoi être juste si l'injuste muni d'un anneau d'invisibilité prospère ? **Argument.** Par analogie entre les trois parties de l'âme (raison, courage, désir) et les trois classes (philosophes, gardiens, producteurs), la justice est *to ta hautou prattein*, « faire son propre travail ». **Passage.** [[Œuvres/République|République]], II, 357a-362c ; II, 359d-360b (Gygès) ; IV, 433a et 434d ; IV, 434d-435a (analogie) ; V, 473c-d (roi-philosophe). **Objection.** Hiérarchie figée et sacrifice du bonheur individuel à l'ordre ? **Réponse.** L'ordre est la condition du bonheur de chacun. **Difficulté.** L'analogie cité/âme est-elle légitime ? La justice comme « ordre » est-elle une justice ou une hiérarchie fonctionnelle ?
 
-Localisation vérifiable : *A Theory of Justice*, Harvard University Press, 1971 ; trad. fr. *Théorie de la justice*, Seuil, 1987.
+### 5.2 Aristote : justice générale, particulière, équité
 
-- **La position originelle** (§ 24) : situation hypothétique où des parties libres et rationnelles choisissent les principes de justice des institutions de base de la société. Ce n'est pas un contrat historique mais un **dispositif de représentation** : il modélise ce que des citoyens libres et égaux choisiraient en conditions équitables.
-- **Le voile d'ignorance** : les parties ignorent leur place dans la société, leur classe, leur fortune, leurs talents, leur conception du bien, la génération à laquelle elles appartiennent. Elles savent seulement : la psychologie et la sociologie humaines, le fait du pluralisme des conceptions du bien, et les circonstances de la justice (rareté modérée). Fonction : neutraliser les biais qui rendraient les principes l'expression d'un intérêt particulier. Voir [[Concepts/Voile d'ignorance|Voile d'ignorance]].
-- **Les deux principes** (§ 11) :
-  1. Chaque personne a un droit égal au système le plus étendu de libertés de base égales pour tous, compatible avec le même système pour tous.
-  2. Les inégalités sociales et économiques doivent satisfaire deux conditions : (a) attachées à des positions et fonctions ouvertes à tous selon la **juste égalité des chances** ; (b) au **plus grand bénéfice des membres les moins avantagés** (principe de différence).
-- **Priorité lexicographique** : le premier principe a priorité sur le second, et la juste égalité des chances sur le principe de différence. On ne peut donc pas *acheter* des libertés de base par des gains matériels — c'est ce qui distingue Rawls de tout utilitarisme.
-- **L'équilibre réfléchi** (§ 4) : méthode de justification — ajustement mutuel entre nos jugements intuitifs et les principes, sans privilège absolu ni pour l'intuition ni pour la théorie.
+**Thèse.** La justice est une vertu **complète à l'égard d'autrui**, découpée en justice générale et particulière. **Problème.** Tenir ensemble l'unité de la justice et la pluralité de ses espèces ? **Argument.** La justice particulière se divise en **distributive** (égalité géométrique ; le critère du mérite varie selon le régime, V, 3, 1131a) et **corrective** (égalité arithmétique ; le juge rétablit le milieu sans considérer les personnes). L'**équité** (*epieikeia*, V, 10, 1137a-b) corrige la loi dans sa généralité, « comme la règle de plomb des Lesbiens ». Le juste **naturel** a partout la même force mais est variable « chez nous » ; le juste **légal** est conventionnel (V, 7, 1134b). **Passage.** [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]], V, 1129b-1138a. **Objection.** Si le mérite est relatif au régime, aucun critère universel ? **Réponse.** Le juste naturel fournit un noyau stable (réciprocité proportionnée). **Difficulté.** Quel contenu exact si la mesure du juste varie comme celle des corps ?
 
-#### **5.3. Rawls contre l'utilitarisme**
+### 5.3 Stoïciens et Cicéron : la loi naturelle
 
-Rawls construit sa théorie *contre* l'utilitarisme classique (Bentham, puis Mill dans *Utilitarianism*, 1861). Trois arguments :
+**Thèse.** Une loi naturelle universelle, la droite raison, est la norme des lois écrites. **Problème.** Fonder un droit valable pour tous par-delà les législations particulières ? **Argument.** La nature est ordonnée par la raison divine ; l'homme y participe : vivre justement, c'est vivre selon la nature. Cicéron identifie la loi véritable à la raison droite, universelle et constante, et soutient qu'une loi injuste n'est pas une loi. **Passage.** [[Auteurs/Cicéron|Cicéron]], *De re publica*, III, 22, 33 ; *De legibus*, I, 6, 18 (⚠️ à recouper). **Objection.** Un droit rationnel devrait produire l'accord : or les peuples divergent. **Réponse.** La divergence vient de la coutume ; ou le juste naturel comporte une part de variabilité. **Difficulté.** Passer de l'*être* à l'*obligation* sans le sophisme naturaliste que relèvera Hume.
 
-1. **La séparabilité des personnes** : l'utilitarisme agrège les satisfactions dans une somme unique et ne reconnaît pas « la distinction entre les personnes » (§ 5). Il peut donc justifier de sacrifier certains au bien-être de la majorité — ce que la position originelle exclut, car sous le voile d'ignorance personne n'accepterait d'être la victime possible de l'agrégation.
-2. **Téléologie vs déontologie** : l'utilitarisme définit le bien (le bonheur agrégé) indépendamment du juste, puis ordonne le juste au bien. Rawls inverse : le juste a priorité, le bien est choisi *sous* contrainte des principes de justice.
-3. **Conséquence** : pour l'utilitarisme, la justice est une vertu *dérivée* (utile en général, sacrifiable en cas particulier) ; pour Rawls, la justice est la *première vertu des institutions sociales* (§ 1) — les vérités et la liberté ne se négocient pas au nom du bien-être agrégé.
+### 5.4 Augustin et Thomas d'Aquin : la justice ordonnée à Dieu
 
-**Objection à Rawls** (voir 5.4) : le principe de différence lui-même agrège — il maximise le sort des plus défavorisés sans exiger d'améliorer *chacun*.
+**Thèse.** La justice véritable est amour de Dieu et conformité à la loi éternelle ; la justice humaine n'en est qu'une participation. **Problème.** Fonder la justice si les lois humaines sont faillibles ? **Argument.** Sans justice, un royaume n'est qu'un brigandage ; Thomas hiérarchise la loi (*aeterna*, *naturalis*, *humana*, *divina*) et la définit par l'ordination de la raison au bien commun. **Passage.** *La Cité de Dieu*, IV, 4 ; *Somme théologique*, I-II, q. 90-91. **Objection.** Justice hétéronome et inaccessible aux non-croyants ? **Réponse.** Thomas maintient une *lex naturalis* connaissable par la raison. **Difficulté.** Après la sécularisation, que reste-t-il de la loi éternelle comme fondement ?
 
-#### **5.4. Nozick : la critique libérale (Entitlement Theory)**
+### 5.5 Hobbes : la justice comme convention
 
-Robert Nozick, *Anarchy, State, and Utopia* (1974), ch. 7 (« Distributive Justice »). La théorie du titre (entitlement theory) repose sur trois principes :
-1. **Justice dans l'acquisition** : appropriation originelle légitime si elle respecte la « clause lockéenne » (approprier sans aggraver la situation d'autrui).
-2. **Justice dans le transfert** : tout échange volontaire est juste.
-3. **Redressement** (rectification) : réparation des acquisitions ou transferts injustes passés.
+**Thèse.** Ni juste ni injuste avant le souverain ; la justice est l'accomplissement des conventions. **Problème.** Fonder la justice sans sociabilité naturelle ni loi divine accessible ? **Argument.** Dans l'état de nature, « là où il n'y a pas de puissance commune, il n'y a pas de loi ; là où il n'y a pas de loi, rien n'est injuste » (*Léviathan*, XIII). La justice consiste à tenir ses conventions ; elle présuppose le pouvoir coercitif qui rend les pactes crédibles. **Passage.** [[Œuvres/Léviathan|Léviathan]], XIII ; XV (justice = conventions) ; XVII (contrat). **Objection.** Une justice purement légale ne peut critiquer une loi tyrannique. **Réponse.** Hobbes l'assume : la sécurité est le bien premier. **Difficulté.** Le droit inaliénable à la vie n'est-il pas un coin naturaliste dans l'édifice conventionnaliste ?
 
-**Argument central contre Rawls :** la distinction entre principes **historiques** (la justice d'une distribution dépend de *comment* elle s'est produite) et principes à **motif** (*patterned*) ou de **fin** (*end-state*) — la distribution rawlsienne est à motif (« à chacun selon la différence »). L'exemple de Wilt Chamberlain : si la distribution D1 est juste et que des millions de spectateurs versent volontairement 25 cents pour voir jouer Chamberlain, la distribution D2 (Chamberlain enrichi) est juste *sans* correspondre au motif — donc toute redistribution pour restaurer le motif viole les droits. Corollaires : l'État minimal seul est légitime ; toute redistribution au-delà est une violation des droits ; imposer le travail d'autrui (par l'impôt sur le revenu) s'apparente à un travail forcé. Contre le principe de différence : traiter les talents comme un « bien commun » revient à traiter les personnes comme des moyens.
+### 5.6 Locke : la justice protectrice des droits naturels
 
-**Réplique possible :** les « transferts volontaires » s'inscrivent dans des structures de pouvoir qui rendent le consentement formel inégal — l'argument historique de Nozick suppose un état initial juste dont l'existence est douteuse (et Nozick lui-même admet que la rectification est indéterminée).
+**Thèse.** Les droits naturels (vie, liberté, propriété) préexistent à l'État, qui les protège. **Problème.** Limiter un pouvoir nécessaire au règlement des conflits ? **Argument.** L'état de nature est déjà moral mais manque d'un **juge impartial** ; l'État remplace la vengeance privée. Le pouvoir est une **fiducie** révocable : violer la confiance justifie la résistance. **Passage.** [[Œuvres/Second Traité du gouvernement civil|Second Traité du gouvernement civil]], II, §4 ; XIII, §149 (*trust*) ; XIX, §§221-222. **Objection.** Le peuple juge de sa propre cause ? **Réponse.** La résistance n'est légitime qu'en dernier recours. **Difficulté.** La propriété fondée sur le travail ne se heurte-t-elle pas aux inégalités qu'elle engendre ?
 
-#### **5.5. Walzer : les sphères de justice (mention)**
+### 5.7 Rousseau : la justice comme volonté générale
 
-Michael Walzer, *Spheres of Justice* (1983) : il n'existe pas de bien unique de la justice (ni le bien-être utilitariste, ni les droits nozickiens). Les biens sociaux (sécurité, argent, office, éducation, reconnaissance) ont chacun leur **signification sociale** et donc leur **critère distributif propre** : l'argent se distribue par le marché, l'office par la qualification, l'amour par la affection. L'injustice n'est pas l'inégalité mais la **tyrannie** : le passage d'un bien à l'autre (acheter l'office, acheter le pardon) — d'où l'**égalité complexe** : l'inégalité dans une sphère est acceptable si elle ne se convertit pas en domination dans les autres. Walzer s'oppose ainsi à la fois à Rawls (un principe unique) et à Nozick (une seule sphère, le marché).
+**Thèse.** La justice émane de la [[Concepts/Volonté générale|volonté générale]] ; obéir à la loi juste, c'est obéir à la loi qu'on s'est donnée. **Problème.** Comment la loi commune est-elle juste, et non somme des intérêts privés ? **Argument.** La volonté générale vise l'intérêt commun ; la loi est « l'expression de la volonté générale » (*Contrat social*, II, 6), et le récalcitrant « sera contraint par tout le corps » — « on le forcera d'être libre » (I, 7, ⚠️ À vérifier). **Passage.** [[Œuvres/Contrat social|Contrat social]], I, 6-7 ; II, 3-6. **Objection.** Matrice du despotisme (Constant, 1819) ? **Réponse.** Contrainte légale que le citoyen s'impose au nom de l'intérêt commun. **Difficulté.** Garantir que la volonté générale ne se confonde pas avec la volonté de tous ni avec celle de son interprète ?
 
-#### **5.6. Justice procédurale vs justice substantielle**
+### 5.8 Kant : le droit comme coexistence des libertés
 
-Distinction transversale :
-- **Substantielle** : la justice d'un résultat est jugée par des critères indépendants de la procédure qui l'a produite (mérite, besoin, égalité).
-- **Procédurale** : la justice dépend de la procédure elle-même. Rawls distingue (TJ, § 28) trois cas : procédure **parfaite** (il existe un critère indépendant et une procédure qui le réalise à coup sûr — ex. le partage du gâteau : couper en deux et choisir), procédure **imparfaite** (critère indépendant mais procédure faillible — le procès pénal : la vérité est le critère, le procès peut condamner un innocent), procédure **pure** (aucun critère indépendant — le pari équitable : le résultat est juste *parce que* la procédure l'a produit).
+**Thèse.** La justice (le droit) est l'ensemble des conditions sous lesquelles la liberté de chacun coexiste avec celle de tous selon une loi universelle. **Problème.** Fonder le droit sur la raison sans le confondre avec la morale ? **Argument.** L'impératif catégorique fonde l'égalité morale des personnes (« traiter l'humanité toujours en même temps comme une fin, jamais simplement comme un moyen », *Fondements*, 4:429) ; la *Doctrine du droit* (1797) définit le droit par la coexistence des libertés et le distingue de la morale par la **coercition légitime**. **Passage.** *Fondements*, 4:421, 4:429 ; *Doctrine du droit* (⚠️ formulation exacte à recouper). **Objection.** Droit formel : il ne dit pas quoi distribuer. **Réponse.** La formalité garantit l'égale liberté. **Difficulté.** Dériver des contenus déterminés (propriété, peine) du seul principe formel ?
 
-**Enjeu** : la justice libérale moderne est largement procédurale (élections, marchés, procès équitables) ; la critique marxiste et la critique nozickienne se rejoignent pour dire qu'une procédure équitable peut produire des résultats injustes — mais pour des raisons opposées (Marx : la procédure masque l'exploitation ; Nozick : le résultat juste est celui que la procédure a produit, même inégal).
+### 5.9 Hegel : *Sittlichkeit* et le conflit des deux droits
 
-#### **5.7. Antigone : droit naturel et droit positif**
+**Thèse.** La justice s'accomplit dans l'éthique concrète ; le conflit tragique oppose deux droits également légitimes. **Problème.** Que faire quand deux légitimités s'affrontent ? **Argument.** Le droit est « l'existence de la libre volonté » ; la *Sittlichkeit* intègre famille, société civile et État. Dans [[Exemples/Antigone (Sophocle)|Antigone]], la loi divine de la famille et la loi humaine de l'État sont deux droits substantiels, chacun unilatéral en s'absolutisant. **Passage.** *Phénoménologie de l'Esprit*, « L'esprit véritable » ; *Esthétique* ; *Principes de la philosophie du droit*, §§257 s. **Objection.** Dissolution des responsabilités en « collision » anonyme ? **Réponse.** Le héros tragique est coupable parce qu'il choisit. **Difficulté.** L'usage scolaire (droit naturel contre positif) est un contresens à écarter.
 
-Tragédie de **Sophocle**, *Antigone* (représentée vers 441 av. J.-C.). Face à Créon, qui a interdit d'ensevelir Polynice au nom de la loi de la cité, Antigone invoque les « lois non écrites et infaillibles des dieux » (v. 450-455 ; numérotation variable selon les éditions). Le conflit n'est pas entre le juste et l'injuste mais entre **deux légitimités** : la loi positive (édictée, datée, révocable) et le droit divin-familial (non écrit, éternel).
+### 5.10 Utilitarisme : justice et utilité
 
-**Précision importante (niveau de discours) :** Antigone n'est pas une théoricienne du droit naturel ; c'est un personnage tragique. L'interprétation canonique est celle de **Hegel** (*Phénoménologie de l'Esprit*, section sur l'esprit authentique, et *Esthétique*) : le conflit n'oppose pas le juste au faux mais **deux droits substantiels également légitimes** — la loi divine de la famille et la loi humaine de l'État — dont chacun, en s'absolutisant, devient unilatéral et coupable. La tragédie n'est donc pas la victoire du droit naturel sur le positif, mais la destruction mutuelle de deux justes partiels. Distinguer : ce que dit le texte (revendication d'Antigone) / l'interprétation hégélienne (conflit de droits) / l'usage scolaire (illustration de l'opposition droit naturel-droit positif).
+**Thèse.** La justice n'est qu'une partie de l'utilité : est juste ce qui maximise le bonheur du plus grand nombre. **Problème.** Concilier l'exigence d'égalité liée au mot « justice » et l'agrégation du bien-être ? **Argument.** [[Auteurs/Bentham|Bentham]] réduit le juste au calcul des plaisirs et des peines ; [[Auteurs/Mill|Mill]] soutient (*L'Utilitarisme*, 1861, ch. 5) que le sentiment de justice, fondé sur la sécurité et les sanctions, est explicable dans l'utilitarisme. **Passage.** Bentham, *Introduction aux principes de la morale et de la législation* (1789) ; Mill, *L'Utilitarisme*, ch. 5. **Objection.** L'agrégation peut sacrifier un innocent : méconnaissance de la séparabilité des personnes. **Réponse.** Mill distingue des règles utiles générales. **Difficulté.** Sauver l'égalité morale des personnes dans un cadre agrégatif, ou admettre un fondement déontologique ?
 
-#### **5.8. Justice et égalité : les niveaux d'égalité**
+### 5.11 Marx : la justice comme idéologie
 
-La question « justice = égalité ? » se décompose :
-1. **Égalité des droits** (formelle) : mêmes droits pour tous, indépendamment des personnes (Kant : le droit est la restriction de ma liberté à la condition qu'elle puisse coexister avec la liberté de tous selon une loi universelle — *Doctrine du droit*, 1797).
-2. **Égalité des chances** : neutraliser les avantages de départ (Rawls, principe 2a).
-3. **Égalité des conditions** : égaliser les résultats (critique marxiste de l'égalité formelle : le droit bourgeois est égal *formellement* mais appliqué à des inégaux réels — *Critique du programme de Gotha*, 1875 : le droit égal est un « droit inégal » pour des individus inégaux).
-4. **Équité** : correction de la règle générale au cas particulier (Aristote, 5.1) ou traitement différencié au bénéfice des plus défavorisés (principe de différence).
+**Thèse.** Justice et droit sont des formes **idéologiques** qui légitiment les rapports de production. **Problème.** Parler de justice dans une société d'exploitation a-t-il un sens ? **Argument.** Le droit « égal » applique la même mesure à des individus inégaux : dans la *Critique du programme de Gotha* (1875), le droit égal est un « droit inégal » pour des hommes inégaux, avant « de chacun selon ses capacités, à chacun selon ses besoins ! ». **Passage.** *Critique du programme de Gotha* (1875) ; *Manifeste du parti communiste* (1848). **Objection.** Les conquêtes sociales ne contredisent-elles pas la thèse de la justice-illusion ? **Réponse.** Gains réels mais précaires, sans abolir l'exploitation. **Difficulté.** Une critique de l'idéologie peut-elle éviter de présupposer une idée de la justice ?
 
-**Formule de synthèse** : la justice n'est pas l'égalité *identique* (traiter tout le monde pareil) mais une égalité *rapportée* — à la règle (droits), aux mérites (distribution), aux besoins (équité). Le désaccord entre les théories porte sur *ce à quoi* l'égalité doit être rapportée.
+### 5.12 Nietzsche : justice et rapport de forces
 
-#### **5.9. Objections et débats pour la dissertation**
+**Thèse.** La justice n'est pas un idéal transcendant mais l'expression d'un **rapport de forces**, née de la relation créancier-débiteur. **Problème.** Dissoudre la justice universelle sans la réduire au ressentiment ? **Argument.** Dans la *Généalogie de la morale*, la justice appartient aux affects **actifs** ; la morale égalitaire est critiquée comme produit du ressentiment. La formule distributive « à chacun selon… » présuppose toujours une **évaluation** dont rien ne garantit l'absolu. **Passage.** [[Œuvres/Généalogie de la morale|Généalogie de la morale]], essais I-II (notamment II, §11, ⚠️ localisation à recouper) ; *Humain, trop humain*. **Objection.** Justifier le droit du plus fort ? **Réponse.** Nietzsche réinscrit la justice dans une hiérarchie des forces. **Difficulté.** Distinguer la « grande justice » de l'apologie de la domination ?
 
-- **Contre le droit naturel** : si le droit naturel est accessible à la raison, pourquoi les sociétés divergent-elles ? (réponse aristotélicienne : le naturel est variable ; réponse rawlsienne : le voile d'ignorance ne suppose pas une nature mais une procédure).
-- **Contre le positivisme (Kelsen)** : les procès de Nuremberg ont jugé des lois *légales* comme crimes — le droit positif seul suffit-il ? (distinction : validité du droit / légitimité du droit).
-- **Contre Rawls** : la position originelle encode-t-elle déjà des conclusions libérales-égalitaires ? (critique communautarienne de Sandel, *Liberalism and the Limits of Justice*, 1982 : le « moi désencombré » du voile d'ignorance est une fiction incohérente — le moi est constitué par ses fins).
-- **Contre Nozick** : l'acquisition originelle juste existe-t-elle jamais ? (Nozick admet que la théorie de la rectification est la partie la plus indéterminée).
+### 5.13 Rawls : la justice comme équité
+
+**Thèse.** Les principes de justice sont ceux que des personnes libres et égales choisiraient derrière un [[Concepts/Voile d'ignorance|voile d'ignorance]]. **Problème.** Définir des principes impartiaux dans une société pluraliste ? **Argument.** Dans la **position originelle** (§24), les parties ignorent leur place, leurs talents et leur conception du bien. Elles choisiraient : (1) égale liberté de base pour tous ; (2) inégalités admises si (a) attachées à des positions ouvertes à tous sous juste égalité des chances et (b) au plus grand bénéfice des plus défavorisés (principe de différence). Priorité **lexicale** : la liberté ne se négocie pas contre le bien-être ; justification par **équilibre réfléchi** (§4). **Passage.** [[Œuvres/Théorie de la justice|Théorie de la justice]] (1971), §1 (« la justice est la première vertu des institutions sociales comme la vérité est celle des systèmes de pensée »), §4, §11, §24, §28. **Objection.** Position originelle déjà libérale-égalitaire ; « moi désencombré » fictif (Sandel). **Réponse.** Le voile ne suppose aucune conception du bien, seulement le pluralisme. **Difficulté.** Le principe de différence maximise le sort des plus défavorisés sans améliorer celui de chacun (objection de Nozick).
+
+### 5.14 Nozick : la théorie des titres
+
+**Thèse.** Seule compte la justice **historique** d'une distribution ; l'État minimal seul est justifiable. **Problème.** Toute redistribution rétablissant un « motif » ne viole-t-elle pas les droits ? **Argument.** Trois principes : justice dans l'acquisition (clause lockéenne), dans le transfert (échange volontaire), redressement des injustices passées. L'exemple de **Wilt Chamberlain** : une distribution juste (D1) peut produire par transferts volontaires une distribution juste mais non conforme à un motif (D2) ; la restaurer viole les droits. **Passage.** [[Œuvres/Anarchie, État et utopie|Anarchie, État et utopie]] (1974), ch. 7 (« Distributive Justice »). **Objection.** Les transferts « volontaires » s'inscrivent dans des structures de pouvoir ; l'état initial juste n'a peut-être jamais existé, et Nozick admet l'indétermination de la rectification. **Réponse.** Cette indétermination montre une difficulté d'application, non la fausseté du principe. **Difficulté.** La théorie des titres absolutise-t-elle la propriété contre l'égalité des chances ?
+
+### 5.15 Walzer : les sphères de justice
+
+**Thèse.** Pas de bien unique de la justice : chaque bien social a sa **signification** et son critère propre ; l'injustice est la **tyrannie** — la conversion d'un bien en domination dans une autre sphère. **Problème.** Penser la justice sans principe unique ni réduction au marché ? **Argument.** *Sphères de justice* (1983) distingue les biens (sécurité, argent, office, éducation, reconnaissance) et leurs critères ; l'**égalité complexe** admet l'inégalité dans une sphère si elle ne se convertit pas en domination ailleurs. **Passage.** *Sphères de justice* (1983). **Objection.** Les significations sociales sont-elles données ? **Réponse.** Historiques et interprétables, mais l'égalité complexe critique la conversion. **Difficulté.** Arbitrer les désaccords sur la « signification » sans principe unique ?
+
+### 5.16 Sandel et MacIntyre : la critique communautarienne
+
+**Thèse.** La justice libérale présuppose un sujet sans attaches ; le moi est **constitué** par ses fins et sa tradition. **Problème.** La neutralité libérale entre conceptions du bien est-elle possible ? **Argument.** [[Auteurs/Michael Sandel|Sandel]] (*Le Libéralisme et les limites de la justice*, 1982) critique le « moi désencombré » de Rawls ; MacIntyre (*Après la vertu*, 1981) replace la justice dans des **pratiques** et des traditions : elle présuppose une conception du bien commun. **Passage.** Sandel (1982) ; MacIntyre (1981). **Objection.** Garantir les droits de l'individu contre sa communauté ? **Réponse.** Le communautarisme ne nie pas les droits mais conteste leur fondement a-subjectif. **Difficulté.** Concilier neutralité pluraliste et ancrage communautaire des valeurs ?
+
+### 5.17 Kelsen : validité contre justice
+
+**Thèse.** Le droit est un système hiérarchisé de normes ; la **validité** tient à la production conforme à une norme supérieure, non à la justice. **Problème.** Une science du droit peut-elle mêler évaluation morale et description ? **Argument.** Dans la *Théorie pure du droit* (1934, 2ᵉ éd. 1960), la *Grundnorm* fonde la validité ; la justice est subjective et irrationnelle. *Qu'est-ce que la justice ?* (1953) la renvoie au relativisme des valeurs. **Passage.** *Reine Rechtslehre* ; *Was ist Gerechtigkeit?* (1953). **Objection.** Nuremberg a jugé des lois **légales** comme criminelles. **Réponse.** Kelsen distingue validité et justice ; la **légitimité** reste une autre question. **Difficulté.** Séparer validité et justice laisse-t-il un critère pour résister au droit injuste ?
+
+### 5.18 Hart : règle de reconnaissance et contenu minimal
+
+**Thèse.** Le droit se distingue de la morale par sa **règle de reconnaissance**, mais suppose un « contenu minimal de droit naturel ». **Problème.** Définir le droit sans réduire son existence à sa justice ? **Argument.** *Le Concept de droit* (1961) : un système juridique existe par une règle de reconnaissance acceptée ; Hart admet un **contenu minimal** (survie, vulnérabilité, égalité approximative, ressources limitées). Le **débat Hart-Fuller** (1958) et la **formule de Radbruch** (1946) portent sur les lois iniques : pour Hart elles sont du droit mais injustes ; pour Fuller et Radbruch, une injustice extrême leur retire leur nature juridique. **Passage.** *Le Concept de droit* (1961), ch. V-IX ; Hart-Fuller, *Harvard Law Review*, 1958 ; Radbruch (1946). **Objection.** Concession au droit naturel ? **Réponse.** Exigence de survie de tout ordre juridique. **Difficulté.** Où placer le seuil au-delà duquel une loi cesse d'être du droit ?
+
+### 5.19 Dworkin : le droit comme intégrité
+
+**Thèse.** Le droit est une **interprétation** qui doit présenter l'ordre juridique comme un tout cohérent, animé par l'**intégrité**. **Problème.** Trancher les cas difficiles si les règles se contredisent ou sont muettes ? **Argument.** *Prendre les droits au sérieux* (1977) : les droits individuels sont des **atouts** contre les majorités. *L'Empire du droit* (1986) : le juge doit construire l'interprétation qui rend la pratique la meilleure possible, dans un « roman en chaîne » ; il existe une réponse correcte. **Passage.** *Taking Rights Seriously* (1977) ; *Law's Empire* (1986). **Objection.** La « meilleure interprétation » est-elle subjective ? **Réponse.** Elle est contrainte par l'histoire institutionnelle et l'intégrité. **Difficulté.** Distinguer interprétation-création légitime et arbitraire déguisé ?
+
+### 5.20 Sen : capabilités et comparaisons
+
+**Thèse.** La justice ne consiste pas en institutions parfaites mais en **comparaisons** concrètes, évaluées par les **capabilités** réelles. **Problème.** L'approche des « biens premiers » néglige-t-elle la diversité de conversion des ressources en liberté réelle ? **Argument.** *L'Idée de justice* (2009) distingue approches « transcendantales » (Rawls) et « comparatives » (Smith, Condorcet) ; la justice est réduction des injustices manifestes, évaluée par ce que les gens peuvent faire et être. **Passage.** *The Idea of Justice* (2009) ; *Un nouveau modèle économique* (1999). **Objection.** Liste de maux plutôt que principes ? **Réponse.** Elle assume le pluralisme contre l'institution parfaite. **Difficulté.** Une justice comparative sans critère transcendantal évite-t-elle la négociation d'intérêts ?
+
+### 5.21 La critique féministe
+
+**Thèse.** Les théories dominantes de la justice sont **aveugles au genre** : elles présupposent une division du travail et une sphère domestique non questionnées. **Problème.** L'égalité formelle dans l'espace public masque-t-elle l'injustice du foyer et du *care* ? **Argument.** Susan Moller Okin (*Justice, Gender, and the Family*, 1989) montre que Rawls laisse la famille hors du voile ; or le mariage inégal et la division sexuée du travail produisent l'injustice en amont. Nussbaum étend les capabilités au genre. **Passage.** Okin (1989) ; Nussbaum, *Femmes et développement humain* (2000). **Objection.** Soumettre la famille à la justice ne détruit-il pas la sphère privée ? **Réponse.** L'intime est un lieu de justice ordinaire. **Difficulté.** Articuler justice familiale et vie privée sans paternalisme ?
+
+## 6. Justice et État
+
+La justice est traditionnellement la **fin** de l'État, et l'État l'**institution du droit**. Platon fonde la cité sur l'exigence de justice ; Aristote en fait la communauté du « bien vivre » ; les contractualismes instituent l'État pour rendre la justice possible (sortir de la vengeance privée, garantir les droits). Inversement, l'État moderne se définit par le **monopole de la violence légitime** et la règle de droit : si l'État est l'institution de la justice, **qui juge l'État ?** Le droit naturel fournit un étalon extérieur (« une loi injuste n'est pas une loi ») ; le positivisme ([[Auteurs/Kelsen|Kelsen]]) le lui refuse. La justice devient alors soit une limite normative imposée à l'État, soit une question politique de légitimité. Le [[Concepts/Droit naturel|droit naturel]], la [[Concepts/Légitimité|légitimité]] et la [[Concepts/Désobéissance civile|désobéissance civile]] en sont les points de nouage. Voir [[Notions/Etat|État]].
+
+## 7. Concepts associés
+
+[[Concepts/Droit naturel|Droit naturel]] · [[Concepts/Égalité|Égalité]] · [[Concepts/Désobéissance civile|Désobéissance civile]] · [[Concepts/Légitimité|Légitimité]] · [[Concepts/Voile d'ignorance|Voile d'ignorance]] · [[Concepts/Volonté générale|Volonté générale]] · [[Concepts/Impératif catégorique|Impératif catégorique]] · [[Concepts/Souveraineté|Souveraineté]] · [[Concepts/État de nature|État de nature]] · [[Concepts/Autonomie|Autonomie]] · [[Concepts/Hétéronomie|Hétéronomie]].
+
+## 8. Œuvres et passages localisés
+
+- [[Œuvres/République|République]] (Platon) : II, 357a-362c ; II, 359d-360b (Gygès) ; IV, 433a, 434d et 434d-435a ; V, 473c-d.
+- [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]] (Aristote), V, 1129b-1138a : générale/particulière ; distributive (V, 3, 1131a) ; corrective ; réciprocité (V, 5) ; naturel/légal (V, 7, 1134b) ; équité (V, 10, 1137a-b).
+- [[Auteurs/Cicéron|Cicéron]], *De re publica*, III, 22, 33 ; *De legibus*, I, 6, 18. *Digeste* I, 1, 1 ; I, 1, 10 ; I, 1, 10, 1 (Ulpien).
+- [[Auteurs/Saint Augustin|Augustin]], *La Cité de Dieu*, IV, 4 ; XIX, 21. [[Auteurs/Saint Thomas d'Aquin|Thomas d'Aquin]], *Somme théologique*, I-II, q. 90-97 (q. 90, a. 4).
+- Grotius, *De iure belli ac pacis* (1625), Prolégomènes, §11. [[Œuvres/Léviathan|Léviathan]] (Hobbes) : XIII, XV, XVII.
+- [[Œuvres/Second Traité du gouvernement civil|Second Traité du gouvernement civil]] (Locke) : II, §4 ; XIII, §149 ; XIX, §§221-222.
+- [[Œuvres/Contrat social|Contrat social]] (Rousseau) : I, 6-7 ; II, 3-6.
+- Kant, *Fondements de la métaphysique des mœurs*, 4:421, 4:429 ; *Métaphysique des mœurs*, *Doctrine du droit* (1797).
+- Hegel, *Principes de la philosophie du droit*, §§257 s. ; *Phénoménologie de l'Esprit*, « L'esprit véritable » ; *Esthétique*.
+- [[Auteurs/Bentham|Bentham]], *Introduction aux principes de la morale et de la législation* (1789) ; [[Auteurs/Mill|Mill]], *L'Utilitarisme* (1861), ch. 5.
+- [[Auteurs/Marx|Marx]], *Critique du programme de Gotha* (1875) ; *Manifeste du parti communiste* (1848). [[Œuvres/Généalogie de la morale|Généalogie de la morale]] (Nietzsche), essais I-II.
+- [[Auteurs/Kelsen|Kelsen]], *Théorie pure du droit* (1934/1960) ; *Qu'est-ce que la justice ?* (1953). [[Auteurs/Herbert Hart|Hart]], *Le Concept de droit* (1961) ; débat Hart-Fuller (*Harvard Law Review*, 1958) ; Radbruch (1946).
+- [[Auteurs/Ronald Dworkin|Dworkin]], *Prendre les droits au sérieux* (1977) ; *L'Empire du droit* (1986).
+- [[Œuvres/Théorie de la justice|Théorie de la justice]] (Rawls), §§1, 4, 11, 24, 28 ; [[Œuvres/Anarchie, État et utopie|Anarchie, État et utopie]] (Nozick), ch. 7.
+- [[Auteurs/Michael Walzer|Walzer]], *Sphères de justice* (1983) ; [[Auteurs/Michael Sandel|Sandel]], *Le Libéralisme et les limites de la justice* (1982) ; [[Auteurs/Amartya Sen|Sen]], *L'Idée de justice* (2009) ; Okin (1989).
+
+## 9. Controverses interprétatives
+
+- **Positivisme contre droit naturel.** Kelsen et Hart séparent validité et justice ; la tradition du droit naturel (Cicéron, Thomas, Grotius, « *lex injusta non est lex* ») les unit. Le débat Hart-Fuller (1958) et la formule de Radbruch (1946) : le droit nazi était-il du droit ? Distinguer **validité**, **légitimité** et **justice**.
+- **Rawls contre les communautariens.** Sandel et MacIntyre reprochent à Rawls le « moi désencombré » et la neutralité entre conceptions du bien : la justice présupposerait une tradition. Réponse : la position originelle ne suppose que le fait du pluralisme.
+- **Rawls contre Nozick.** Désaccord sur **liberté et égalité** : Nozick absolutise la propriété et la justice historique ; Rawls soumet les inégalités à la réciprocité et maintient la priorité des libertés. Chamberlain est l'argument-test.
+- **Lecture hégélienne d'Antigone.** L'usage scolaire fait d'Antigone le droit naturel contre le positif ; Hegel lit un **conflit de deux droits** également légitimes, deux justices partielles qui s'absolutisent. Distinguer le texte / l'interprétation hégélienne / l'usage scolaire.
+- **Universalisme et relativisme.** Le droit naturel est accusé d'ethnocentrisme ; le relativisme de justifier toute coutume. Réponses : variabilité aristotélicienne ; pluralisme rawlsien ; capabilités de Sen.
+
+## 10. Exemples exploitables
+
+- **[[Exemples/Antigone (Sophocle)|Antigone]]** (Sophocle) : loi de la cité (Créon) contre lois non écrites (Antigone, v. 450-455, numérotation variable) ; deux légitimités.
+- **[[Exemples/Le Procès (Kafka)|Le Procès]]** (Kafka) : justice devenue machine impersonnelle, légalité sans légitimité ni vérité accessible.
+- **Les lois de Nuremberg** : des lois *légales* jugées criminelles — validité contre justice.
+- **La désobéissance civile** : [[Auteurs/Henry David Thoreau|Thoreau]] (1849), Rosa Parks, Gandhi — l'illégalité au nom de la justice.
+- **Le voile d'ignorance** et **l'évasion fiscale légale** : impartialité procédurale et inégalité *légale* non *légitime*.
+- **[[Exemples/Le Meilleur des mondes (Huxley)|Le Meilleur des mondes]]** : bonheur agrégé et liberté sacrifiée — objection déontologique à l'utilitarisme.
+
+## 11. Problématiques de dissertation
+
+- La justice n'est-elle qu'une affaire de lois ?
+- Peut-on être injuste en obéissant à la loi, juste en la violant ?
+- La justice se réduit-elle à l'égalité ?
+- Faut-il rendre à chacun selon son mérite, ses besoins ou ses droits ?
+- La justice est-elle naturelle ou conventionnelle ?
+- Y a-t-il une justice universelle, ou toute justice est-elle relative ?
+- La justice n'est-elle qu'un rapport de forces déguisé ?
+- Une société juste doit-elle être neutre entre les conceptions du bien ?
+
+## 12. Utilisation à l'oral
+
+- **Distinctions** : juste/légal ; légal/légitime ; égalité/équité ; distributive/corrective ; procédurale/substantielle ; en fait/en droit ; justice/charité ; validité/justice.
+- **Références** : Platon (Gygès), Aristote (équité), Ulpien (« rendre à chacun son dû »), Hobbes, Rousseau, Kant, Rawls (position originelle, deux principes, priorité lexicale), Nozick (Chamberlain) ; pour se distinguer : Cicéron, Grotius, Kelsen, Hart, Dworkin, Walzer, Sen, Okin, Nietzsche.
+- **Arguments réutilisables** : la justice, première vertu des institutions (Rawls) ; la légalité n'épuise pas la légitimité ; l'égalité doit être *rapportée* à un critère (droit, mérite, besoin) ; la séparabilité des personnes interdit l'agrégation utilitariste ; le juste a priorité sur le bien.
+- **Pièges** : confondre « équitable » aristotélicien et *fairness* rawlsien ; faire de Nietzsche un apologiste de la force ; faire d'Antigone une théoricienne du droit naturel ; confondre validité, légitimité et justice chez Kelsen.
+
+## 13. Réseau
+
+**Notions** : [[Notions/Etat|État]] · [[Notions/Liberté|Liberté]] · [[Notions/Devoir|Devoir]] · [[Notions/Nature|Nature]] · [[Notions/Raison|Raison]] · [[Notions/Bonheur|Bonheur]].
+
+**Auteurs** : [[Auteurs/Platon|Platon]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Cicéron|Cicéron]] · [[Auteurs/Saint Augustin|Augustin]] · [[Auteurs/Saint Thomas d'Aquin|Thomas d'Aquin]] · [[Auteurs/Hobbes|Hobbes]] · [[Auteurs/Locke|Locke]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Hegel|Hegel]] · [[Auteurs/Bentham|Bentham]] · [[Auteurs/Mill|Mill]] · [[Auteurs/Marx|Marx]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Auteurs/Kelsen|Kelsen]] · [[Auteurs/Herbert Hart|Hart]] · [[Auteurs/Ronald Dworkin|Dworkin]] · [[Auteurs/Rawls|Rawls]] · [[Auteurs/Nozick|Nozick]] · [[Auteurs/Michael Walzer|Walzer]] · [[Auteurs/Michael Sandel|Sandel]] · [[Auteurs/Habermas|Habermas]] · [[Auteurs/Gramsci|Gramsci]] · [[Auteurs/Henry David Thoreau|Thoreau]].
+
+**Concepts** : [[Concepts/Droit naturel|Droit naturel]] · [[Concepts/Égalité|Égalité]] · [[Concepts/Désobéissance civile|Désobéissance civile]] · [[Concepts/Voile d'ignorance|Voile d'ignorance]] · [[Concepts/Volonté générale|Volonté générale]] · [[Concepts/Légitimité|Légitimité]] · [[Concepts/Impératif catégorique|Impératif catégorique]].
+
+**Œuvres** : [[Œuvres/République|République]] · [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]] · [[Œuvres/Léviathan|Léviathan]] · [[Œuvres/Contrat social|Contrat social]] · [[Œuvres/Théorie de la justice|Théorie de la justice]] · [[Œuvres/Anarchie, État et utopie|Anarchie, État et utopie]] · [[Œuvres/Généalogie de la morale|Généalogie de la morale]].
+
+**Repères** : [[Repères/Légal - Légitime|Légal / Légitime]] · [[Repères/Égalité - Équité|Égalité / Équité]] · [[Repères/En fait - En droit|En fait / En droit]] · [[Repères/Universel - Particulier|Universel / Particulier]].
+
+**Exemples** : [[Exemples/Antigone (Sophocle)|Antigone]] · [[Exemples/Le Procès (Kafka)|Le Procès]] · [[Exemples/Le Meilleur des mondes (Huxley)|Le Meilleur des mondes]].

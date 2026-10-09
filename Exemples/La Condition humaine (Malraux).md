@@ -32,7 +32,7 @@ Roman d'André Malraux, publié en 1933 (Gallimard), prix Goncourt 1933. Titre d
 ## Notions et concepts concernés
 
 - [[Notions/Liberté|Liberté]] — l'action comme réponse à la condition ; la liberté comme engagement.
-- [[Notions/État|État]] — la violence d'État, la révolution, le massacre de Shanghai.
+- [[Notions/Etat|État]] — la violence d'État, la révolution, le massacre de Shanghai.
 - [[Notions/Bonheur|Bonheur]] — le bonheur comme conséquence de l'action, pas comme état.
 - [[Notions/Travail|Travail]] — l'action révolutionnaire comme travail politique.
 - [[Auteurs/Sartre|Sartre]] — la liberté comme engagement ; Malraux avant Sartre.

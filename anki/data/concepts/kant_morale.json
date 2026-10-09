@@ -1,0 +1,169 @@
+{
+  "defaults": {
+    "model": "Basic",
+    "deck": "Philosophie::Concept",
+    "tags": ["philosophie", "concept", "auteur_kant"]
+  },
+  "notes": [
+    {
+      "id": "autonomie-definition",
+      "model": "Concept",
+      "deck": "Philosophie::Concept::Autonomie",
+      "tags": ["concept_autonomie", "notion_liberte", "notion_devoir"],
+      "fields": {
+        "Concept": "Autonomie : définition",
+        "Définition": "<p>Grec <em>autos</em> (soi-même) + <em>nomos</em> (loi) : le fait de <strong>se donner à soi-même la loi</strong> de sa conduite. Le terme est d’abord <strong>politique</strong> : une cité grecque est <em>autonome</em> quand elle se donne ses propres lois. Kant opère la transposition morale : est autonome une volonté qui n’obéit qu’à la loi qu’elle se prescrit elle-même comme être raisonnable.</p>",
+        "Explication": "<p>Problème auquel le concept répond : <strong>comment une obligation peut-elle être inconditionnée ?</strong> Si la loi morale me vient d’autre chose que moi (peine, récompense, nature), elle n’exprime qu’un calcul ou une contrainte, et cesse d’être morale. Il faut donc que le sujet moral soit à la fois <em>destinataire</em> et <em>législateur</em> de la loi.</p>",
+        "Distinction": "<p>Opposé : l’<strong>hétéronomie</strong> (<em>heteros</em>, autre) — la volonté reçoit sa loi d’un objet étranger (désir du bonheur, perfection, commandement divin extérieur).</p>",
+        "Référence": "<p>Concept transversal ; voir Kant, <em>Fondements de la métaphysique des mœurs</em>, Ak. IV, 431.</p>"
+      }
+    },
+    {
+      "id": "autonomie-rousseau",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Autonomie",
+      "tags": ["concept_autonomie", "auteur_rousseau"],
+      "fields": {
+        "Question": "Quelle est la formule rousseauiste de l’auto-prescription ?",
+        "Réponse": "<p>Dans le <em>Contrat social</em> (1762), I, 8, Rousseau distingue la <strong>liberté naturelle</strong> (bornée par la force, illimitée car sans règle), la <strong>liberté civile</strong> (bornée par la loi publique) et la <strong>liberté morale</strong> : « l’obéissance à la loi qu’on s’est prescrite est liberté ». La loi est l’expression de la <strong>volonté générale</strong>, dont chaque citoyen est co-auteur (II, 6).</p><p>Point capital : la prescription de soi est ici <strong>collective</strong> avant d’être individuelle — ce qui distingue Rousseau de Kant.</p>",
+        "Référence": "<p>Rousseau, <em>Du contrat social</em> (1762), I, 8 ; II, 6.</p>"
+      }
+    },
+    {
+      "id": "autonomie-kant",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Autonomie",
+      "tags": ["concept_autonomie", "auteur_kant"],
+      "fields": {
+        "Question": "Comment Kant fonde-t-il la moralité sur l’autonomie ?",
+        "Réponse": "<p>L’autonomie est « la propriété qu’a la volonté d’être à elle-même une loi » (<em>Fondements</em>, Ak. IV, 431). L’argument est un argument <strong>par l’exclusion de l’hétéronomie</strong> (4:441-444) : si la volonté cherchait le motif de l’obligation dans un objet extérieur (bonheur, perfection, ordre divin), la loi ne serait qu’un impératif hypothétique et la moralité se dissoudrait en prudence. Or la loi morale se présente comme inconditionnée ; elle ne peut donc avoir son fondement que dans la <strong>volonté législatrice elle-même</strong>.</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em> (1785), Ak. IV, 431-433 ; 4:441-444.</p>"
+      }
+    },
+    {
+      "id": "autonomie-dignite",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Autonomie",
+      "tags": ["concept_autonomie"],
+      "fields": {
+        "Question": "Quel lien Kant établit-il entre autonomie et dignité ?",
+        "Réponse": "<p>Ce qui a un <strong>prix</strong> peut être échangé contre un équivalent ; ce qui est au-dessus de tout prix, donc sans équivalent, a une <strong>dignité</strong>. Seul un être qui <strong>légifère sur lui-même</strong> échappe à toute équivalence marchande : l’autonomie est donc le fondement de la dignité (Ak. IV, 434-435).</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em>, Ak. IV, 434-435.</p>"
+      }
+    },
+    {
+      "id": "autonomie-objection-hegel",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Autonomie",
+      "tags": ["concept_autonomie", "objection", "auteur_hegel"],
+      "fields": {
+        "Question": "Quelle objection Hegel adresse-t-il à l’autonomie kantienne ?",
+        "Réponse": "<p>L’autonomie kantienne est <strong>formelle</strong> : une volonté purement auto-législatrice mais vide de contenu ne peut pas guider l’action. La moralité abstraite doit se réaliser dans les <strong>institutions éthiques</strong> (famille, société, État), où l’individu retrouve des lois qui ne sont pas seulement de son crû (<em>Principes de la philosophie du droit</em>, §105 sq. ; §135 rem.).</p><p><strong>Réponse kantienne possible</strong> : le formalisme est une exigence, non une pauvreté ; toute détermination matérielle réintroduirait l’hétéronomie.</p>",
+        "Référence": "<p>Hegel, <em>Principes de la philosophie du droit</em>, §105 sq. ; §135 remarque.</p>"
+      }
+    },
+    {
+      "id": "heteronomie-definition",
+      "model": "Concept",
+      "deck": "Philosophie::Concept::Hétéronomie",
+      "tags": ["concept_heteronomie", "notion_devoir"],
+      "fields": {
+        "Concept": "Hétéronomie : définition",
+        "Définition": "<p>Grec <em>heteros</em> (autre) + <em>nomos</em> (loi) : est <strong>hétéronome</strong> une volonté qui reçoit sa loi d’ailleurs que d’elle-même — d’un objet de désir, d’une inclination, d’une autorité, d’un commandement extérieur.</p>",
+        "Distinction": "<p>L’opposition ne sépare pas l’obéissance de la non-obéissance, mais deux <strong>sources</strong> de la loi : soi-même comme raison législatrice, ou autre chose que soi.</p>",
+        "Explication": "<p>Le problème est celui de l’<strong>inconditionné</strong> : si la loi morale tient sa force d’un objet extérieur (bonheur, perfection, volonté de Dieu, sentiment), l’obligation devient conditionnelle et cesse d’être morale. L’hétéronomie ne désigne donc pas la contrainte subie, mais ce qui <strong>ruine la moralité</strong> ; elle peut être <em>douce et désirable</em> — le désir du bonheur —, et c’est en cela qu’elle est redoutable.</p>",
+        "Référence": "<p>Concept transversal ; voir Kant, <em>Fondements</em>, Ak. IV, 440-444.</p>"
+      }
+    },
+    {
+      "id": "heteronomie-listes",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Hétéronomie",
+      "tags": ["concept_heteronomie", "auteur_kant"],
+      "fields": {
+        "Question": "Quelles sont les grandes hétéronomies selon Kant ?",
+        "Réponse": "<p>La section des <em>Fondements</em> porte le titre « L’hétéronomie de la volonté comme source de tous les principes inauthentiques de la moralité » (Ak. IV, 441). Kant distingue (4:441-442 ; tableau en <em>CPrR</em>, 5:40) :</p><ul><li>principes <strong>empiriques</strong> : éducation (Montaigne), constitution civile (Mandeville), bonheur ou sentiment physique (Épicure), sentiment moral (Hutcheson) ;</li><li>principes <strong>rationnels</strong> : perfection (Wolff et les stoïciens), volonté de Dieu (Crusius et les théologiens).</li></ul><p>Le bonheur est le plus condamnable (4:442).</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em>, Ak. IV, 441-442 ; <em>Critique de la raison pratique</em>, Ak. V, 40-41.</p>"
+      }
+    },
+    {
+      "id": "heteronomie-theonomie",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Hétéronomie",
+      "tags": ["concept_heteronomie"],
+      "fields": {
+        "Question": "Hétéronomie et théonomie sont-elles synonymes ?",
+        "Réponse": "<p><strong>Non.</strong> La <strong>théonomie</strong> (loi de Dieu) est un régime théologique qui peut se concevoir comme non servile ; le mot n’est pas kantien ⚠️. Elle devient hétéronomie, au sens kantien, dès que la volonté divine est le <em>motif déterminant</em>. Mais Kant admet des devoirs reconnus comme commandements divins <em>par la raison</em> (<em>Religion</em>, Ak. VI, 153). Pour Kant, fonder la morale sur la volonté de Dieu est une hétéronomie (4:442-443) — ce qui vise la <em>fondation</em>, non la croyance religieuse.</p>",
+        "Référence": "<p>Kant, <em>Fondements</em>, Ak. IV, 442-443 ; <em>La Religion dans les limites de la simple raison</em>, Ak. VI, 153.</p>"
+      }
+    },
+    {
+      "id": "heteronomie-apres-kant",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Hétéronomie",
+      "tags": ["concept_heteronomie"],
+      "fields": {
+        "Question": "Comment l’idée d’hétéronomie est-elle reprise après Kant ?",
+        "Réponse": "<ul><li><strong>Adorno et Horkheimer</strong> : la raison instrumentale, devenue moyen de la conservation de soi, ne se donne plus ses fins et retombe sous la contrainte du donné et de la domination — <em>hétéronomie de la raison</em> elle-même (<em>Dialectique de la raison</em>, 1944) ⚠️ (terme non systématisé).</li><li><strong>Habermas</strong> : la colonisation du monde vécu par les impératifs systémiques menace l’autonomie (<em>Théorie de l’agir communicationnel</em>, 1981).</li><li><strong>Freud</strong> : le surmoi, héritier de l’autorité parentale intériorisée (<em>Le Moi et le Ça</em>, 1923), fait obéir à une loi qui n’est pas celle du sujet.</li></ul>",
+        "Référence": "<p>Adorno/Horkheimer, <em>Dialectique de la raison</em> (1944) ; Habermas (1981) ; Freud, <em>Le Moi et le Ça</em> (1923).</p>"
+      }
+    },
+    {
+      "id": "imperatif-definition",
+      "model": "Concept",
+      "deck": "Philosophie::Concept::Impératif catégorique",
+      "tags": ["concept_imperatif_categorique", "notion_devoir"],
+      "fields": {
+        "Concept": "Impératif catégorique : définition",
+        "Définition": "<p>Un <strong>impératif</strong> est la formule sous laquelle le commandement de la raison se présente à une volonté imparfaite — une volonté qui peut être déterminée par la sensibilité, donc qui a besoin d’être <em>contrainte</em> par le « tu dois ». L’<strong>impératif catégorique</strong> commande <strong>inconditionnellement</strong>, sans dépendre d’aucune fin à atteindre : « Agis uniquement d’après la maxime qui fait que tu puisses vouloir en même temps qu’elle devienne une loi universelle » (Ak. IV, 421).</p>",
+        "Distinction": "<p>Il s’oppose à l’<strong>impératif hypothétique</strong>, qui commande conditionnellement — en vue d’une fin que l’agent se donne (habileté, prudence, bonheur).</p>",
+        "Explication": "<p>Problème : <strong>que reste-t-il de la moralité quand on a retiré tout ce qui est conditionné</strong> (récompense, peine, utilité, sentiment) ? Si un commandement dépend d’une condition, il relève de la prudence, non de la moralité.</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em> (1785), Ak. IV, 414-419 ; 4:421.</p>"
+      }
+    },
+    {
+      "id": "imperatif-trois-formules",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Impératif catégorique",
+      "tags": ["concept_imperatif_categorique"],
+      "fields": {
+        "Question": "Quelles sont les trois formules de l’impératif catégorique ?",
+        "Réponse": "<ul><li><strong>Loi universelle</strong> (4:421) : agis d’après la maxime que tu peux vouloir comme loi universelle.</li><li><strong>Fin en soi</strong> (4:429) : traite l’humanité, dans ta personne et en autrui, toujours en même temps comme une fin, jamais simplement comme un moyen.</li><li><strong>Autonomie / législation universelle</strong> (4:431-433) : agis comme si ta maxime devait servir de loi universelle (pour tous les êtres raisonnables) — comme <em>législateur</em>, non simple sujet.</li></ul><p>Les trois formules sont « en substance » la même loi (4:436) : universalisabilité, valeur des personnes et auto-législation sont trois faces de l’inconditionné.</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em>, Ak. IV, 421 ; 4:429 ; 4:431-433 ; 4:436.</p>"
+      }
+    },
+    {
+      "id": "imperatif-test",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Impératif catégorique",
+      "tags": ["concept_imperatif_categorique", "argument"],
+      "fields": {
+        "Question": "Comment fonctionne le test d’universalisation de la maxime ?",
+        "Réponse": "<p>Tester une maxime, c’est vérifier si je peux la vouloir <em>comme loi pour tous</em>. Le mensonge de complaisance échoue : universalisé, il détruit la confiance qui rend le mensonge possible — c’est une <strong>contradiction dans la conception</strong> (4:422-423). D’autres maximes (ne pas aider autrui) sont <em>pensables</em> mais <em>invouables</em> si universelles : <strong>contradiction dans la volonté</strong> (4:424).</p><p>L’universalisation n’est donc pas une règle d’or naïve : c’est un test de <strong>rationalité de la maxime</strong>.</p>",
+        "Référence": "<p>Kant, <em>Fondements de la métaphysique des mœurs</em>, Ak. IV, 421-424.</p>"
+      }
+    },
+    {
+      "id": "imperatif-constant",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Impératif catégorique",
+      "tags": ["concept_imperatif_categorique", "objection"],
+      "fields": {
+        "Question": "Quelle est l’objection de Constant, et comment Kant y répond-il ?",
+        "Réponse": "<p>Constant (<em>Des réactions politiques</em>, 1797) : un droit de dire la vérité à un meurtrier qui demande où se cache ma victime serait une « règle exorbitante et contraire à la morale elle-même ». Kant (<em>D’un prétendu droit de mentir par humanité</em>, 1797) maintient que mentir est toujours faux : le mensonge me rend, par la maxime, responsable de toutes les conséquences ; dire la vérité me laisse en deçà de la responsabilité qu’aurait le meurtrier.</p><p>Beaucoup y voient un rigorisme sacrifiant la vie au formalisme ; les défenseurs, la conséquence cohérente de la distinction maxime/action.</p>",
+        "Référence": "<p>Constant, <em>Des réactions politiques</em> (1797) ; Kant, <em>D’un prétendu droit de mentir par humanité</em> (1797).</p>"
+      }
+    },
+    {
+      "id": "imperatif-objection-formalisme",
+      "model": "Basic",
+      "deck": "Philosophie::Concept::Impératif catégorique",
+      "tags": ["concept_imperatif_categorique", "objection", "auteur_hegel"],
+      "fields": {
+        "Question": "Quelle est l’objection du « formalisme vide » faite à l’impératif catégorique ?",
+        "Réponse": "<p>L’universalisabilité testerait des maximes <em>sans contenu</em> : on peut universaliser des maximes immorales en les formulant avec assez de précision (« aider mes amis », « mentir quand cela sert l’humanité ») — objection de la <strong>spécification des maximes</strong> (Hegel, <em>Principes de la philosophie du droit</em>, §135).</p><p><strong>Réponse kantienne possible</strong> : la loi est formelle par <em>exigence</em> — c’est parce qu’elle l’est qu’elle peut être autolégislée. La critique du « devoir pour le devoir » comme abstraction sans contenu historique reste un débat ouvert.</p>",
+        "Référence": "<p>Hegel, <em>Principes de la philosophie du droit</em>, §135 ; Kant, <em>Fondements</em>, Ak. IV, 421-424.</p>"
+      }
+    }
+  ]
+}

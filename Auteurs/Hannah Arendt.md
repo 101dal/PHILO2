@@ -126,7 +126,7 @@ Essai « La crise de la culture » (même recueil). Contre la lecture marxiste d
 - **[[Notions/Justice|Justice]]** : le jugement politique, la pensée du point de vue d'autrui.
 - **[[Notions/Art|Art]]** : la culture comme monde durable contre la consommation.
 - **[[Notions/Temps|Temps]]** : la brèche entre passé et futur, la natalité contre la mortalité.
-- **[[Notions/État|État]]** : critique de l'État-nation, du totalitarisme comme destruction de l'espace public.
+- **[[Notions/Etat|État]]** : critique de l'État-nation, du totalitarisme comme destruction de l'espace public.
 - **[[Notions/Vérité|Vérité]]** : essai « Vérité et politique » — la vérité de fait et sa fragilité politique.
 
 ## 12. Sources

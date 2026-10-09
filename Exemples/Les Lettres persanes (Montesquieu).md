@@ -32,7 +32,7 @@ Roman épistolaire de Charles-Louis de Secondat, baron de Montesquieu, publié a
 ## Notions et concepts concernés
 
 - [[Notions/Justice|Justice]] — la justice comme coutume ; la critique du procès français.
-- [[Notions/État|État]] — le despotisme comme catégorie ; le roi-magicien ; la puissance sur les esprits.
+- [[Notions/Etat|État]] — le despotisme comme catégorie ; le roi-magicien ; la puissance sur les esprits.
 - [[Notions/Liberté|Liberté]] — la liberté comme donnée naturelle ; la révolte de Roxane.
 - [[Notions/Religion|Religion]] — la religion comme coutume ; le pape vu par Rica.
 - [[Auteurs/Descartes|Descartes]] — le voyage comme méthode de mise à distance des préjugés.

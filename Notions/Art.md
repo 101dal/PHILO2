@@ -1,134 +1,334 @@
-## <center>Notion 1 : L'art</center>
+---
+type: notion
+tags: [art, esthétique, beau, mimésis]
+---
 
-### <u>1. Définitions et Évolution du Concept</u>
+# Art
 
-L'art peut être défini de manière générale comme l'ensemble des activités créatrices de l'Homme visant à produire un idéal esthétique, c'est-à-dire l'ensemble des moyens déterminés en vue d'une fin déterminée. Cependant, cette définition a profondément évolué.
+> **Problème central.** L'art ne se laisse définir ni par son objet (il y a des choses belles qui ne sont pas des œuvres), ni par son but (l'utile, le vrai, le bien), ni par sa matière (l'image, le son, le mot). Le mot « art » recouvre d'abord un savoir-faire (*technè*, *ars*), puis, à partir du XVIIIe siècle, un ensemble d'activités séparées de la technique et vouées au beau. D'où deux questions inséparables : **qu'est-ce qui fait qu'une chose est une œuvre d'art ?** et **qu'est-ce que l'art fait à celui qui le reçoit ?** De Platon qui condamne l'imitation à Danto qui demande « comment distinguer *Brillo Box* d'une boîte de lessive ? », toute l'histoire philosophique de la notion est l'histoire des transformations de ce problème — non d'une accumulation de doctrines sur un objet supposé stable.
 
-**A. L'origine commune avec la technique**
--   **Étymologie :** À l'origine, le mot latin ***ars*** est la traduction du grec ***technè***. L'art et la technique désignaient la même chose : un **savoir-faire**, une habileté, un ensemble de procédés pour produire un résultat. Chez Platon et Aristote, la *technè* est l'un des cinq modes du savoir (avec l'*epistèmè*, la phronèsis, la sophia et le nous) : un savoir productif, tourné vers la fabrication, distinct du savoir théorique. Voir [[Notions/Technique|Technique]].
--   **La vision artisanale (jusqu'au XVIIIe siècle) :** L'art était considéré comme une production, un artisanat. L'artiste était avant tout un artisan maître de son savoir-faire. La distinction moderne n'existait pas : les peintres appartenaient aux corporations des métiers, comme les cordonniers.
-
-**B. La rupture et l'émergence des Beaux-Arts**
--   **Le tournant du XVIIIe siècle :** Une séparation s'opère. On commence à distinguer :
-    1.  **La technique/l'artisanat :** Production d'objets utiles, suivant des règles précises.
-    2.  **Les Beaux-Arts :** Production d'objets visant une finalité purement esthétique, détachée de l'utilité, et faisant appel au **génie** de l'artiste.
--   **Le moment Batteux (1746) :** Dans *Les Beaux-Arts réduits à un même principe*, l'abbé Charles Batteux fixe pour la première fois la liste des beaux-arts (peinture, sculpture, musique, poésie, danse — auxquels s'ajouteront architecture et éloquence) et leur assigne un principe unique : **l'imitation de la belle nature**. C'est la naissance institutionnelle du système moderne des arts — construction historique, comme le montrera [[Larry Shiner]] (*L'Invention des arts*, 2001) : la « séparation » entre artisan, artiste et spectateur est un fait de la modernité européenne, non un invariant anthropologique.
--   **L'esthétique :** Ce terme, conceptualisé par **Baumgarten** en 1735 (*Meditationes*) puis développé dans l'*Aesthetica* (1750-1758), désigne la branche de la philosophie qui étudie le beau, la perception sensible et le jugement de goût. Baumgarten la définit comme **science de la connaissance sensible** (*gnoseologia inferior*) : l'esthétique n'est pas d'abord une théorie de l'art, mais une théorie d'un mode de connaissance — intuition claire mais confuse, par opposition à la clarté distincte de la logique. L'œuvre d'art devient l'objet d'une expérience et d'un jugement spécifiques.
-
-**C. Le concept moderne et élargi (depuis le XIXe siècle)**
-Aujourd'hui, l'art englobe toutes les pratiques perçues comme ayant une **qualité esthétique**, qu'elles soient techniques ou non, utiles ou non. La finalité n'est plus clairement déterminée et l'intention de l'artiste ou la perception du public deviennent centrales. Le XXe siècle radicalise l'éclatement : ready-made, art conceptuel, performance, art génératif — chaque avant-garde remet en cause une définition antérieure, ce qui pose le problème de la **définition même de l'art** (voir § 3, IV).
+> **Avertissement de méthode.** Cette fiche distingue systématiquement : ce que dit un auteur ; l'interprétation d'un commentateur nommé ; un fait historique ; une conséquence philosophique. Tout point douteux est marqué `⚠️ À vérifier`. Aucune citation, page ou localisation n'est donnée sans avoir été contrôlée.
 
 ---
 
-### <u>2. Problématiques Centrales</u>
+## 1. Définition, étymologie, sens concurrents
 
--   **L'art est-il un langage ?** Peut-il communiquer des idées, des émotions, des informations comme le ferait le langage verbal ?
--   **Art et Réalité :** L'art doit-il imiter la nature et le réel (*mimésis*), ou doit-il au contraire s'en détacher pour créer une réalité nouvelle ?
--   **Art et Technique :** L'artiste est-il un artisan de génie ou la création artistique se distingue-t-elle radicalement de la production technique ?
--   **Le Jugement de Goût :** La beauté d'une œuvre est-elle une propriété objective de l'objet ou un sentiment subjectif du spectateur ? Ce jugement est-il universel ou socialement déterminé ?
--   **Qu'est-ce qui fait qu'un objet est une œuvre d'art ?** (problème de la définition : propriétés intrinsèques, intention, institution, usage symbolique ?)
--   **À quoi sert l'art ?** Faut-il défendre l'autonomie de l'art ou penser son engagement politique ? L'art a-t-il une fonction (connaissance, catharsis, émancipation) ou sa gratuité est-elle sa dignité même ?
+### 1.1 Étymologie et sens grec
 
----
+Le latin ***ars, artis*** (d'où l'italien *arte*, l'anglais *art*) traduit le grec ***technè***. Le mot latin est rattaché à la racine indo-européenne *\*h₂er-* « ajuster, assembler, ordonner » (cf. grec *arariskein*, *harmonia* ; latin *artus*, *arma*) : l'art est d'abord **l'action de bien ajuster**, un savoir-faire réglé. Il ne renvoie donc pas originellement au beau, mais à la **maîtrise d'un procédé**.
 
-### <u>3. Grandes Thèses et Auteurs</u>
+Chez Aristote, la ***technè*** est l'un des cinq modes du savoir, avec l'*epistèmè* (science démonstrative), la *phronèsis* (prudence), la *sophia* (sagesse) et le *nous* (intellection) — *Éthique à Nicomaque*, VI, 3-7 (1139b14-1141b8). Elle est un **savoir-faire productif** : « toute *technè* porte sur ce qui peut être autrement et a trait à la production (*peri genesis*) » (*EN* VI, 4, 1140a). Distinction cardinale chez Aristote (voir [[Repères/Art - Technique|Art - Technique]]) :
 
-#### **I. L'art comme Langage : Représentation, Symbole et Connaissance**
+- la **poièsis** (production) a son *telos* hors de l'agent, dans l'œuvre (*ergon*) ;
+- la **praxis** (action) a son *telos* en elle-même — *EN* VI, 4 (1140a1-23).
 
-Cette thèse considère que l'art, comme le langage, communique grâce à un système de signes et de représentations.
+C'est pourquoi l'art-artisanat est **évaluable** : il est jugé par la conformité du produit à un modèle. La question esthétique moderne (« qu'est-ce que le beau ? ») est étrangère à cette économie productive.
 
--   **Platon : la double critique de l'imitation**
-    -   Dans la [[République]], X (595a-608b), Platon écarte les poètes tragiques de la cité parfaite : l'art imite l'imitation. Le lit peint est la copie du lit du menuisier, lui-même copie de l'Idée de lit : l'œuvre d'art est à « trois degrés » de la réalité, « ombre d'ombre ». Argument : l'imitation s'adresse à la partie irrationnelle de l'âme, elle nourrit les passions au lieu de les gouverner, et corrompt même les bons (nous pleurons au théâtre ce que nous maîtrisons dans la vie).
-    -   Mais Platon est aussi le premier à penser la **puissance propre de l'art** : dans le *Ion*, le poète ne produit pas par technè (savoir transmissible) mais par **enthousiasme** — possession divine, inspiration. Et dans le *Banquet* (210a-212a), la beauté sensible est le premier degré de l'ascension vers le Beau en soi : l'art peut être un **chemin d'accès** à l'intelligible. Toute la philosophie de l'art occidentale hérite de cette ambivalence : l'art est à la fois mensonge dangereux et initiation.
--   **Aristote et la *Mimésis***
-    -   L'art est une **imitation** (*mimésis*), non pas du réel tel qu'il est, mais **tel qu'il pourrait être**. *Poétique*, 9 : « la poésie est plus philosophique que l'histoire, car celle-ci rapporte ce qui a été, celle-ci ce qui pourrait être, selon la vraisemblance ou la nécessité ». Il représente le contingent (les actions humaines) comme s'il était nécessaire.
-    -   **Fonction Épistémique :** L'art est un moyen de **connaissance**. En structurant le réel (par exemple, l'intrigue d'une tragédie avec un début, un milieu et une fin), il nous permet de le comprendre. L'argument : l'universel se laisse voir dans l'individuel représenté mieux que dans le particulier factuel de la chronique.
-    -   **Fonction Morale :** L'art permet la **catharsis**, c'est-à-dire la purgation des passions. En ressentant des émotions fortes (crainte, pitié) face à une représentation, le spectateur s'en libère. ⚠️ À vérifier : le sens exact de *catharsis* (purification morale, purgation physiologique, ou clarification intellectuelle — la lecture de Bernays contre celle de Lessing) reste disputé ; Aristote n'en donne qu'une phrase, *Poétique*, 6, 1449b.
-    -   **Exemple littéraire :** La tragédie grecque ; voir [[Concepts/Catharsis|Catharsis]] et [[Concepts/Mimésis|Mimésis]].
--   **Nelson Goodman et l'art comme système de symboles**
-    -   Pour Goodman (*Langages de l'art*, 1968), une œuvre d'art est un **objet qui fonctionne comme un symbole**, c'est-à-dire qu'elle se réfère à quelque chose d'autre.
-    -   Il distingue deux modes de référence principaux :
-        1.  **La dénotation :** Le symbole renvoie à un objet extérieur (un portrait dénote la personne peinte).
-        2.  **L'exemplification :** L'objet est un échantillon de ses propres propriétés (un tissu dans un nuancier exemplifie une couleur et une texture). L'art abstrait fonctionne souvent par exemplification : une toile de Rothko n'exemplifie pas autre chose, elle exemplifie *sa* couleur, *sa* tension.
-    -   L'artistique ne réside pas dans l'objet lui-même mais dans **l'intention et le geste** qui le font fonctionner comme symbole. Conséquence : la question « qu'est-ce que l'art ? » n'est pas « qu'est-ce qu'un objet artistique ? » mais « quand un objet fonctionne-t-il esthétiquement ? » — Goodman déplace la définition de l'objet vers l'usage.
-    -   **Exemple :** Marcel Duchamp avec sa *Fontaine* (1917), un urinoir qui devient œuvre d'art par le simple geste de l'artiste de le sélectionner et de l'exposer.
+### 1.2 Le sens médiéval : ars et arts libéraux
 
-#### **II. L'art comme Production : La Distinction avec le Langage**
+Au Moyen Âge, *ars* se dit chez Thomas d'Aquin ***recta ratio factibilium*** — « droite raison des choses à faire » (à opposer à la *recta ratio agibilium*, la prudence). Le mot ne désigne donc que le **faire réglé**. L'opposition n'est pas art/esthétique, mais **arts libéraux** (grammaire, rhétorique, dialectique, arithmétique, géométrie, astronomie, musique) / **arts mécaniques** (serviles, « vulgaires »). La peinture et la sculpture, activités manuelles, sont rangées du côté des arts mécaniques : jusqu'au XVIIIe siècle, peintres et sculpteurs travaillent dans des **corporations**.
 
-Cette thèse insiste sur la matérialité de l'œuvre et le processus de création, qui le différencient du langage.
+*Point historique* : il n'existe pas, avant le XVIIIe siècle européen, de concept unifié des « beaux-arts ». **Larry Shiner**, *The Invention of Art: A Cultural History* (Chicago, 2001 ; trad. fr. *L'Invention de l'art*, 2013 ⚠️ édition française à confirmer), soutient que la triade moderne **artiste / œuvre autonome / spectateur désintéressé** est une **construction historique** de la modernité européenne, non un invariant anthropologique. `⚠️` Ne pas citer le livre sous la forme « *L'Invention des arts* (2001) » : c'est le titre anglais *The Invention of Art* (2001) ou le titre français *L'Invention de l'art* (2013).
 
--   **Kant : le génie et le jugement de goût** (*Critique de la faculté de juger*, 1790)
-    -   **Le jugement de goût** porte sur le beau et prétend à l'universalité sans concept : « ce qui plaît universellement sans concept ». Argument : le plaisir esthétique n'est ni un plaisir des sens (agréable) ni un plaisir de la perfection connue (bien), mais le jeu libre de l'imagination et de l'entendement — d'où sa prétention universelle (tout homme *doit* être d'accord) sans preuve démonstrative possible. Distinction clé : le **beau** plaît sans intérêt, le **sublime** (§ 23-29) est le sentiment de notre supériorité morale face à ce qui dépasse notre imagination.
-    -   **Le génie** (§ 46) : « le talent (don naturel) qui donne les règles à l'art ». L'art du génie est celui que la nature donne la règle ; il ne peut s'expliquer ni s'apprendre (contrairement à la science : Newton pouvait exposer toutes ses démarches, aucun Homère ne peut expliquer comment naissent ses idées). L'art beau est l'art du génie, l'art mécanique celui des règles.
-    -   Conséquence pour la définition de l'art : l'œuvre d'art est une **finalité sans fin** — elle semble organisée en vue d'une fin, mais cette fin n'est pas déterminable.
--   **Alain et la distinction Artiste / Artisan** (*Système des beaux-arts*, 1920)
-    -   **L'artisan** travaille selon une idée préconçue et des règles précises. Il sait ce qu'il va faire.
-    -   **L'artiste** découvre son idée en même temps qu'il la réalise. L'œuvre naît de l'improvisation, du hasard, et de la résistance de la matière. « L'idée lui vient à mesure qu'il fait ». C'est un processus où le projet et sa réalisation sont indissociables.
-    -   Objection possible : cette thèse décrit mal les arts de projet (architecture, cinéma, art conceptuel), où le plan précède l'exécution ; Alain répondrait que même là, l'exécution révèle toujours un écart imprévu qui fait l'œuvre.
--   **Hegel et la spiritualisation de la matière** (*Esthétique*, cours de 1820-1829)
-    -   L'art et le langage ont pour but de communiquer, mais leurs moyens diffèrent radicalement.
-    -   Le langage utilise des **signes arbitraires** (le mot « arbre » n'a rien d'un arbre).
-    -   L'art utilise la **matière sensible** (pierre, peinture, son). L'idée n'est pas séparée de son support : elle est **incorporée dans la matière**. L'art est « l'apparition sensible de l'Idée » (*sinnliches Scheinen der Idee*).
-    -   **Le système des formes d'art** : Hegel ordonne historiquement les arts selon la plus ou moins grande adéquation entre contenu spirituel et forme sensible — l'art **symbolique** (architecture égyptienne : l'idée déborde la forme), l'art **classique** (sculpture grecque : adéquation parfaite dans la figure humaine), l'art **romantique** (peinture, musique, poésie : l'esprit déborde la forme sensible et tend à s'y arracher).
-    -   **La « fin de l'art »** : pour Hegel, l'art n'est plus, dans la modernité, la forme suprême de la vérité ; il est « chose du passé » — non qu'il disparaisse, mais il cesse d'être le besoin suprême de l'esprit, supplanté par la religion puis la philosophie. Interprétation (à distinguer de la thèse elle-même) : cette formule annonce tous les débats modernes sur la mort de l'art (Danto, voir infra).
--   **Bergson et la perception détachée de l'utilité** (voir aussi [[Notions/Conscience|Conscience]])
-    -   Le langage et notre perception ordinaire sont dirigés par **l'utilité**. Nous ne voyons des choses que ce qui nous sert, en les classant dans des catégories générales. Nous voyons des étiquettes, pas les choses elles-mêmes.
-    -   L'artiste, au contraire, a une perception **détachée de l'action et de l'utilité**. Il voit le monde et les choses dans leur singularité, leur unicité, leur couleur propre.
-    -   La fonction de l'art est **révélatrice** : il nous montre le réel tel que nous ne le voyons pas habituellement, nous libérant de la tyrannie de l'utile. L'art nous rend « la vue ».
--   **Freud et la sublimation de l'inconscient** (voir [[Notions/Inconscient|Inconscient]])
-    -   L'art est un moyen de **sublimation** : il canalise les pulsions de l'inconscient (le Ça), notamment les désirs refoulés, et les transforme en créations socialement valorisées et esthétiques.
-    -   L'œuvre d'art est une « porte d'entrée » vers l'inconscient de l'artiste, un compromis entre le désir et la censure.
-    -   **Exemple littéraire/analytique :** L'analyse par Freud d'*Un souvenir d'enfance de Léonard de Vinci* (1910) pour déceler les ressorts inconscients de sa créativité.
-    -   Objection : la psychanalyse explique la *genèse* de l'œuvre, non sa *valeur* ; Freud lui-même reconnaît dans *Le Poète et l'activité de l'imagination* (1908) qu'il ne sait pas dire d'où vient le charme esthétique — l'analyse du désir ne rend pas compte de la forme.
+### 1.3 La rupture du XVIIIe siècle : Beaux-Arts et esthétique
 
-#### **III. L'art comme Révélation : Voir au-delà de l'Utile et de l'Inconscient**
+Deux inventions presque simultanées :
 
--   **Bourdieu et la révélation de l'inconscient social** (*La Distinction*, 1979)
-    -   Le jugement de goût (« c'est beau ») n'est pas pur ou universel. Il est le produit de notre **classe sociale** et de notre **habitus** (système de dispositions acquises par l'éducation et le milieu social).
-    -   L'art et nos préférences artistiques **révèlent et trahissent notre origine sociale**. La « pure » contemplation esthétique — ce regard détaché que Kant croyait universel — est pour Bourdieu un acquis de classe : elle suppose un loisir, une familiarité transmise avec la « culture légitime ».
-    -   L'art n'est donc pas un langage universel, mais un marqueur de distinction sociale.
-    -   **Exemple :** L'étude de Bourdieu et Passeron (*Les Héritiers*, 1964) montrant comment la familiarité avec la culture légitime (musées, théâtre classique) est un capital transmis principalement par la famille et l'école dans les classes supérieures.
-    -   Objection et réponse : Bourdieu explique la *réception* et la *distribution* du goût, non la valeur des œuvres ; on peut accepter sa sociologie et maintenir qu'une œuvre est objectivement plus riche en possibilités symboliques (c'est la position de Goodman : la sociologie du goût ne tranche pas la question du fonctionnement symbolique).
+1. **Les « Beaux-Arts ».** **Charles Batteux**, *Les Beaux-Arts réduits à un même principe* (1746), fixe la liste (peinture, sculpture, musique, poésie, danse) et le principe unique : **l'imitation de la belle nature** (voir [[Auteurs/Batteux|Batteux]]).
+2. **L'« esthétique ».** **Alexander Gottlieb Baumgarten** forge le terme *aesthetica* en 1735 (*Meditationes*, §CXVI) et le définit en 1750 (*Aesthetica*, §1) comme **science de la connaissance sensible** (*scientia cognitionis sensitivae*, *gnoseologia inferior*), le beau étant la **perfection de cette connaissance sensible** (§14) (voir [[Auteurs/Baumgarten|Baumgarten]], [[Concepts/Esthétique|Esthétique]]).
 
-#### **IV. Le problème de la définition de l'art au XXe siècle : Danto, Genette, Rancière**
+À partir de là, « art » cesse de signifier « manière de faire » pour signifier « activité dont le produit vise une **satisfaction esthétique** ». C'est ce concept moderne que la philosophie ne cessera ensuite de contester.
 
--   **Arthur Danto : la fin de l'art et le monde de l'art**
-    -   Point de départ empirique : les *Boîtes de biscuit Brillo* d'Andy Warhol (1964). Des caisses indiscernables — visuellement identiques — sont œuvres d'art dans un cas, objets utilitaires dans l'autre. Conclusion argumentée : **l'œuvre d'art n'est pas définissable par des propriétés perceptibles** ; ce qui fait l'art est une relation au contexte : interprétation, histoire de l'art, théorie. « Voir quelque chose comme de l'art exige quelque chose que l'œil ne peut pas déchiffrer » — une atmosphère de théorie artistique.
-    -   Danto forge la notion de **« monde de l'art »** (*artworld*, article de 1964) : un objet est art si une théorie de l'art disponible lui confère ce statut. Il reprend à son compte la thèse hégélienne de la fin de l'art : après Warhol, l'art a atteint son stade philosophique — la question « qu'est-ce que l'art ? » ne peut plus être tranchée en regardant, seulement en pensant.
-    -   Distinction utile : Danto définit l'art par le **contenu interprétable** (une œuvre « est au sujet de quelque chose » et l'incarne d'une certaine manière), contre Goodman qui le définit par le **fonctionnement symbolique**. Deux théories analytiques rivales du même phénomène.
--   **Le débat institutionnel : George Dickie** — contre-proposition : est œuvre d'art tout artefact sur lequel une instance du monde de l'art (l'artiste présentant à un public) confère le statut d'œuvre. Objection classique (relevée par Danto lui-même) : la définition institutionnelle est circulaire et descriptive — elle dit qui a le pouvoir de consacrer, pas pourquoi la consécration vaut.
--   **Gérard Genette : l'œuvre d'art comme immanence et transcendance** (*L'Œuvre de l'art*, 1994-1997)
-    -   Distinction centrale : l'œuvre a un **mode d'existence** problématique. Mode **immanent** (l'objet singulier : ce tableau-ci, ce manuscrit-ci) vs mode **transcendant** (l'identité de l'œuvre à travers ses multiples : la *Neuvième Symphonie* existe dans des exécutions toujours différentes, le poème dans des exemplaires toujours identiques).
-    -   Conséquence : les arts se classent selon leur mode d'immanence — arts **autographes** (peinture : toute copie est un faux) vs arts **allographes** (musique, littérature : l'exécution ou l'exemplaire n'est pas l'œuvre, qui est définie par un système de notation ou de types). Cette distinction (empruntée à Goodman, qui parlait d'arts *autographic/allographic*) éclaire le faux, la copie, l'interprétation, la restauration.
--   **Jacques Rancière : la partage du sensible et les régimes de l'art** (*Le Partage du sensible*, 2000 ; *Aisthèsis*, 2013)
-    -   Contre l'histoire hégélienne et contre la définition analytique, Rancière propose une historicité des **régimes de l'art** : le régime **éthique** (l'image comme question de l'origine et de la fin — le débat platonicien sur les images), le régime **représentatif** ou poétique (règles de la mimésis, hiérarchies des sujets, convenances), le régime **esthétique** (depuis la fin du XVIIIe siècle : abolition des règles et des hiérarchies, toute chose peut devenir art, l'art s'identifie à une forme spécifique d'expérience sensible).
-    -   Thèse politique : l'esthétique n'est pas une discipline parmi d'autres mais un **partage du sensible** — redistribution de ce qui est visible, dicible, pensable, et donc de qui a part à la communauté. L'art moderne est politique non quand il « parle politique » mais quand il reconfigure les coordonnées de l'expérience. D'où sa critique des deux impasses symétriques : l'art « devenu-monde » (fusion avec le capitalisme de la culture) et l'art de la « méfiance » (critique de la marchandise qui reste captive de son ennemi).
-    -   **Exemple :** les débats sur le théâtre militant (Rancière contre Brecht et Artaud dans *Le Théâtre du peuple* et les *Spectateurs émancipés*, 2008) : le spectateur n'est pas à émanciper par un dispositif, il est déjà actif — il observe, sélectionne, interprète.
--   **Theodor W. Adorno : l'autonomie et la vérité de l'œuvre** (*Théorie esthétique*, posthume 1970)
-    -   Paradoxe fondateur : l'art est à la fois **autonome** (il obéit à ses lois propres, il est « fait social par antithèse à la société ») et **fait social** (il est produit dans et par la société). L'œuvre d'art critique la société précisément par son autonomie : en organisant la matière selon une logique propre, elle montre que l'ordre existant n'est pas le seul possible.
-    -   Contre-point : la **culture de masse** (l'« industrie culturelle », *La Dialectique de la Raison*, 1947, avec Horkheimer) fabrique des pseudo-œuvres standardisées qui promettent un plaisir réglé et intègrent le consommateur au système. Distinction adornienne : l'œuvre authentique est **non-identique**, résiste à la consommation, garde une part d'énigme (*Rätselcharakter*).
-    -   Objection : la frontière Adorno/jazz ou Adorno/culture populaire a été très critiquée (élitisme, méconnaissance des pratiques réelles) ; mais sa distinction standardisation/œuvre reste un outil pour penser l'art à l'ère des plateformes.
+### 1.4 Le concept contemporain élargi
+
+Le XIXe siècle étend « art » à toute pratique singulière (le « génie » romantique). La seconde moitié du XXe siècle le radicalise : *ready-made* (Duchamp, *Fontaine*, 1917), *pop art* (Warhol, *Brillo Box*, 1964), art conceptuel, *performance*, art génératif. Le résultat est un **paradoxe constitutif** : plus le mot « art » s'étend, plus sa **définition** devient énigmatique. On passe de la question « qu'est-ce que le beau ? » à la question « **qu'est-ce qui fait qu'une chose est de l'art ?** ».
 
 ---
 
-### <u>4. Objections Transversales et Réponses</u>
+## 2. Problématique : pourquoi l'art est un problème philosophique
 
--   **« L'art est subjectif, chacun son goût »** — Réponse kantienne : le jugement de goût *exige* l'accord d'autrui (ce n'est pas une simple préférence comme le goût du vin) ; cette prétention universelle sans concept est précisément le problème à expliquer. Réponse sociologique (Bourdieu) : l'universalité est un effet de domination. Réponse symbolique (Goodman) : le jugement porte sur des propriétés symboliques objectivement descriptibles.
--   **« L'art ne sert à rien »** — Deux lectures : (a) la gratuité comme dignité (l'art échappe à la logique utilitaire — Bergson, Kant) ; (b) l'inutilité apparente cache des fonctions réelles : connaissance (Aristote), cohésion sociale, subversion (Rancière), critique (Adorno).
--   **« Tout est art si l'artiste le déclare »** — Le ready-made force la question. Réponses : Danto (il faut une interprétation et un contexte théorique), Dickie (une institution consacre), Goodman (un objet devient symbole par son fonctionnement), Rancière (le régime esthétique rend possible ce que l'institution actualise).
+L'art est philosophiquement problématique pour quatre raisons :
 
-### <u>5. Repères Conceptuels à Mobiliser</u>
+1. **Il produit de l'apparence.** Une œuvre donne à voir, à entendre, à imaginer ce qui n'est pas là. L'image est-elle un moindre être (Platon) ou une modalité d'accès à l'être (Aristote, Hegel, Heidegger) ?
+2. **Il est à la fois sensible et sensé.** Il touche par les sens et prétend à une signification : d'où la question de savoir s'il faut une **science du sensible** (Baumgarten) ou si le jugement de goût peut avoir une **validité universelle** sans concept ([[Auteurs/Kant|Kant]]).
+3. **Il semble gratuit.** Il n'est ni vrai (comme la science), ni utile (comme la technique), ni obligatoire (comme la morale) — d'où les soupçons de frivolité (« l'art ne sert à rien ») et les réponses qui lui assignent une fonction cognitive, cathartique, morale ou politique.
+4. **Il est historiquement variable.** Les catégories mêmes de « beau », d'« œuvre » et d'« artiste » changent : la philosophie de l'art doit donc rendre compte d'un objet **qui n'a pas toujours existé sous cette forme**, et demander si le concept d'art n'est pas **ethnocentrique** (§9).
 
--   **Objectif / Subjectif :** La beauté est-elle une qualité objective de l'œuvre ou un jugement subjectif du spectateur ? Voir [[Repères/Objectif - Subjectif|Objectif - Subjectif]].
--   **Universel / Particulier :** L'art prétend-il à une signification universelle ou est-il toujours l'expression d'une culture particulière ? Le goût peut-il être universel ?
--   **En acte / En puissance :** L'œuvre d'art est une idée en acte dans la matière.
--   **Formel / Matériel :** L'art combine une forme (la composition, la structure) et une matière (le marbre, la couleur, les sons). Pour Hegel, c'est l'union des deux qui est cruciale.
--   **Contingent / Nécessaire :** Pour Aristote, l'art représente des actions humaines contingentes d'une manière qui leur donne une apparence de nécessité.
--   **Abstrait / Concret :** L'art peut être figuratif (concret) ou abstrait (représentant des idées, des émotions, des formes pures).
--   **Original / Copie :** la question du faux et de l'aura (Benjamin, *L'Œuvre d'art à l'époque de sa reproductibilité technique*, 1935-1939 : la reproduction technique détruit l'« aura » — l'ici-et-maintenant de l'œuvre — et change sa fonction, du culte à l'exposition). Voir [[Repères/Original - Plagiat|Original - Plagiat]] ⚠️ À vérifier (fiche Repères non encore créée).
+---
 
-### <u>6. Ouvertures</u>
+## 3. Les grandes distinctions (à maîtriser avant tout propos)
 
--   **Art et vérité :** Heidegger (*L'Origine de l'œuvre d'art*, 1935-1936) : l'œuvre ouvre un monde (le temple grec ouvre le monde de la cité) et met la terre en œuvre ; l'art comme événement de vérité (alètheia). Voir [[Concepts/Alètheia|Alètheia]].
--   **Art et temps :** l'œuvre dure-t-elle comme la nature ou comme l'institution ? Lien avec [[Notions/Temps|Temps]].
--   **Art et liberté :** la création comme paradigme de la liberté (lien avec [[Notions/Liberté|Liberté]]) — mais l'artiste est aussi travaillé par des contraintes (formes, marché, traditions) : la liberté artistique est-elle l'exception qui prouve la règle ?
+| Distinction | Contenu | Enjeu |
+|---|---|---|
+| **Art / technique** | Savoir-faire productif (technè) vs activité gratuite visant la beauté | L'art est-il réglé ou libre ? (Kant, Alain) |
+| **Beaux-Arts / arts mécaniques** | Arts du génie vs métiers utiles | La séparation est historique (Shiner, [[Auteurs/Batteux|Batteux]]) |
+| **Imitation / création** | *Mimésis* vs *poièsis* / production de forme nouvelle | Platon vs Aristote puis romantisme ([[Repères/Imitation - Création|Imitation - Création]]) |
+| **Beau / sublime** | Plaisir de la forme finie vs saisissement de l'informe/du démesuré | Kant (§23-29) ; Burke (1757) ([[Repères/Beau - Sublime|Beau - Sublime]]) |
+| **Beau / agréable / utile / bien** | Quatre satisfactions hétérogènes | Seul le beau plaît librement et universellement (Kant, §2-5) |
+| **Beauté libre / beauté adhérente** | Beauté sans concept de fin vs beauté subordonnée à un concept | Kant, §16 |
+| **Artiste / artisan** | L'un invente son idée en la réalisant, l'autre exécute une idée préconçue | Alain, *Système des Beaux-Arts* (1920) |
+| **Génie / talent / goût** | Don naturel donnant la règle vs habileté acquise vs faculté de juger | Kant §46-50 ; démystification par Nietzsche |
+| **Art / nature** | Production intentionnelle vs production spontanée | L'art imite, achève ou révèle la nature |
+| **Jugement de goût : objectif / subjectif** | Le beau dépend-il de l'objet ou du sujet ? | Objectivisme (Platon, Thomas) vs subjectivisme (Hume) vs universalité subjective (Kant) vs sociologie (Bourdieu) |
+| **Autonomie / hétérogénéité de l'art** | Art sans autre fin que lui-même vs art assujetti (moral, politique, marché) | Adorno : l'autonomie est elle-même sociale |
+| **Forme / fond, signe / symbole** | Signe arbitraire effaçable vs symbole où le fond est dans la forme | Hegel : l'art n'est pas un langage |
+| **Autographique / allographe** | Œuvre identifiée à un objet singulier vs à une structure reproductible | Goodman ; Genette |
+| **Œuvre / objet esthétique** | Chose produite vs chose perçue | Dufrenne : l'œuvre devient objet esthétique dans la perception |
+| **Apparence / vérité** | L'art voile le vrai vs il le fait apparaître | Platon / Hegel / Nietzsche / Heidegger |
+
+---
+
+## 4. Histoire conceptuelle : transformations du problème
+
+**1. Grèce.** L'art est une *technè* : savoir-faire réglé, enseignable, dont le modèle est l'artisan (démiurge) ou le poète inspiré. Le problème philosophique naît avec la question de la **valeur de l'image** : Platon oppose l'être à l'apparence, Aristote réhabilite la mimésis comme connaissance du possible.
+
+**2. Antiquité tardive et Moyen Âge.** Plotin fait du beau une **voie vers le Bien** (l'art remonte aux *logoi*, *Ennéades* V.8) ; le christianisme médiéval intègre la beauté à la théologie (Pseudo-Denys ; Augustin ; Thomas : *integritas, consonantia, claritas*). L'art reste une *ars* (règle), mais la beauté devient **attribut divin**.
+
+**3. Renaissance–classicisme.** L'art se pense par la *mimésis* et l'*ut pictura poesis* (Aristote relu) ; on édifie des poétiques normatives (unités, bienséance). Le « musée » et l'institution moderne de l'art se mettent en place (Valéry : le mot « art » naît avec le musée, fin XVIIIe ⚠️ attribution à vérifier sur *Le Problème des musées*, 1923).
+
+**4. Le tournant du XVIIIe siècle.** Apparition simultanée de l'**esthétique** (Baumgarten), des **Beaux-Arts** (Batteux), du **goût** et du **sublime** (Shaftesbury, Hutcheson, Hume, Burke), de l'**histoire de l'art** (Winckelmann) et de la critique d'art ([[Auteurs/Diderot|Diderot]]). L'art devient une sphère autonome.
+
+**5. Kant et l'idéalisme.** Kant fonde la spécificité du jugement esthétique (désintéressé, universel, sans concept) ; Schiller en tire une philosophie de la **liberté par l'art** ; Hegel inscrit l'art dans le système de l'Esprit absolu et pose la thèse de la **fin de l'art**.
+
+**6. XIXe–début XXe.** Schopenhauer (l'art comme suspension du vouloir ; la musique comme métaphysique immédiate, *Le Monde comme volonté et représentation* I, §52), Nietzsche (l'art comme **justification esthétique** du monde, apollinien/dionysiaque), Bergson (l'art comme **perception détachée de l'utilité**), Freud (sublimation).
+
+**7. XXe siècle.** Deux grandes bifurcations :
+- *phénoménologie / herméneutique* : Heidegger (l'œuvre comme « mise en œuvre de la vérité »), Merleau-Ponty (la peinture et la vision), Dufrenne (l'objet esthétique) ;
+- *critique sociale et institution* : Benjamin (reproductibilité, aura), Adorno (autonomie et industrie culturelle), Bourdieu (le goût comme marqueur de classe).
+
+**8. Analytic turn et contemporain.** Bell/Fry (forme significative), Weitz (anti-essentialisme), Danto (monde de l'art), Dickie (institution), Goodman (symboles), Wollheim (types/tokens), Levinson (définition historique), Gaut (concept « en grappe »), Genette (ontologie), Schaeffer (critique de la théorie spéculative), Rancière (régimes de l'art).
+
+---
+
+## 5. Les grandes conceptions
+
+Chaque rubrique suit le même patron : **thèse → problème → argument → texte → objection → réponse**.
+
+### 5.1 Platon : l'imitation comme éloignement du vrai
+
+**Thèse.** L'art imitatif (*mimétique*) produit des apparences qui **éloignent de la vérité** et **nourrissent la partie irrationnelle de l'âme** ; il doit être soumis à la cité.
+
+**Argument (*République*, X, 595a-608b).**
+- *Trois degrés* (596a-598c) : le lit réel (l'Idée), le lit fabriqué par l'artisan, le lit peint — « imitation d'imitation », troisième rang après la vérité. Le peintre « ne connaît pas la chose, il en fait une apparence » (598b).
+- *L'argument du miroir* (596d-e) : on peut « produire » le soleil avec un miroir — mais une apparence sans science (598e-599a).
+- *L'argument psychologique* (605a-606b) : la poésie imitative flatte la part concupiscible, « nourrit et arrose les passions » au lieu de les assécher ; d'où l'expulsion (607b), sauf si la poésie se justifie (607c-d).
+
+**Nuances** : le *Banquet* (210a-212a) fait de la beauté sensible le **premier degré d'une ascension** vers le Beau en soi ; le *Phèdre* (249d-251a) en fait la Forme la plus manifeste, objet de réminiscence ; le *Sophiste* (235d-236c) distingue l'*eikastikè* (copie fidèle) de la *phantastikè* (simulacre ajusté au regard).
+
+**Objection.** Platon se condamne lui-même : ses dialogues sont des **imitations dramatiques**. La réponse classique (le dialogue est un « mythe rationnel ») est fragile. `⚠️` Voir [[Concepts/Mimésis|Mimésis]].
+
+### 5.2 Aristote : la mimésis comme connaissance
+
+**Thèse.** Imiter n'est pas copier : c'est **dégager l'universel de l'action**. L'art est *plus* philosophique que l'histoire.
+
+**Argument (*Poétique*).**
+- La mimésis est **naturelle et cognitive** : nous prenons plaisir aux images car « apprendre est très agréable » (4, 1448b5-17).
+- La tragédie imite non des hommes mais des **actions**, organisées en un tout nécessaire (6-7).
+- « La poésie est **plus philosophique et plus noble que l'histoire**, car la poésie exprime l'universel et l'histoire le particulier » (9, 1451a36-b11).
+- La **catharsis** (6, 1449b24-28) : la tragédie « par la pitié et la peur accomplit la purification de ces émotions ». Le terme n'est **jamais expliqué** ailleurs dans le traité — d'où la controverse (voir [[Concepts/Catharsis|Catharsis]]).
+
+**Objection.** La mimésis aristotélicienne ne dit ni pourquoi certaines imitations réussissent, ni ce qui distingue l'art du journal. **Réponse** : le critère est la **cohérence du possible vraisemblable** (chap. 24) ; **difficulté restante** : cette cohérence n'est pas elle-même esthétique.
+
+### 5.3 Plotin : la beauté comme ascension métaphysique
+
+**Thèse.** Le beau est la **participation à la Forme** ; l'âme, enlaidie par la matière, doit se purifier pour remonter au Beau premier, identifié au Bien (*Ennéades* I.6). L'art n'est pas une copie dégradée : il **remonte aux *logoi* (raisons formelles)** — Phidias sculpte le Zeus non d'après un modèle sensible, mais d'après l'idée (*Ennéades* V.8.1). Plotin prépare ainsi la réhabilitation chrétienne et romantique de l'artiste comme **créateur**.
+
+### 5.4 Kant : le jugement de goût et le génie
+
+**Thèse.** Le beau n'est ni une propriété objective des choses, ni un simple plaisir privé : il est l'objet d'un **jugement de goût** à la fois **subjectif** (il repose sur un sentiment) et **universel** (il prétend à l'assentiment de tous), **sans concept**.
+
+**Quatre moments du jugement de goût (*Critique de la faculté de juger*, 1790).**
+- *Qualité* ([[Auteurs/Kant|Kant]], §§1-5) : le jugement de goût est **désintéressé** — « Le plaisir qui détermine le jugement de goût est sans aucun intérêt » (§2, AA 5:204). Il se distingue de l'agréable (intérêt sensible) et du bien (intérêt rationnel).
+- *Quantité* (§§6-9) : « **Est beau ce qui plaît universellement sans concept** » (§6). Cette universalité est **subjective** : on **exige** l'accord de tous, on parle « d'une voix universelle » (§8, AA 5:216). Le plaisir procède du **libre jeu** (*freies Spiel*) de l'imagination et de l'entendement (§9, AA 5:217).
+- *Relation* (§§10-17) : le beau est **finalité sans fin** — *Zweckmäßigkeit ohne Zweck* (§10, AA 5:219-220) ; définition du beau : « Est beau la forme de la finalité d'un objet, en tant qu'elle y est perçue sans représentation d'une fin » (§17, AA 5:236). Distinction **beauté libre / beauté adhérente** (§16).
+- *Modalité* (§§18-22) : le jugement de goût est **nécessaire**, fondé sur l'idée d'un **sens commun** esthétique (*sensus communis*, §§20-22).
+
+**Le sublime** (§§23-29). Contrairement au beau (jeu harmonieux de nos facultés devant la forme), le sublime naît d'un **désaccord** : l'imagination échoue devant l'immense (sublime **mathématique**, §§25-27) ou la puissance menaçante (sublime **dynamique**, §§28-29 ; cf. Burke, 1757) ; mais ce heurt révèle la supériorité de notre destination **rationnelle/morale**. Le sublime est un **plaisir négatif** (cf. [[Repères/Beau - Sublime|Beau - Sublime]]).
+
+**L'art et le génie** (§§43-54). L'art se distingue de la nature (production intentionnelle) et de la science (il ne démontre pas). Le **génie** est « le talent (don naturel) qui donne ses règles à l'art » (§46, AA 5:307) : il est inexplicable et inimitable. Kant oppose Newton, dont on peut exposer la méthode, à Homère, qui ne peut enseigner son art (§47, AA 5:308-309). L'**idée esthétique** (§49) est « une représentation de l'imagination qui donne beaucoup à penser sans qu'aucun concept déterminé puisse y être adéquat ». Dans la classification des arts (§51), la **poésie** occupe le premier rang (§53).
+
+**Objection de Bourdieu.** L'universalité revendiquée par le jugement de goût « pur » serait un **acquis de classe** : la contemplation désintéressée suppose une éducation et un loisir — voir **Thèse 5.10**.
+
+### 5.5 Schiller, Hegel : l'art dans l'histoire et la liberté
+
+**Schiller** (*Lettres sur l'éducation esthétique de l'homme*, 1795). L'expérience esthétique **réconcilie** la contrainte sensible (pulsion matérielle, *Stofftrieb*) et la contrainte morale (pulsion formelle, *Formtrieb*) grâce à la **pulsion de jeu** (*Spieltrieb*) ; la beauté est « forme vivante » (*lebende Gestalt*). L'art est la **voie vers la liberté** : l'« État esthétique » prépare l'État rationnel (voir [[Auteurs/Schiller|Schiller]]).
+
+**Hegel** (*Esthétique*, cours de Berlin 1820-1829, publiés par Hotho, 1835/1842).
+- **Définition.** Le beau artistique est « **l'apparition sensible de l'Idée** » — *das sinnliche Scheinen der Idee*. `⚠️` Localisation : cette formule se trouve non dans l'*Einleitung* proprement dite, mais dans la **Partie I**, chap. I « Begriff des Schönen überhaupt », §3 « Die Idee des Schönen » (Werke 13:151 ; trad. Knox, t. 1, p. 111). `⚠️` Débat érudit (A. Gethmann-Siefert) : cette formule serait une **reformulation de Hotho** plus que la lettre de Hegel.
+- **Art et langage.** L'art « ne pense pas par signes arbitraires » : dans le symbole artistique, le **fond est inséparable de la forme** — d'où la différence avec le langage (voir [[Notions/Langage|Langage]]).
+- **Les trois formes d'art** : **symbolique** (architecture — l'Idée déborde sa matière), **classique** (sculpture — adéquation parfaite de la forme sensible et du spirituel), **romantique** (peinture, musique, poésie — l'esprit excède toute matière).
+- **La « fin de l'art ».** « Dans tous ces rapports, l'art, en tant qu'il est attaché à sa destination la plus haute, est et demeure **pour nous une chose du passé** » (*Einleitung*, Werke 13:25). `⚠️` La formulation exacte est « *ist und bleibt … ein Vergangenes* », non « *der Vergangenheit angehören* ». Attention aussi : le terme **« religion de l'art » (*Kunstreligion*)** appartient à la *Phénoménologie de l'esprit* (1807), non à l'*Esthétique*.
+
+**Interprétations concurrentes de la fin de l'art** : (a) l'art cède au concept, relayé par la religion puis la philosophie (lecture systémique) ; (b) il s'agit d'une **crise moderne** de l'art devenu réflexif (lecture historiciste, reprise par **Danto**) ; (c) la formule vise l'*art comme absolu*, non toute production artistique (lecture minimale). `⚠️` Voir R. Pippin, *After the Beautiful* (2014) ; P. de Man, « Sign and Symbol in Hegel's Aesthetics » (1982).
+
+### 5.6 Schopenhauer et Nietzsche : l'art comme réponse à l'existence
+
+**Schopenhauer** (*Le Monde comme volonté et représentation*, 1819 ; I, §§34-52). L'art **suspend le vouloir** : dans la contemplation désintéressée, le sujet devient « pur sujet de la connaissance », délivré un instant de la souffrance. Hiérarchie : l'architecture, la peinture, la poésie — au sommet la **musique**, qui « n'est pas une copie des Idées mais une copie immédiate de la Volonté elle-même » (§52). La musique exprime l'essence du monde sans passer par le concept.
+
+**Nietzsche** (*La Naissance de la tragédie*, 1872). L'art est **justification esthétique de l'existence** : le monde n'est justifié que comme phénomène esthétique. Couple **apollinien / dionysiaque** : l'apparence belle (songes, forme, individuation) vs l'ivresse de la démesure (musique, dissolution de l'individu). La tragédie grecque naît de leur union. Contre l'« esthétique socratique » (l'art doit comprendre et non jouir), Nietzsche réhabilite la **puissance d'illusion** comme condition de la vie (voir [[Auteurs/Nietzsche|Nietzsche]], [[Concepts/Volonté de puissance|Volonté de puissance]]).
+
+### 5.7 Bergson, Freud : l'art comme découverte de soi et de l'invisible
+
+**Bergson** (*Le Rire*, 1900 ; *La Pensée et le mouvant*). La perception ordinaire est **utilitaire** : elle ne retient des choses que ce qui est utile pour agir ; le langage généralise. L'artiste est un « distrait » : il **écarte les symboles conventionnels** et voit ce que nous ne voyons plus. L'art ne dit pas le déjà-connu : il écarte les symboles conventionnels et fait voir ce que l'habitude nous cache (voir [[Auteurs/Bergson|Bergson]]). L'art est ainsi **cognitif**, contre une esthétique du pur agrément.
+
+**Freud.** L'œuvre d'art est le résultat de la **sublimation** des pulsions : le désir refoulé se déguise et se satisfait dans la production symbolique. Freud analyse *Un souvenir d'enfance de Léonard de Vinci* (1910) — la fantaisie du « vautour », la libido déplacée dans la recherche. **Objection** : la psychanalyse explique la **genèse** de l'œuvre, non sa **valeur** ; Freud avoue lui-même, dans *La Création littéraire et le rêve éveillé* (1908), ne pouvoir dire d'où vient le « charme » esthétique (voir [[Notions/Inconscient|Inconscient]], [[Concepts/Refoulé|Refoulé]]).
+
+### 5.8 Heidegger et Merleau-Ponty : art, vérité, perception
+
+**Heidegger** (*L'Origine de l'œuvre d'art*, conférence de 1935-36, in *Chemins qui ne mènent nulle part*). L'œuvre ne représente pas, elle **fait événement** : l'essence de l'art est le **« se-mettre-en-œuvre de la vérité »** (*das Sich-ins-Werk-Setzen der Wahrheit*). Analyse du temple grec (l'œuvre **ouvre un monde** et **dispose la terre**), puis des souliers de Van Gogh. Couples **monde / terre**, **éclairci / retrait**. `⚠️` Controverse dite des « souliers de Van Gogh » : **M. Schapiro** (« The Still Life as a Personal Object », 1968) soutient qu'il s'agit des chaussures de Van Gogh lui-même, non d'une paysanne ; **Heidegger** répond par une note marginale sur son exemplaire de 1960 ; **Derrida** (*La vérité en peinture*, 1978, « Restitutions ») analyse ce conflit d'attributions.
+
+**Merleau-Ponty** (*Le doute de Cézanne*, 1945 ; *L'Œil et l'Esprit*, 1961). Peindre n'est pas reproduire un donné visible mais **rendre visible** ce qui n'était que chaos : « la peinture ne célèbre jamais d'autre énigme que celle de la visibilité ». La vision est déjà pensée, incarnée dans le corps ; l'artiste **fait apparaître** le monde (voir [[Auteurs/Merleau-Ponty|Merleau-Ponty]] et [[Exemples/Le Doute de Cézanne (Merleau-Ponty)|Le Doute de Cézanne]]).
+
+### 5.9 Benjamin et Adorno : art, technique, société
+
+**Benjamin** (*L'Œuvre d'art à l'époque de sa reproductibilité technique*, versions de 1935-36 et 1939). La reproduction technique (photographie, cinéma) détruit l'**aura** de l'œuvre — « l'apparition unique d'un lointain, si proche soit-il ». L'original a une **valeur cultuelle** (lié au rituel) ; la reproduction tend vers une **valeur d'exposition**. Politiquement, la reproductibilité libère l'art de la tradition, mais permet aussi l'**esthétisation de la politique** (fascisme), à laquelle il faut répondre par la **politisation de l'art** (voir [[Auteurs/Benjamin|Benjamin]], [[Concepts/Aura|Aura]]).
+
+**Adorno** (*Théorie esthétique*, posthume 1970 ; *La Dialectique de la Raison*, avec Horkheimer, 1947). L'œuvre authentique est **à la fois autonome et fait social** : elle ne se dissout pas dans son contexte, mais elle le critique par sa forme. L'art a un **contenu de vérité** (*Wahrheitsgehalt*) et un **caractère énigmatique** (*Rätselcharakter*) ; il porte une **« promesse de bonheur »** non tenue. Contre l'**industrie culturelle** qui standardise et « pseudo-individualise » les productions, Adorno défend une modernité négative. **Objection** : élitisme, condamnation de la culture de masse.
+
+### 5.10 Bourdieu : le goût comme fait social
+
+**Thèse** ([[Auteurs/Bourdieu|Bourdieu]], *La Distinction*, 1979 ; avec Passeron, *Les Héritiers*, 1964). Le « jugement de goût pur » de Kant n'est pas universel : il est le produit d'un **habitus** de classe, d'une éducation, d'un capital culturel. La « contemplation désintéressée » suppose une position sociale. Les goûts fonctionnent comme des **marqueurs de distinction** (voir [[Concepts/Habitus|Habitus]]). `⚠️` Correction de source : la sociologie du goût relève de *La Distinction* (1979) ; celle des **musées** de *L'Amour de l'art* (avec A. Darbel, 1966) — non de *Les Héritiers* (1964), qui porte sur les étudiants.
+
+**Objection.** Bourdieu explique la **réception** et la **distribution sociale** du goût, non la **valeur** des œuvres ; son « relativisme » rend difficile la critique des hiérarchies.
+
+### 5.11 L'esthétique analytique : définir l'art
+
+**Le problème.** Qu'est-ce qui fait qu'un objet perceptuellement banal (une boîte *Brillo*, un urinoir) est une œuvre ? Trois grandes réponses.
+
+- **Danto** ([[Auteurs/Danto|Danto]], « The Artworld », 1964 ; *La Transfiguration du banal*, 1981). Méthode des **indiscernables** : deux objets identiques, un seul est de l'art → les propriétés perceptibles ne suffisent pas. Est art ce qui est **« à propos de »** quelque chose et **incarne un sens** (*embodied meaning*). Le « **monde de l'art** » (*artworld*) est l'« atmosphère de théorie de l'art » qui rend possible cette transfiguration. Discussion de la **fin de l'art** (héritage de Hegel) dans *L'Art après la fin de l'art* (1997). **Objections** : conditions seulement nécessaires ; circularité du monde de l'art ; mauvais ajustement à la musique.
+- **Dickie**. Définition **institutionnelle** : est une œuvre un **artefact** auquel une **instance du monde de l'art** confère le statut de candidat à l'appréciation (*Art and the Aesthetic*, 1974 ; révision *The Art Circle*, 1984). **Objection** : circularité (artiste/œuvre/monde de l'art/public s'impliquent mutuellement) ; le monde de l'art peut se tromper.
+- **Goodman** ([[Auteurs/Goodman|Goodman]], *Langages de l'art*, 1968). Aesthetics = branche de l'**épistémologie** ; l'œuvre est un **symbole**. Désignation (*denotation*) vs **exemplification** (« possession plus référence ») ; arts **autographiques** (peinture) vs **allographiques** (musique). « Il n'y a pas d'**œil innocent** » : la perception est saturée de concepts. Question déplacée : non « qu'est-ce que l'art ? » mais « **quand y a-t-il art ?** » (dans *Manières de faire des mondes*, 1978 — `⚠️` non dans *Langages de l'art*).
+
+**Autres positions.** **Weitz** (1956) : l'art est un **concept ouvert**, indéfinissable (air de famille) ; **Wollheim** (*Art and Its Objects*, 1968) : question ontologique du type/occurrence ; **Levinson** (1979) : définition **historique et intentionnelle** (« une chose destinée à être regardée comme de l'art ») ; **Gaut** (2000) : concept « **en grappe** » ; **Genette** ([[Auteurs/Genette|Genette]], *L'Œuvre de l'art*, 1994-1997) : **immanence / transcendance**, autographie/allographie ; **Schaeffer** ([[Auteurs/Schaeffer|Schaeffer]]) : critique de la « théorie spéculative » de l'art.
+
+### 5.12 Rancière : les régimes de l'art
+
+**Thèse** ([[Auteurs/Rancière|Rancière]], *Le Partage du sensible*, 2000). L'art est identifiable selon trois **régimes** : le **régime éthique des images** (l'image jugée par son effet sur le corps social), le **régime représentatif** (ou **poétique** : l'art comme fiction réglée, hiérarchie des genres), le **régime esthétique** (l'art identifié par sa singularité, depuis le XVIIIe siècle). Le **« partage du sensible »** désigne la distribution implicite du visible, du dicible et du pensable. L'art est politique **par cette reconfiguration du sensible**, non par son message.
+
+**Objections.** Formalisme du « partage » ; difficulté à distinguer l'art critique de l'art complice.
+
+---
+
+## 6. Concepts associés
+
+[[Concepts/Mimésis|Mimésis]] · [[Concepts/Catharsis|Catharsis]] · [[Concepts/Alètheia|Alètheia]] (art et vérité) · [[Concepts/Beau|Beau]] · [[Concepts/Sublime|Sublime]] · [[Concepts/Goût|Goût]] · [[Concepts/Génie|Génie]] · [[Concepts/Aura|Aura]] · [[Concepts/Kitsch|Kitsch]] · [[Concepts/Esthétique|Esthétique]] · [[Concepts/Praxis|Praxis]] (opposée à la *poièsis*) · [[Concepts/Autonomie|Autonomie]] · [[Concepts/Habitus|Habitus]] · [[Concepts/Volonté de puissance|Volonté de puissance]] · [[Notions/Imagination|Imagination]].
+
+---
+
+## 7. Œuvres et passages localisés
+
+- **Platon**, *République*, X, 595a-608b (trois lits 596a-598c ; miroir 596d-e ; passions 605a-606b ; expulsion 607b) ; *Ion*, 533d-536d (inspiration) ; *Banquet*, 210a-212a (ascension) ; *Phèdre*, 249d-251a ; *Sophiste*, 235d-236c.
+- **Aristote**, *Poétique*, 4 (1448b), 6 (1449b, catharsis), 9 (1451b), 13 (1453a, *hamartia*), 24 (1460a) ; *Politique*, VIII, 6-7 (1341b-1342a, catharsis musicale) ; *Éthique à Nicomaque*, VI, 3-7 (technè, poièsis/praxis) — voir [[Œuvres/Poétique|Poétique]].
+- **Plotin**, *Ennéades*, I.6 (Du Beau), V.8 (De la beauté intelligible).
+- **Pseudo-Denys**, *De divinis nominibus*, IV (le Beau/le Bien ; sous-section DN IV.7, PG 3, 701C-704A).
+- **Augustin**, *Confessions*, X, 27 (38) (« Sero te amavi, pulchritudo tam antiqua et tam nova ») ; *De libero arbitrio*, II, 16, 42 (nombre).
+- **Thomas d'Aquin**, *Somme théologique*, I, q. 39, a. 8 (*integritas, consonantia, claritas*) ; I, q. 5, a. 4 (ad 1) (distinction *bonum* / *pulchrum*).
+- **Baumgarten**, *Meditationes* (1735), §CXVI ; *Aesthetica*, §1 et §14 (1750) ; *Metaphysica*, §533 (définition de l'esthétique comme *scientia sensitive cognoscendi et proponendi*).
+- **Batteux**, *Les Beaux-Arts réduits à un même principe* (1746).
+- **Hume**, « Of the Standard of Taste » (1757) ; **Burke**, *A Philosophical Enquiry…* (1757) ; **Diderot**, article « Beau » (*Encyclopédie*, t. II, 1752), *Paradoxe sur le comédien* (réd. 1773-77, publ. 1830), *Lettre sur les sourds et muets* (1751).
+- **Winckelmann**, *Gedanken…* (1755) « edle Einfalt, stille Größe » ; *Geschichte der Kunst des Alterthums* (1764). **Lessing**, *Laokoon* (1766).
+- **Kant**, *Critique de la faculté de juger* (1790) : §§1-5, §6, §8 (5:216), §9 (5:217), §10 (5:219-220), §16, §17 (5:236), §§18-22, §§23-29 (mathématique §§25-27, dynamique §§28-29), §43, §44, §46 (5:307), §47 (5:308-309), §49 (5:313-317), §51, §53.
+- **Schiller**, *Lettres sur l'éducation esthétique de l'homme* (1795) ; *De la grâce et de la dignité* (1793).
+- **Hegel**, *Esthétique* (cours 1820-29, éd. Hotho 1835/1842) : Introduction (« fin de l'art », Werke 13:25) ; Partie I, chap. I, §3 (sinnliche Scheinen der Idee) ; les trois formes ; système des arts (architecture, sculpture, peinture, musique, poésie).
+- **Schopenhauer**, *Le Monde comme volonté et représentation*, I, §§34-52 (musique §52). **Nietzsche**, *La Naissance de la tragédie* (1872).
+- **Bergson**, *Le Rire* (1900) ; *La Pensée et le mouvant*. **Freud**, *Un souvenir d'enfance de Léonard de Vinci* (1910).
+- **Heidegger**, *L'Origine de l'œuvre d'art* (1935-36, in *Chemins qui ne mènent nulle part*). **Merleau-Ponty**, *Le doute de Cézanne* (1945) ; *L'Œil et l'Esprit* (1961).
+- **Benjamin**, *L'Œuvre d'art à l'époque de sa reproductibilité technique* (1935-1939). **Adorno**, *Théorie esthétique* (1970). **Bourdieu**, *La Distinction* (1979).
+- **Danto**, « The Artworld » (1964) ; *La Transfiguration du banal* (1981). **Goodman**, *Langages de l'art* (1968). **Genette**, *L'Œuvre de l'art* (1994-1997). **Rancière**, *Le Partage du sensible* (2000) ; *Aisthesis* (2011).
+
+---
+
+## 8. Controverses et interprétations concurrentes
+
+1. **Catharsis : purgation ou purification ?** Lecture médicale (J. Bernays, 1857 : évacuer pitié et peur) vs morale/cognitive (Lessing, Else, Halliwell). Le texte n'explique jamais le terme. Voir [[Concepts/Catharsis|Catharsis]].
+2. **La fin de l'art (Hegel).** Lecture systémique (l'art relayé par religion et philosophie), lecture historiciste (crise moderne de l'art réflexif), lecture minimale (fin de l'art comme absolu). Reprise par Danto.
+3. **L'aura (Benjamin).** Est-elle une **nostalgie** de l'original (Habermas) ou un **diagnostic** sur la transformation de l'expérience ? Adorno reproche l'inconsistance du concept.
+4. **Les souliers de Van Gogh.** Schapiro vs Heidegger vs Derrida (voir §5.8).
+5. **La définition de l'art.** Essentialisme (Bell, Beardsley, Danto, Dickie) vs anti-essentialisme (Weitz). Objection de circularité à l'institutionnalisme.
+6. **Jugement de goût : Kant ou Bourdieu ?** Universalité subjective vs détermination sociale. `⚠️` La controverse n'est pas seulement empirique : elle porte sur ce qui peut être normatif dans le goût.
+7. **La « théorie spéculative » de l'art (Schaeffer).** Continuité romantique ou construction philosophique à déconstruire ?
+8. **Ethnocentrisme du concept d'art.** Voir §9.
+
+---
+
+## 9. L'art hors d'Occident : le concept d'art est-il ethnocentrique ?
+
+Trois raisons de ne pas identifier « art » et « beaux-arts occidentaux » :
+
+- **Inde — *rasa*.** Le *Nāṭyaśāstra* de Bharata (chap. 6-7 ; *rasa-sūtra* NS 6.31 : « le rasa naît de la conjonction des déterminants, des conséquents et des états transitoires ») fait de l'expérience esthétique une **rélish transcendante** (*alaukika*) du spectateur, non une propriété de l'objet. Abhinavagupta (*Abhinavabhāratī*, Xe-XIe s.) la conçoit comme proche de la béatitude (*ānanda*). `⚠️` Ne pas assimiler *rasa* et *catharsis* : la première est une jouissance positive, la seconde une purgation.
+- **Chine.** Les Confucianistes séparent le **beau** (*měi*) du **bon** (*shàn*) — *Entretiens* 3.25 : la musique *Wou* est « parfaitement belle mais non parfaitement bonne ». Les Daoïstes esquivent l'opposition art/nature : l'art du cuisinier Ding (*Zhuangzi*, chap. 3) **excède toute technique** (« ce qui m'importe, c'est le Dao, qui va au-delà de l'habileté »). **Xie He** (*Guhua pinlu*, VIe s.) place au-dessus de la ressemblance le ***qìyùn shēngdòng*** (résonance d'esprit) ; **Zong Bing** (*Préface au paysage*, vers 430) fait de la peinture de paysage un **véhicule du Dao**.
+- **Japon.** Le ***mono no aware*** (« pathétique des choses »), théorisé par Motoori Norinaga (1730-1801), valorise l'affect de l'impérmanence ; **Zeami** (*Fûshikaden*, 1400-1402) pense la représentation comme effet **relationnel** sur le spectateur (la « fleur »). `⚠️` L'idéal du *wabi* attribué à Sen no Rikyû repose largement sur le *Nampôroku*, compilation tardive (1690) — donc à ne pas présenter comme doctrine certaine.
+- **Monde islamique.** L'aniconisme ne relève pas du Coran (qui condamne l'idolâtrie, non l'image) mais d'un ensemble de **hadîths** et d'interprétations juridiques variables. La **poétique** d'al-Fârâbî et d'Averroès montre la **reconfiguration** d'Aristote (la *Poétique* lue comme traité logique) : indice d'une **intraductibilité conceptuelle** qui relativise « l'art » comme universel.
+
+**Enjeu philosophique.** La catégorie « art » n'est ni un invariant anthropologique (Shiner), ni une illusion à dissoudre : c'est un **concept historiquement situé**, dont l'extension mondiale est aujourd'hui un fait institutionnel. L'ethnocentrisme se combat en montrant que le concept occidental est **une** solution locale, non **la** mesure de toutes.
+
+---
+
+## 10. Exemples et leur fonction philosophique
+
+| Exemple | Ce qu'il permet de penser |
+|---|---|
+| **Duchamp, *Fontaine* (1917)** — un urinoir exposé | Le *ready-made* : si tout peut être art, le critère n'est plus perceptible mais intentionnel/institutionnel (Danto, Dickie, Goodman). Limite : la *déclaration* suffit-elle ? |
+| **Warhol, *Brillo Box* (1964)** | La méthode des indiscernables : deux objets identiques, l'un art, l'autre non — ce qui force à chercher la différence hors de la perception (Danto). |
+| **Van Gogh, *Une paire de souliers*** chez Heidegger | L'œuvre comme « mise en œuvre de la vérité » ; mais aussi l'**attribution** du sujet (paysanne ou peintre ?) — Schapiro/Derrida : l'interprétation est elle-même en jeu. |
+| **Zeuxis et Parrhasios** (Pline, *Histoire naturelle*, XXXV) | L'illusion parfaite : Zeuxis trompe les oiseaux, Parrhasios trompe Zeuxis par un rideau peint — l'art vise-t-il l'apparence ou la vérité de l'apparence ? |
+| **Picasso, *Les Demoiselles d'Avignon* (1907)** | Rupture de la mimésis ; le regard comme décomposition ([[Exemples/Les Demoiselles d'Avignon|Les Demoiselles d'Avignon]]). |
+| **Cézanne** selon Merleau-Ponty | La peinture comme **rendre visible** : l'art ne copie pas le donné, il fait apparaître le monde ([[Exemples/Le Doute de Cézanne (Merleau-Ponty)|Le Doute de Cézanne]]). |
+| **Welles, *F for Fake* (1973)** | Faux, forgerie, authenticité : si un faux est indiscernable d'un original, qu'est-ce qui fait la valeur d'art ? ([[Exemples/F for Fake (Welles)|F for Fake]]) |
+| **Balzac, *Le Chef-d'œuvre inconnu* (1831)** | L'œuvre impossible, la création qui détruit son objet ; le travail comme loi de l'art ([[Exemples/Le Chef-d'œuvre inconnu (Balzac)|Le Chef-d'œuvre inconnu]]). |
+| **Borges, « Pierre Ménard, auteur du Quichotte » (1939)** | Le même texte, deux auteurs : la signification dépend de l'**histoire** et du contexte (Levinson, Danto) ([[Exemples/Pierre Ménard (Borges)|Pierre Ménard]]). |
+| **Wilde, *Le Portrait de Dorian Gray* (1890)** | Art et vie, beauté et moralité : une œuvre peut-elle être immorale ? ([[Exemples/Le Portrait de Dorian Gray (Wilde)|Dorian Gray]]) |
+| **Deleuze, *Francis Bacon. Logique de la sensation* (1981)** | L'art comme **sensation** (percept/affect), contre la représentation ([[Exemples/Francis Bacon (Deleuze)|Francis Bacon]]). |
+
+*Règle* : un exemple n'est pas un ornement. Il doit **illustrer une thèse**, **troubler** une thèse, **distinguer** deux concepts ou **révéler un paradoxe** — jamais seulement « parler de l'art ».
+
+---
+
+## 11. Problématiques de dissertation
+
+- L'art n'a-t-il pour fin que le plaisir ?
+- Une œuvre d'art peut-elle être belle sans être vraie ?
+- L'art doit-il imiter la nature ?
+- Peut-on tout dire / tout faire en art ? (tout est-il art ?)
+- L'art est-il un langage ?
+- Qu'est-ce qui fait la valeur d'une œuvre d'art : l'intention de l'artiste, le jugement du public ou l'institution ?
+- Le jugement de goût est-il objectif ?
+- Le génie est-il un don ou un travail ?
+- L'art nous détourne-t-il du réel ou nous y reconduit-il ?
+- L'art peut-il être immoral ?
+- L'art sert-il à quelque chose ?
+- L'art et la technique : l'artiste est-il un artisan ?
+
+---
+
+## 12. Utilisation à l'oral
+
+**Stratégie.** Ne jamais partir d'une définition reçue (« l'art est l'expression du beau ») : partir du **problème du statut** (qu'est-ce qui est art ?) et montrer qu'il implique une **thèse sur la vérité, la société ou l'expérience**. Reconstruire les positions, puis **faire jouer les objections** :
+
+- à l'objectivisme du beau (Platon, Thomas, réalistes) → objection empirique de la variation des goûts (Hume, relativisme) ;
+- à l'universalité kantienne → objection sociologique (Bourdieu) ;
+- à l'institutionnalisme (Dickie) → objection de circularité ;
+- à la « fin de l'art » (Hegel) → objection de la vitalité contemporaine des arts ;
+- à l'autonomie (Adorno) → objection de l'élitisme.
+
+**Formules utiles.**
+- « Entre le miroir de Platon et la *catharsis* d'Aristote, toute l'esthétique oscille : mensonge d'apparence ou vérité de l'universel. »
+- « Le *ready-made* ne supprime pas l'art : il déplace la question du *quoi* (qu'est-ce que le beau ?) vers le *qui* et le *comment* (qui décide, et à quelles conditions ?). »
+- « L'art est le seul domaine où la question "qu'est-ce que c'est ?" est elle-même l'œuvre. »
+
+**Pièges.** Confondre « beau » et « artistique » ; réduire l'art à la représentation ; citer Kant sans ses §§ ; attribuer à Hegel la phrase « la fin de l'art » comme si elle signifiait la mort des pratiques artistiques ; oublier la dimension **historique** du concept.
+
+---
+
+## 13. Réseau
+
+**Notions.** [[Notions/Technique|Technique]] (art/technique) · [[Notions/Vérité|Vérité]] (art et vérité) · [[Notions/Langage|Langage]] (art/langage) · [[Notions/Conscience|Conscience]] et [[Notions/Inconscient|Inconscient]] (création, sublimation) · [[Notions/Liberté|Liberté]] (Schiller) · [[Notions/Nature|Nature]] · [[Notions/Temps|Temps]] · [[Notions/Etat|État]] et [[Notions/Justice|Justice]] (art/politique) · [[Notions/Raison|Raison]] · [[Notions/Religion|Religion]] · [[Notions/Imagination|Imagination]] `⚠️ à créer`.
+**Auteurs.** [[Auteurs/Platon|Platon]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Plotin|Plotin]] `⚠️ à créer` · [[Auteurs/Saint Augustin|Saint Augustin]] · [[Auteurs/Baumgarten|Baumgarten]] · [[Auteurs/Batteux|Batteux]] · [[Auteurs/Diderot|Diderot]] · [[Auteurs/Winckelmann|Winckelmann]] · [[Auteurs/Hume|Hume]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Schiller|Schiller]] · [[Auteurs/Hegel|Hegel]] · [[Auteurs/Schopenhauer|Schopenhauer]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Auteurs/Bergson|Bergson]] · [[Auteurs/Freud|Freud]] · [[Auteurs/Heidegger|Heidegger]] · [[Auteurs/Merleau-Ponty|Merleau-Ponty]] · [[Auteurs/Benjamin|Benjamin]] · [[Auteurs/Adorno|Adorno]] · [[Auteurs/Bourdieu|Bourdieu]] · [[Auteurs/Danto|Danto]] · [[Auteurs/Goodman|Goodman]] · [[Auteurs/Genette|Genette]] · [[Auteurs/Rancière|Rancière]] · [[Auteurs/Schaeffer|Schaeffer]] · [[Auteurs/Malraux|Malraux]] · [[Auteurs/Alain|Alain]] · [[Auteurs/Simondon|Simondon]] · [[Auteurs/Deleuze|Deleuze]] · [[Auteurs/Castoriadis|Castoriadis]] · [[Auteurs/Hannah Arendt|Arendt]] · [[Auteurs/Girard|Girard]] · [[Auteurs/Ricœur|Ricœur]] · [[Auteurs/Sartre|Sartre]] · [[Auteurs/Levinas|Levinas]].
+
+**Œuvres.** [[Œuvres/République|République]] · [[Œuvres/Poétique|Poétique]] · [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]] · [[Œuvres/Critique de la faculté de juger|Critique de la faculté de juger]] · [[Œuvres/Esthétique (Hegel)|Esthétique (Hegel)]] · [[Œuvres/L'Origine de l'œuvre d'art|L'Origine de l'œuvre d'art]] · [[Œuvres/Théorie esthétique|Théorie esthétique]] · [[Œuvres/L'Œuvre d'art à l'époque de sa reproductibilité technique|L'Œuvre d'art à l'époque de sa reproductibilité technique]].
+
+**Concepts.** [[Concepts/Mimésis|Mimésis]] · [[Concepts/Catharsis|Catharsis]] · [[Concepts/Alètheia|Alètheia]] · [[Concepts/Beau|Beau]] · [[Concepts/Sublime|Sublime]] · [[Concepts/Goût|Goût]] · [[Concepts/Génie|Génie]] · [[Concepts/Aura|Aura]] · [[Concepts/Kitsch|Kitsch]] · [[Concepts/Esthétique|Esthétique]] · [[Concepts/Praxis|Praxis]] · [[Concepts/Habitus|Habitus]] · [[Concepts/Autonomie|Autonomie]] · [[Concepts/Volonté de puissance|Volonté de puissance]].
+
+**Exemples.** [[Exemples/Fontaine (Duchamp)|Fontaine]] · [[Exemples/Brillo Box (Warhol)|Brillo Box]] · [[Exemples/F for Fake (Welles)|F for Fake]] · [[Exemples/Le Chef-d'œuvre inconnu (Balzac)|Le Chef-d'œuvre inconnu]] · [[Exemples/Pierre Ménard (Borges)|Pierre Ménard]] · [[Exemples/Le Portrait de Dorian Gray (Wilde)|Dorian Gray]] · [[Exemples/Francis Bacon (Deleuze)|Francis Bacon]] · [[Exemples/Les Demoiselles d'Avignon|Les Demoiselles d'Avignon]] · [[Exemples/Le Doute de Cézanne (Merleau-Ponty)|Le Doute de Cézanne]] · [[Exemples/La Grande Bellezza (Sorrentino)|La Grande Bellezza]] · [[Exemples/Blow-Up (Antonioni)|Blow-Up]] · [[Exemples/Persona (Bergman)|Persona]] · [[Exemples/La Condition humaine (Malraux)|La Condition humaine]].
+
+**Repères.** [[Repères/Art - Technique|Art - Technique]] · [[Repères/Imitation - Création|Imitation - Création]] · [[Repères/Beau - Sublime|Beau - Sublime]] · [[Repères/Original - Copie|Original - Copie]] · [[Repères/Forme - Fond|Forme - Fond]] · [[Repères/Objectif - Subjectif|Objectif - Subjectif]] · [[Repères/Réel - Fictif|Réel - Fictif]] · [[Repères/Actuel - Potentiel|Actuel - Potentiel]] · [[Repères/Formel - Matériel|Formel - Matériel]].

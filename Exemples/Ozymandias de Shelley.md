@@ -30,7 +30,7 @@ Le poème n'est pas une simple méditation sur la fuite du temps : il articule *
 ## Notions et concepts concernés
 
 - [[Notions/Temps|Temps]] — le temps comme destruction impersonnelle, irréversible, indifférente aux grandeurs humaines.
-- [[Notions/État|État]] — la monumentalité comme technique de légitimation du pouvoir ; vanité du pouvoir absolu.
+- [[Notions/Etat|État]] — la monumentalité comme technique de légitimation du pouvoir ; vanité du pouvoir absolu.
 - [[Notions/Art|Art]] — paradoxe : l'œuvre d'art (le sonnet) survit à l'objet d'art (la statue) ; la représentation plus durable que la chose.
 - [[Auteurs/Spinoza|Spinoza]] — *potentia* / *potestas* ; la béatitude comme grandeur qui n'a pas besoin de monuments.
 - [[Auteurs/Pascal|Pascal]] — la condition du roi dans les *Pensées* : grandeur et misère de l'homme, roi d'un royaume qui s'efface.
