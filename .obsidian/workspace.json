@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a8a0b5e73e7f48c6",
+        "id": "2d016dfffa657350",
         "type": "tabs",
         "children": [
           {
-            "id": "08818a662aaaab44",
+            "id": "30c8d8a1961c9adf",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +22,7 @@
             }
           },
           {
-            "id": "6ee5e41887b6bd65",
+            "id": "17ea53c83f3c2a5b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,23 +34,8 @@
               "icon": "lucide-file",
               "title": "Résumé - Etat et Justice"
             }
-          },
-          {
-            "id": "987c5160534695e5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Repères/Propriété - possession.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Propriété - possession"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,10 +182,19 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "6ee5e41887b6bd65",
+  "active": "30c8d8a1961c9adf",
   "lastOpenFiles": [
-    "Cours/Cours - Etat et Justice.md",
     "Résumés de cours/Résumé - Etat et Justice.md",
+    "Cours/Cours - Etat et Justice.md",
+    "Auteurs/Aristote.md",
+    "Chapitres/Chapitre 3.md",
+    "Chapitres/Chapitre 2.md",
+    "Chapitres/Chapitre 7.md",
+    "Chapitres/Chapitre 6.md",
+    "Chapitres/Chapitre 5.md",
+    "Chapitres/Chapitre 4.md",
+    "Chapitres/Chapitre 1.md",
+    "Notions/Etat.md",
     "Repères/Propriété - possession.md",
     "Repères/Origine - Fondement.md",
     "Repères/Individu - Communauté.md",
@@ -217,24 +211,15 @@
     "Résumés de cours",
     "Auteurs/Bodin.md",
     "Auteurs/Weber.md",
-    "Auteurs/Kelsen.md",
-    "Repères/Égalité - Équité.md",
-    "Œuvres/Théorie de la justice.md",
-    "Sans titre.md",
-    "Notions/Etat.md",
     "Cours",
     "Nouveau dossier",
-    "Auteurs/Bentham.md",
-    "Notions/Justice.md",
     "prompt_anki.txt",
     "Nouveau Document texte.txt",
     "anki/Philosophie.apkg",
     "anki/Kant - objections.csv",
     "anki/Kant - citations.csv",
     "anki/Kant - oeuvres.csv",
-    "Notions/Art.md",
     "anki/Kant - concepts.csv",
-    "Auteurs/Kant.md",
     "source/quartz/static/og-image.png",
     "source/quartz/static/icon.png",
     "source/docs/images/quartz-layout-tablet.png",
