@@ -1,6 +1,164 @@
 # TODO.md — Suivi de couverture du vault
 
-## État : démarrage (après audit initial)
+## État : campagne en cours — 10/17 notions faites (Conscience, Devoir, Langage, Vérité, Science, Raison, Temps, Travail, Inconscient, Religion)
+
+## Dernier run — 2026-10-28 — Notion 10. Religion
+
+**Livré.** `Notions/Religion.md` refondue (12 923 mots, 13 sections, 0 lien cassé). Sections : définition/étymologie/sens concurrents, problématiques, distinctions, histoire conceptuelle (Antiquité → théologie du XX<sup>e</sup> siècle → critiques contemporaines), 17 grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions divergentes, réseau et lacunes.
+
+**Satellites (71 fiches, ~299 600 mots).**
+- Auteurs (25) : Anselme, Tertullien, Maître Eckhart, Malebranche, Voltaire, Bayle, Schleiermacher, Dostoïevski, Simmel, Lucien Lévy-Bruhl, Ernst Bloch, Rudolf Otto, Mircea Eliade, Marcel Mauss, Georges Dumézil, Martin Buber, Franz Rosenzweig, Karl Barth, Dietrich Bonhoeffer, Paul Tillich, Rudolf Bultmann, Georges Bataille, Albert Camus, Mary Douglas, Clifford Geertz.
+- Concepts (18) : Sacré, Foi, Révélation, Mystique, Théodicée, Mal, Preuves de l'existence de Dieu, Argument ontologique, Providence, Rite, Sacrifice, Mythe, Sécularisation, Tolérance, Laïcité, Religion civile, Athéisme, Tabou.
+- Œuvres (16) : Proslogion, Somme théologique, Cité de Dieu, Traité théologico-politique, L'Essence du christianisme, La Religion dans les limites de la simple raison, Les Formes élémentaires de la vie religieuse, L'Avenir d'une illusion, Totem et Tabou, Le Sacré (Otto), Le Sacré et le profane, Les Deux Sources de la morale et de la religion, La Violence et le sacré, L'Étoile de la Rédemption, Je et Tu, L'Homme révolté.
+- Exemples (5) : Le sacrifice d'Abraham, Le Mémorial de Pascal, Le fou du Gai Savoir, Les sorcières de Salem, L'expérience mystique de Thérèse d'Avila.
+- Repères (7) : Sacré - Profane, Transcendant - Immanent, Naturel - Révélé, Foi - Raison, Religion - Science, Orthodoxie - Hérésie, Théisme - Athéisme.
+
+**Corrections factuelles importantes.**
+- *Religio* : deux étymologies concurrentes — *religare* (Lactance) et *relegere* (Cicéron, Benveniste) — présentées comme hypothèses, jamais comme preuve.
+- Durkheim : la définition de la religion est dans l'**Introduction** des *Formes élémentaires*, non au Livre I ch. 1.
+- « Credo quia absurdum » n'est **pas** de Tertullien.
+- « Si Dieu n'existe pas, tout est permis » n'est **pas** littéral chez Dostoïevski.
+- « Dieu est mort » = *Gai Savoir* § 125 ; « névrose obsessionnelle universelle » = *L'Avenir d'une illusion* ch. VIII, traduction variable.
+- Les 13 ⚠️ de l'audit sont résorbées ou requalifiées ; les 3 liens cassés (`Simone Weil`, `Bayle`, `Transcendant - Immanent`) sont résolus.
+
+**Résiduels / à faire.**
+- Points résiduels en §13.6 de la fiche : auteurs non fichés (Gaunilon, Lactance, Pseudo-Denys, Nicolas de Cues, Jean de la Croix, Thérèse d'Avila, Arnauld, Robertson Smith, Frazer, Tylor, Codrington, van Gennep, van der Leeuw, Talal Asad, Jonathan Z. Smith, Peter Berger, Thomas Luckmann, José Casanova, Marcel Gauchet, Kroeber, Malinowski, Evans-Pritchard, Radcliffe-Brown, Plantinga, Mackie, Rowe, Hick, Swinburne, Blumenberg, Löwith, Voegelin, Scholem…).
+- Œuvres secondaires citées sans fiche propre : *Institutions divines*, *De vera religione*, *Discours sur la religion*, *L'Épître aux Romains*, *Dogmatique*, *Théologie systématique*, *Purity and Danger*, *The Interpretation of Cultures*, *A Secular Age*, *Le Principe espérance*, *Athéisme dans le christianisme*, *Totalité et Infini*, *Attente de Dieu*.
+- Les 71 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 11. Technique (`Notions/Technique.md`, ~3 415 mots, 17,5/20) : refonte ENS complète, 10 ⚠️ à résorber, 4 auteurs à créer (Bacon, Leroi-Gourhan, Marcuse, Anders), H1 à rétablir.
+
+## Run précédent — 2026-10-28 — Notion 9. Inconscient
+
+**Livré.** `Notions/Inconscient.md` refondue (9 649 mots, 13 sections, 159 wikilinks, 0 lien cassé). Sections : définition/étymologie et six sens concurrents, problématiques, distinctions, histoire conceptuelle (Antiquité → sciences cognitives), grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions, réseau.
+
+**Satellites (39 fiches, 137 639 mots).**
+- Auteurs créés (20) : Herbart, Eduard von Hartmann, Janet, Breuer, Jung, Adler, Ferenczi, Melanie Klein, Winnicott, Laplanche, Politzer, Jaspers, Grünbaum, Ellenberger, Fodor, Dehaene, Bargh, Wegner, Gazzaniga ; + `Auteurs/Ricœur.md` enrichi (2 998 → 4 384 mots) — le fichier canonique porte la ligature.
+- Concepts (8) : Pulsion, Refoulement, Ça, Inconscient collectif, Archétype, Inconscient cognitif, Après-coup, Transfert.
+- Œuvres (5) : L'Interprétation du rêve, Métapsychologie, Trois essais sur la théorie sexuelle, Psychopathologie de la vie quotidienne, Écrits (Lacan).
+- Exemples (3) : Anna O., L'Homme aux loups, Le Président Schreber.
+- Repères (3) : Conscient - Inconscient, Inné - Acquis, Normal - Pathologique.
+
+**Corrections factuelles importantes.**
+- Le terme « déchronisation » (présenté comme freudien dans l'ancienne fiche) est inexistant : remplacé par la pulsion de mort (*Au-delà du principe de plaisir*, 1920).
+- « L'inconscient est le psychisme lui-même et son essentielle réalité » : formule de traduction variable, signalée comme telle.
+- « Voie royale » et « l'inconscient est structuré comme un langage » : formules marquées `⚠️` quant à leur localisation exacte.
+- Les trois sens freudiens (descriptif / dynamique / topique) structurent toute la fiche ; l'inconscient cognitif n'est jamais assimilé au freudien.
+- Alain et Sartre sont présentés comme critiques du **modèle**, non comme négateurs des faits.
+- Crise de réplication des études d'amorçage signalée à propos de Bargh.
+
+**Résiduels / à faire.**
+- Points sensibles en §13.6 de la fiche (formules traduites, localisation d'Alain, date de la *Métapsychologie* en volume).
+- Auteurs non fichés : Charcot, Anna Freud, Abraham, Bion, Fairbairn, Balint, Heinz Hartmann, Kohut, Kihlstrom, Schacter, Weiskrantz, Kandel, Solms, Tononi, Naccache, Vygotski, Piaget, Wallon.
+- Les 39 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 10. Religion (`Notions/Religion.md`, ~3 715 mots, 15,5/20) : refonte ENS complète, 13 ⚠️ à résorber, 3 liens cassés.
+
+## Run précédent — 2026-10-28 — Notion 8. Travail
+
+**Livré.** `Notions/Travail.md` refondue (11 405 mots, 13 sections, 196 wikilinks, 0 lien cassé). Sections : définition/étymologie, problématiques, distinctions, histoire conceptuelle, grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions, réseau. Nouvelle section 4.6 : histoire sociale, précarité et reproduction (Polanyi, Thompson, Burawoy, Standing, Weeks, Graeber, Méda).
+
+**Satellites** — 48 auteurs distincts liés, 15 concepts, 11 œuvres, 6 exemples, 8 repères ; **33 fiches d'auteur**, 10 concepts, 4 œuvres, 3 exemples et 4 repères créés pour cette notion.
+- Auteurs créés (33) : Simone Weil, André Gorz, Keynes, Marcuse, Kojève, Hyppolite, Adam Smith, Rifkin, Nick Srnicek, Alex Williams, Honneth, Ivan Illich, Harry Braverman, Frederick Winslow Taylor, Thorstein Veblen, Paul Lafargue, Nancy Fraser, Christophe Dejours, Graeber, Weeks, Standing, Polanyi, E. P. Thompson, Burawoy, Federici, Tronto, Méda, Ricardo, Sombart, Tawney, Feuerbach, Hésiode, Luther.
+- Concepts (15, dont 8 nouveaux) : Aliénation, Praxis, Division du travail, Force de travail, Valeur, Fétichisme de la marchandise, Reconnaissance, Loisir, Animal laborans, Automatisation, Propriété (créé), Exploitation (créé).
+- Œuvres (11, dont 4 créées) : Phénoménologie de l'esprit, Manuscrits de 1844, Le Capital, La Condition de l'homme moderne, L'Éthique protestante, De la division du travail social (créée), La Richesse des nations (créée), La Condition ouvrière (créée), Métamorphoses du travail (créée).
+- Exemples (6) : Les Temps modernes, Germinal, Métropolis, Le Meilleur des mondes, Le Chef-d'œuvre inconnu, Le Procès.
+- Repères (8) : Travail - Œuvre, Travail - Loisir, Moyen - Fin, Nature - Culture, Théorie - Pratique, Contrainte - Obligation, Identité - Différence, Objectif - Subjectif.
+
+**Corrections factuelles importantes.**
+- *tripalium* : étymologie traditionnelle et contestée, présentée comme telle (pas comme un fait).
+- Aristote : « possession animée » = *Politique* I, 4, 1253b32 ; « instrument animé » = *Éthique à Nicomaque* VIII, 11, 1161b4.
+- Marx : « procès de travail » = ch. VII de l'édition française, ch. V de l'original allemand ; les « quatre formes d'aliénation » sont une reconstruction pédagogique.
+- Arendt : « société de travailleurs sans travail » = Prologue de *La Condition de l'homme moderne*.
+- Weber : « cage d'acier » traduit l'*iron cage* de Parsons, non littéralement *stahlhartes Gehäuse*.
+- Keynes : la semaine de quinze heures est une possibilité, non une prédiction ; Rifkin ne dit pas que le travail disparaît purement ; Srnicek et Williams jugent le revenu universel seul insuffisant ; Marcuse parle d'intégration plus que d'aliénation.
+
+**Résiduels / à faire.**
+- Points sensibles listés en §13.6 de la fiche (localisation de « instrument animé », numérotation du *Capital*, traduction de *stahlhartes Gehäuse*, date de *La Condition ouvrière*).
+- Œuvres citées sans fiche propre : *La Grande Transformation*, *The Making of the English Working Class*, *Manufacturing Consent*, *Bullshit Jobs*, *The Problem with Work*, *The Precariat*, *Caliban and the Witch*, *Moral Boundaries*, *Caring Democracy*, *Le Travail, une valeur en voie de disparition*, *Des principes de l'économie politique et de l'impôt*, *Les Travaux et les Jours*, *L'Essence du christianisme*.
+- Les 38 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 9. Inconscient (`Notions/Inconscient.md`, ~3 821 mots, 14/20) : refonte ENS complète, correction de « déchronisation », citation non recoupée, 2 liens cassés.
+
+## Run précédent — 2026-10-27 — Notion 7. Temps
+
+**Livré.** `Notions/Temps.md` refondue (11 001 mots, 13 sections, 160 wikilinks, 0 lien cassé). Sections : définition/étymologie, problématiques, distinctions, histoire conceptuelle, grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions, réseau.
+
+**Satellites créés (25).**
+- Auteurs (6) : Plotin, Boèce, McTaggart, Einstein, Prigogine, Whitehead.
+- Concepts (8) : Éternité, Instant, Mémoire, Temporalité, Devenir, Irréversibilité, Flèche du temps, Simultanéité.
+- Œuvres (4) : Confessions, Essai sur les données immédiates de la conscience, Temps et récit, Physique (Aristote).
+- Exemples (3) : À la recherche du temps perdu (Proust), La Jetée (Marker), Un jour sans fin (Ramis).
+- Repères (4) : Continu - Discontinu, Fini - Infini, Éternité - Temps, Passé - Présent - Futur.
+
+**Corrections factuelles importantes.**
+- Augustin : le latin porte *contuitus* (non *visio*) ; *distentio animi* est un raccourci pour *distentionem… animi* (XI, 26, 33) ; « in te… » = XI, 27, 36.
+- Pascal : « Nous ne vivons jamais… » = Lafuma 47 / Brunschvicg 172 (parallèle L 530 / B 274), non Lafuma 172 ; divertissement = L 136 / B 139.
+- Platon : l'« image mobile de l'éternité » est en *Timée* 37d, non 37c.
+- Leibniz : le temps comme ordre des successions est dans la correspondance Leibniz-Clarke (3e écrit, § 4), non dans la *Monadologie*.
+- Hegel : § 258 dit le temps comme « devenir intuitionné », non la formule « das Dasein des sich selbst negierenden Negativen ».
+- Husserl : *Leçons* de 1905 éditées en 1928 ; terminologie impression/rétention/protention fixée vers 1908-1909.
+- Eddington : « time's arrow » dans les conférences de 1927, publiées en 1928.
+- Sénèque : *De brevitate vitae* 1, 3.
+
+**Résiduels / à faire.**
+- Auteurs non fichés : Proust, Kafka, Borges, Chris Marker, Braudel, Koselleck, Parfit, Rietdijk, Putnam, Stein, Malament, Price, Albert, Grünbaum, Shoemaker, Prior.
+- Vérifier : traduction française de *distentio animi* ; pagination de *L'Évolution créatrice* (ch. I, p. 5) ; formule de Hegel § 258 selon l'édition ; statut du temps quantique.
+- Les 25 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 8. Travail (`Notions/Travail.md`, ~3 407 mots, 13,5/20) : refonte ENS complète (frontmatter, réseau, concepts, histoire).
+
+## Run précédent — 2026-10-27 — Notion 6. Raison
+
+**Livré.** `Notions/Raison.md` refondue (13 338 mots, 13 sections, 200 wikilinks, 0 lien cassé). Sections : définition/étymologie, problématiques, distinctions, histoire conceptuelle, grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions, réseau.
+
+**Satellites créés (25).**
+- Auteurs (9) : Horkheimer, Frege, Quine, Rorty, Lyotard, Cassirer, Derrida, Herbert Simon, Kahneman.
+- Concepts (7) : Rationalité, Raison instrumentale, Logos, Entendement, Principe de raison suffisante, Rationalité limitée, Raison publique.
+- Œuvres (3) : La Dialectique de la raison, Théorie de l'agir communicationnel, Économie et société.
+- Exemples (3) : Le Mythe de Sisyphe (Camus), Bouvard et Pécuchet (Flaubert), La Colonie pénitentiaire (Kafka).
+- Repères (3) : Intuitif - Discursif, Persuader - Convaincre, Raison - Passion.
+
+**Corrections factuelles importantes.**
+- Pascal : le texte exact est « Les principes se sentent, les propositions se concluent » (Lafuma 110 / Sellier 142 / Brunschvicg 282), non « les conclusions se pensent » — corrigé dans `Raison.md`.
+- Kant : le primat de la raison pratique est en 5:119-121 (et non 5:121-124).
+- Foucault : titre de 1961 *Folie et déraison. Histoire de la folie à l'âge classique* ; *Histoire de la folie à l'âge classique* est le titre de 1972.
+- Hegel : « Was vernünftig ist, das ist wirklich… » ; *wirklich* = effectif/actuel, non « tout ce qui existe ».
+- Habermas : *Richtigkeit* = justesse normative (non « justice ») ; *Wahrhaftigkeit* = sincérité.
+- « Raison » : première attestation vers 980 (forme *raizun*), forme moderne au XIIe siècle.
+
+**Résiduels / à faire.**
+- Auteurs non fichés mais mobilisés : Fichte, Schelling, Hamann, Herder, Jacobi, Dilthey, Simmel, Kojève, Hyppolite, Balibar, Nussbaum, Perelman, Toulmin, Grice, Davidson, Putnam, Kripke, Dummett, Churchland, Fodor, Camus, Flaubert, Kafka.
+- Vérifier : pagination de *La Condition postmoderne* (p. 7) ; datation de la première attestation de « raison » ; localisation de la formule de Hegel dans l'édition Suhrkamp ; traduction française de « anything goes » (Feyerabend).
+- Les 25 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Suite.** Les runs Temps, Travail et Inconscient ont traité les notions 7, 8 et 9.
+
+## Run précédent — 2026-10-27 — Notion 5. Science
+
+**Livré.** `Notions/Science.md` complétée (16 202 mots, 13 sections, 143 wikilinks, 0 lien cassé). Sections ajoutées : grandes conceptions (§5), concepts associés (§6), œuvres et passages localisés (§7), controverses (§8), exemples (§9), dissertation (§10), oral (§11), traductions (§12), réseau et lacunes (§13).
+
+**Satellites créés (22).**
+- Auteurs (9) : Kuhn, Feyerabend, Lakatos, Bacon, Galilée, Newton, Duhem, Cavaillès, Hempel.
+- Concepts (7) : Démarcation, Incommensurabilité, Charge théorique de l'observation, Loi scientifique, Expérience, Réalisme scientifique, Scientisme.
+- Œuvres (2) : Novum Organum, La Théorie physique (Duhem).
+- Exemples (2) : Le canard-lapin (Jastrow), Le tableau périodique (Mendeleïev).
+- Repères (2) : Vrai - probable - certain, Contingent - Nécessaire.
+
+**Corrections factuelles importantes.**
+- Bachelard : la triade « conquis, construit, constaté » n'est pas de *La Formation* (1938) mais de Bourdieu, Chamboredon et Passeron, *Le Métier de sociologue* (1968) — corrigé dans `Science.md`.
+- Merton 1942 : « communisme » (et non « communalisme ») ; l'acronyme *CUDOS* est postérieur — corrigé.
+- Duhem : citation littérale « Qu'une expérience de Physique ne peut jamais condamner une hypothèse isolée, mais seulement tout un ensemble théorique » (II<sup>e</sup> partie, ch. VI, §II, éd. 1914, p. 301) — corrigé dans `Auteurs/Duhem` et `Œuvres/La Théorie physique`.
+- Newton : « hypotheses non fingo » = scolie général ajouté en 1713, non 1687 — signalé.
+- Cercle de Vienne : le vérificationnisme fort est surtout Ayer/Carnap des années 1930 ; le manifeste de 1929 est programmatique — nuancé.
+
+**Résiduels / à faire.**
+- `Œuvres/Théétète` à créer (lien retiré de `Notions/Vérité.md` en attendant).
+- Auteurs non fichés mais mobilisés : Quine, Koyré, Canguilhem, Merton, Hacking, van Fraassen, Longino, Latour, Bloor, Laudan, Cartwright, Worrall, Hanson, Sellars, Carnap, Ayer, Poincaré, Mach, Claude Bernard, Whewell.
+- Vérifier : pagination de Kuhn selon l'édition ; traduction française de « anything goes » ; date de première publication du canard-lapin ; formulation de la loi des trois états selon les éditions de Comte ; statut exact de l'incommensurabilité (locale/globale) chez Kuhn.
+- Les 22 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale, conformément à la décision du 2026-10-20).
+
+**Suite.** Les runs Raison, Temps et Travail ont traité les notions 6, 7 et 8.
 
 ## PASS en cours
 - PASS 3 (cartographie programme) — intégrée à l'audit : programme couvert par Notions/, à approfondir.
@@ -109,7 +267,8 @@
   - [x] Nature (approfondie ENS ~3400 mots : physis/nomos — Antiphon DK 87 B44, Callicles Gorgias 483d-e, Aristote Physique II,1 192b + Politique I,2 1253a ; cosmologies Aristote/Premier Moteur (Physique VIII, Métaph. Λ 1072b) vs machine cartésienne (Discours VI, Galilée Il Saggiatore 1623) + arbitrage Kant CJF §64-65/§77-78 ; état de nature Hobbes Lév. XIII / Locke 2ᵉ Traité §4/§19/§27 / Rousseau Discours 1755 — fonctions danger/loi/mesure ; nature-culture Lévi-Strauss 1949 + Pascal grandeurs naturelles/d'établissement + Augustin Cité de Dieu XIV,28 + Freud Malaise ch. V ; contestations Descola 2005 (4 ontologies) + Latour 1991 (nature-cultures) ; Spinoza Éthique I 29 scolie + appendice (« asile de l'ignorance ») + IV préface + conatus III,6 ; Bergson EC 1907 élan vital ; Jonas 1979 + Latour 2015 ; loi de Hume Traité III,1,1 + Moore 1903 ; objections + plan de dissertation)
   - [x] Temps (approfondie ENS ~2950 mots : Augustin Conf. XI (15-28, 20, 26, 23-24, 12-13) + Ricœur Temps et récit III ; Kant Esthétique A33/B49, A35/B52 + schématisme A138 ; Hegel Encycl. §258 + La Raison dans l'Histoire + Leçons intro (« n'ont jamais rien appris de l'histoire ») + Kojève/Popper ; Bergson EDD 1889 ch. 2 / MM 1896 ch. 3 / EC 1907 ch. 1 (citations vérifiées) ; Husserl Leçons 1905 rétention/protention/mélodie ; Heidegger SZ §65 extases + §46-53 Vorlaufen ; Pascal divertissement vs Nietzsche GS §341/§276 (+ Heidegger/Deleuze commentateurs) ; Jankélévitch irréversible/irréparable 1974 ; Arendt pardon/promesse 1958 ; McTaggart Mind 1908 séries A/B + relativité + Sénèque ; distinctions + plan)
   - [x] Raison (approfondie ENS ~2650 mots : logos/ratio — Héraclite DK B50/B1, Stoïciens, Aristote Seconds Analytiques II,19 (noûs) ; Kant tribunal Axii + primauté raison pratique CPrR + « deux choses » (conclusion) ; rationalisme/empirisme — Descartes Méd. III idées innées vs Hume copie/fourche/habitude (Enquête II, IV-VII) + Locke Essai II,1,2 + synthèse Kant A51/B75 ; Pascal finesse (« principes se sentent », Laf. 110) + trois ordres vs Hume Traité II,3,3 + objection kantienne (Fondements II, humanité comme fin) ; Nietzsche généalogie (GS §110, Vérité et mensonge 1873, Zarathoustra petite/grande raison, GM III,27) + auto-réfutation (Habermas 1985) ; Sartre CRD 1960 ; Weber É&S 1922 + « Science et vocation » 1919 ; Horkheimer/Adorno Dialektik der Aufklärung 1944 + Eclipse of Reason 1947 ; Habermas TCA 1981 ; Arendt Eichmann 1963 ; distinctions + plan)
-   - [ ] 2 notions restantes (Religion, Technique)
+  - [x] Religion (refondue ENS 2026-10-28, 12 923 mots, 13 sections : étymologies concurrentes *religare*/*relegere*, sens concurrents, définition substantive/fonctionnelle, 17 conceptions de Durkheim à Girard, 18 concepts, 16 œuvres localisées, 12 controverses, 5 exemples, 8 dissertations, traductions ; 71 satellites créés, 0 lien cassé)
+   - [ ] 1 notion restante (Technique)
 
 ## Repères
 - [x] Fusionner les 2 paires de doublons (gardé `Essence - Accidentel.md` et `Objectif - Subjectif.md`, supprimé les doublons)

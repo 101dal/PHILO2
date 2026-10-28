@@ -41,5 +41,5 @@ Dans *Le Discours philosophique de la modernité* (1985), Habermas défend le «
 
 ## 8. Réseau
 
-- **Auteurs** : [[Auteurs/Adorno|Adorno]], [[Auteurs/Horkheimer]] (à créer), [[Auteurs/Weber|Weber]] (rationalisation), [[Auteurs/Marx|Marx]], [[Auteurs/Foucault|Foucault]], [[Auteurs/Rawls|Rawls]].
+- **Auteurs** : [[Auteurs/Adorno|Adorno]], [[Auteurs/Horkheimer|Horkheimer]], [[Auteurs/Weber|Weber]] (rationalisation), [[Auteurs/Marx|Marx]], [[Auteurs/Foucault|Foucault]], [[Auteurs/Rawls|Rawls]].
 - **Notions** : [[Notions/Raison|Raison]], [[Notions/Langage|Langage]], [[Notions/Etat|État]], [[Notions/Justice|Justice]], [[Notions/Vérité|Vérité]], [[Notions/Liberté|Liberté]].

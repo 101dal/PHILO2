@@ -5,12 +5,6 @@ tags: [état, justice, politique, droit]
 
 # Cours — L'État et la Justice
 
-> **Cours complet et autonome.** Ce document synthétise et relie les deux notions du programme « L'État » et « La Justice ». Il est écrit pour être lu seul : tous les termes techniques sont définis à leur première occurrence, toutes les allusions expliquées, et aucune connaissance préalable du vault Obsidian n'est requise. Les renvois du type `[[Notions/Etat|État]]` sont des liens vers les fiches du vault, non des prérequis.
->
-> **Règle de sourcing (AGENT.md).** Aucune citation, date, page, attribution ou traduction n'est inventée. Toute incertitude est signalée par la mention exacte `⚠️ À vérifier` (ou « à recouper », « à confirmer »), reprise telle quelle des fiches sources. Les niveaux de discours sont distingués : ce que dit l'auteur / l'interprétation d'un commentateur nommé / le fait historique / la conséquence philosophique.
-
----
-
 ## Table des matières
 
 **Introduction générale — Pourquoi penser ensemble l'État et la Justice**

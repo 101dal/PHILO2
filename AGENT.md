@@ -3,6 +3,7 @@
 > **Objectif du projet** : transformer ce vault Obsidian en encyclopédie philosophique personnelle niveau **ENS Ulm (section philosophie)**, tout en garantissant la maîtrise parfaite du programme de **Terminale**.
 > Niveau cible : Terminale maîtrisée → CPGE → universitaire avancé. Pas de plafond artificiel, mais profondeur **jamais gratuite**.
 > **Toute fiche doit permettre de PENSER et de PARLER (oral ENS), pas seulement de réciter.**
+> **Principe opérationnel : profondeur utile et exactitude, avec un flux de travail direct et peu de contrôles redondants.**
 
 ---
 
@@ -51,87 +52,81 @@ tags: [tag1, tag2]
 
 ### Structure-type d'une fiche AUTEUR (format en vigueur)
 `# Nom (dates)` puis sections numérotées : **1. Situation** (contexte, influences, adversaires) · **2..n. Thèses** (formulation → problème → raisonnement → concepts → conséquence → objection → réponse) · **Œuvres et postérité** · **Réseau** (Notions / Auteurs / Concepts à créer).
-Cible : 2000-4500 mots pour un grand auteur. Marquer `⚠️ À vérifier` tout point incertain.
+Minimum indicatif : **2 000 mots** pour un grand auteur ; **aucun maximum** (une fiche peut dépasser 4 000 mots si le contenu le justifie). Ne pas allonger une fiche déjà solide pour atteindre une cible ; marquer `⚠️ À vérifier` tout point réellement incertain.
 
 ### Structure-type d'une fiche CONCEPT (7 sections en vigueur)
 `# Concept` · **Définition précise** · **Chez quel(s) auteur(s) : contexte et arguments** · **Distinctions** · **Œuvres et passages** · **Objections / controverses** · **Réseau**.
-Cible : 1000-1500 mots.
+Minimum indicatif : **1 000 mots** ; **aucun maximum**. Privilégier une définition et des distinctions précises aux développements répétitifs.
 
 ### Structure-type d'une fiche ŒUVRE
 Contexte · objectif · structure (parties/chapitres) · problème central · thèses · arguments · passages importants localisés · difficultés d'interprétation · liens (autres œuvres de l'auteur, autres philosophes, notions).
-Cible : 2000-3000 mots pour une œuvre majeure.
+Minimum indicatif : **2 000 mots** pour une œuvre majeure ; **aucun maximum**. Développer les parties utiles au problème traité, pas chaque section mécaniquement.
 
 ### Structure-type d'une fiche EXEMPLE
 `# Titre (Auteur, date)` · **L'œuvre** (contexte minimal) · **Le passage/scène précis** · **Le problème philosophique qu'il permet de penser** (expliquer COMMENT, pas seulement « ça parle de liberté ») · **Notions et concepts concernés** (wikilinks).
-Cible : 900-1300 mots. Éviter le rabâché (Joconde, Guernica, caverne générique).
+Minimum indicatif : **900 mots** ; **aucun maximum**. Éviter le rabâché (Joconde, Guernica, caverne générique) et aller droit à la fonction philosophique de l’exemple.
 
 ### Structure-type d'une fiche NOTION
-Ancien format scolaire (`## <center>Notion N : …</center>` + Définitions/Distinctions · Problématiques · Thèses et Auteurs · Repères) **ou** format ENS (Définition/étymologie · Problématiques · Thèses approfondies · distinctions · passages · objections · réseau). Pour les nouvelles fiches ENS, viser 2500-3500 mots.
+Ancien format scolaire (`## <center>Notion N : …</center>` + Définitions/Distinctions · Problématiques · Thèses et Auteurs · Repères) **ou** format ENS (Définition/étymologie · Problématiques · Thèses approfondies · distinctions · passages · objections · réseau). Pour les nouvelles fiches ENS, **2 500 mots est un minimum indicatif** (pas de maximum) : la couverture des problèmes et la qualité des arguments priment sur la longueur, mais on ne coupe pas un développement utile pour tenir un format.
 
 ### Structure-type d'une fiche REPÈRE
-Définitions des deux termes · pertinence de l'opposition · pièges · exemples localisés · wikilinks · frontmatter. Cible : 200-600 mots.
+Définitions des deux termes · pertinence de l'opposition · pièges · exemples localisés · wikilinks · frontmatter. Minimum indicatif : **200 mots** ; **aucun maximum**.
 
 ## 3. Règles de sourcing (NON NÉGOCIABLE)
 
 1. **Ne jamais inventer** : citation, page, chapitre, proposition, date, attribution, traduction. Si incertain → `⚠️ À vérifier` ou omettre.
-2. Localiser les passages précis quand c'est vérifiable : `Éthique, III, scolie de la prop. 2` ; `République, VII, 514a-521b` ; `Kant, Fondements, 4:421` (Akademie-Ausgabe).
+2. Localiser les passages précis quand la localisation est disponible et fiable : `Éthique, III, scolie de la prop. 2` ; `République, VII, 514a-521b` ; `Kant, Fondements, 4:421` (Akademie-Ausgabe). Ne pas dépenser du temps à rechercher une pagination exacte si elle n'est pas accessible : paraphraser ou marquer l'incertitude.
 3. Sources autorisées : textes primaires, **PhiloLog (philolog.fr)**, Stanford Encyclopedia of Philosophy (SEP), IEP, Gallica, Persée, éditions numériques fiables, sites universitaires, publications académiques.
-4. **Sources interdites** : Wikipédia comme source intellectuelle, sites de dissertations, blogs, contenu IA, agrégateurs sans références.
-5. Distinguer les **niveaux de discours** : ce que dit l'auteur / l'interprétation d'un commentateur (nommée) / le fait historique / la conséquence philosophique / l'objection / la synthèse.
-6. Les références s'intègrent **au fil du texte** (pas de bibliographie décorative systématique).
+4. **Sources interdites comme autorités finales** : Wikipédia, sites de dissertations, blogs non académiques, contenu IA et agrégateurs sans références. Wikipédia peut seulement fournir une piste de recherche.
+5. Distinguer les **niveaux de discours** : ce que dit l'auteur / l'interprétation d'un commentateur (nommée si importante) / le fait historique / la conséquence philosophique / l'objection / la synthèse.
+6. Les références s'intègrent **au fil du texte** ; pas de bibliographie décorative systématique.
 7. **PhiloLog = corpus de recherche, jamais à recopier.** Comprendre → sélectionner → synthétiser → structurer → approfondir → relier → référencer.
+8. **Vérification proportionnée au risque** : une source primaire ou académique de qualité suffit généralement pour une thèse classique. Recouper avec une seconde source surtout pour les citations exactes, les dates/attributions discutables, les traductions décisives et les interprétations controversées. Ne pas rechercher deux confirmations pour chaque affirmation.
 
-## 4. Checklist d'une fiche centrale (avant de la dire terminée)
+## 4. Contrôle final intégré d'une fiche centrale
 
-- [ ] Définition précise · problème philosophique · concepts · thèses · arguments · distinctions
-- [ ] Œuvres + passages précis + citations vérifiées
-- [ ] Objections + réponses
-- [ ] Relations auteurs/notions (wikilinks pertinents)
-- [ ] Exemples pertinents (non rabâchés)
-- [ ] Aucune formulation vague (« Kant pense que la liberté est importante » = INTERDIT)
-- [ ] Priorité aux arguments (« Kant affirme X parce que… ») et aux distinctions
-- [ ] Niveau suffisant pour un oral exigeant
+Faire **une seule passe finale**, en contrôlant les points suivants :
+
+- [ ] Définition, problème philosophique, distinctions, thèses et arguments sont précis.
+- [ ] Les références importantes sont traçables ; citations et localisations exactes sont contrôlées si elles sont présentées comme certaines.
+- [ ] Les objections/réponses majeures, exemples utiles et liens pertinents sont présents.
+- [ ] Aucune formulation vague ni confusion entre propos de l'auteur et commentaire.
+- [ ] Frontmatter, nommage, wikilinks directs et structure de la fiche sont cohérents.
+- [ ] Les incertitudes restantes sont visibles et reportées dans `TODO.md` si elles comptent.
+
+**Ne pas lancer une seconde relecture générale par défaut.** Corriger durant cette passe, puis revérifier uniquement le point corrigé et ses conséquences directes. Une revue indépendante complémentaire est réservée à une controverse majeure, une fiche à fort risque factuel ou une modification structurelle étendue. Le contrôle doit être réel, mais proportionné : ne pas refaire une recherche déjà concluante sans signal d'erreur.
 
 ## 5. État d'avancement (mis à jour en continu)
 
-### Volumétrie (≈ au 2026-10-04, après session « État/Justice »)
-- Notions : 17 fiches (~66 000 mots) — 17/17 approfondies ENS ; **Art refondue en session 2026-09-22 (~7 000 mots)** ; **Justice refondue intégralement et État enrichi en session 2026-10-04** (voir « Session État/Justice »).
-- Auteurs : 94 fiches (~231 000 mots) — session Art : +15 ; **session État/Justice : +19** (Benjamin Constant, Louis Althusser, Michael Walzer, Michael Sandel, Ronald Dworkin, Herbert Hart, Saint Thomas d'Aquin, Henry David Thoreau, Max Stirner, Pierre Kropotkine, Amartya Sen, Alasdair MacIntyre, Martin Luther King, Gandhi, Isaiah Berlin, Claude Lévi-Strauss, Charles Taylor + Rawls/Kelsen/Nozick préexistants enrichis). Encore : Horkheimer, Kojève, Searle, Kuhn, Feyerabend, Anscombe, Peirce, James, Fichte, Schelling, Hölderlin, Weil, Saussure, Plotin, Malebranche, Vico, Maine de Biran, Dilthey, Simmel, Cassirer, Cavaillès, Patočka, Leroi-Gourhan, Marcuse, Anders, Bayle, Cournot, Mannheim, Lacan, Nussbaum…
-- Œuvres : 23 fiches (~50 000 mots) — session Art : +5 ; **session État/Justice : +3** (Théorie de la justice, Anarchie État et utopie, La Société contre l'État).
-- Concepts : 41 fiches (~53 000 mots) — session Art : +8 ; **session État/Justice : +6** (Droit naturel, Égalité, Désobéissance civile, Bien commun, Contrat social, Mérite, Idéologie, Intérêt général — soit +8 en réalité).
-- Exemples : 32 fiches (~35 000 mots) — session Art : +7 ; **session État/Justice : +5** (Antigone (Sophocle), Michael Kohlhaas (Kleist), 12 Hommes en colère (Lumet), Le Marchand de Venise (Shakespeare), The Ox-Bow Incident (Wellman)).
-- Repères : 32 fiches (~18 000 mots) — session Art : +6 ; **session État/Justice : +4** (Droit naturel - Droit positif, Public - Privé, Universel - Particulier, Individu - Communauté).
-- Méthodologie : 4 fiches — **vérifier la présence effective de « L'oral de philosophie »**.
+### État du vault (dernier relevé détaillé : 2026-10-28, après Religion)
+- Notions : 17 fiches (~180 600 mots), approfondies au format ENS ; **10 notions refondues** : Conscience, Devoir, Langage, Vérité, Science, Raison, Temps (2026-10-20 → 27), **Travail, Inconscient et Religion (2026-10-28)** ; Art refondue le 2026-09-22, Justice refondue et État enrichi le 2026-10-04.
+- Auteurs : **220 fiches** (~683 900 mots). Derniers apports : 33 auteurs pour Travail, 20 pour Inconscient et 25 pour Religion (Anselme, Tertullien, Maître Eckhart, Malebranche, Voltaire, Bayle, Schleiermacher, Dostoïevski, Simmel, Lucien Lévy-Bruhl, Ernst Bloch, Rudolf Otto, Mircea Eliade, Marcel Mauss, Georges Dumézil, Martin Buber, Franz Rosenzweig, Karl Barth, Dietrich Bonhoeffer, Paul Tillich, Rudolf Bultmann, Georges Bataille, Albert Camus, Mary Douglas, Clifford Geertz). La liste détaillée et les auteurs restant à créer sont dans `TODO.md`.
+- Œuvres : **78 fiches** (~269 800 mots) ; Concepts : **125** (~260 800 mots) ; Exemples : **58** (~81 300 mots) ; Repères : **61** (~47 200 mots) ; Méthodologie : 4 fiches (~3 900 mots), dont « L'oral de philosophie ».
+- **Règle de longueur (décision utilisateur, 2026-10-28)** : les fourchettes de mots sont des **minimums**, pas des plafonds. Ne jamais écrire « 1000-1500 mots » comme une cible à ne pas dépasser.
 
-### Décisions architecturales
-- Conserver Notions/Auteurs/Repères ; dossiers Œuvres/Concepts/Exemples créés.
-- Ne pas supprimer Chapitres/ ni Travaux écrits/ (production de l'élève).
-- Corpus monolithiques racine conservés tant que l'éclatement n'est pas fini.
+### Décisions d'architecture et d'hygiène
+- Conserver `Notions/`, `Auteurs/` et `Repères/` ; `Œuvres/`, `Concepts/` et `Exemples/` sont aussi en place.
+- Ne pas supprimer `Chapitres/` ni `Travaux écrits/`. Les monolithes racine restent tant que leur migration n'est pas terminée.
+- Le dossier est `Méthodologie/`. Les noms canoniques incluent `Auteurs/Épictète.md`, `Auteurs/Épicure.md` et `Auteurs/Hannah Arendt.md`. Le fichier de la notion État est `Notions/Etat.md` sans accent ; écrire le lien `[[Notions/Etat|État]]`.
+- Les résiduels de la session État/Justice (localisations, traductions/termes discutés et questions d'interprétation) sont listés dans `TODO.md` ; ne pas les recontrôler globalement à chaque run.
 
-### Infrastructure corrigée
-- Dossier renommé `Méthodologie/` (accent).
-- Fichiers renommés `Auteurs/Épictète.md`, `Auteurs/Épicure.md` (accents) ; liens harmonisés.
-- Liens `[[Arendt]]`/`[[Hannah Arendt]]` → `[[Auteurs/Hannah Arendt|Arendt]]`.
-- **Session État/Justice** : liens réparés dans les fiches mission-scope (`[[Auteurs/MacIntyre|…]]`→`Alasdair MacIntyre`, `Lévi-Strauss`→`Claude Lévi-Strauss`, `Althusser`→`Louis Althusser`, `Jacques Ellul`→`Ellul`, `Aristippe`→`Aristippe de Cyrène`, `Constant`→`Benjamin Constant`). Le fichier notion réel est `Notions/Etat.md` **sans accent** (liens écrits `[[Notions/Etat|État]]`).
+## 6. Sources et travaux antérieurs
 
-### Session « État/Justice » — approfondissement ENS (2026-10-04)
-- **Couple conceptuel traité ensemble** (choix utilisateur) : `Notions/Justice.md` **refondue intégralement** (5498 mots, format ENS 13 sections, 21 conceptions 5.1-5.21 de Platon à Sen/féminisme, pont Justice-État §6) ; `Notions/Etat.md` **enrichie sans destruction** (9417 mots, conceptions 5.1-5.29 ; ajouts Bentham, Constant, Tocqueville, Mill, Nietzsche, Durkheim, Bourdieu, Habermas, Althusser, Popper + §5.29 pont « la justice comme fin, l'État comme institution du droit »).
-- **19 auteurs créés**, **8 concepts**, **3 œuvres**, **5 exemples**, **4 repères** (détail en TODO.md § Session État/Justice).
-- **4 vagues de sous-agents** (13+11+14+… tâches `deep`) + **5 agents de relecture critique adversariale** (fiches Justice/État, auteurs, concepts/œuvres/repères, exemples, audit global des liens).
-- **Corrections appliquées après relecture** : Kohlhaas (publication Phöbus 1808 / Erzählungen 1810) ; 12 Hommes en colère (âge accusé 18 ans ; pièce de Sergel 1955 antérieure au film) ; Antigone (date 441-442 ; bornes de vers rendues dépendantes de l'édition Mazon/Jebb) ; Thoreau (*poll tax*, juillet 1846) ; Napoléon/Idéologie (1812-1813) ; liens cassés réparables ; annotations périmées ; cosmétique Etat.md (théorie des titres, V, 473c-d).
-- **⚠️ résiduels transmis** : localisations à confirmer (Critique n° 16/n° 270 de Clastres ; *demoktesis* vs « démoktésie » ; pagination Nozick de la trad. française ; rôle de Kelsen à Nuremberg ; plusieurs ⚠️ de commentaires).
-
-## 6. Sources déjà exploitées
-- **PhiloLog** (philolog.fr) : source principale de construction pédagogique (notions, auteurs, textes) ; pour l'art : chapitre IX « L'art » + corpus dispersé (Kant, Hegel, Bergson, Freud, Castoriadis, Diderot, Balzac, Rilke, Valéry, Fumaroli).
-- SEP / IEP : vérification localisations (Hegel PhG §§, Spinoza, Pascal, Rawls, etc. ; **Kant CJF AA 5:xxx, Hegel Werke 13, Benjamin, Danto/Goodman/Dickie/Genette, Rancière, non-occidental** en session Art).
-- Textes primaires numériques (Wikisource, Gutenberg, Gallica, Perseus, penseesdepascal.fr).
-- Détail des vérifications passées : voir `TODO.md` § « Vérifications pendantes » et § « Session Art » (⚠️ résiduels).
+- Sources de recherche déjà exploitées : textes primaires fiables, PhiloLog, SEP/IEP, Gallica, Persée et éditions numériques. PhiloLog sert à orienter la recherche, jamais à recopier.
+- Les vérifications et références propres aux sessions Art et État/Justice, ainsi que les réserves non résolues, sont suivies dans `TODO.md`. Reprendre ces informations si elles sont pertinentes ; ne pas refaire tout le travail documentaire par défaut.
 
 ## 7. Méthode de travail (orchestration)
-- **Parallélisation agressive** : vagues de sous-agents (jusqu'à ~15 simultanés), unités de travail **petites et vérifiables**.
-- Chaque sous-agent lit `AGENT.md` avant d'écrire, respecte frontmatter/liens/sourcing, marque les incertitudes `⚠️`.
-- Après chaque vague : vérification du réseau de liens, relecture critique, mise à jour de `TODO.md` et de cette section.
-- Historique des grandes étapes → `TODO.md` § « Journal des vagues ».
+
+- **Flux direct** : comprendre le besoin, examiner les fiches existantes, construire les contenus manquants, puis effectuer le contrôle final intégré. Pas de validations intermédiaires systématiques.
+- **Paralléliser seulement si utile** : généralement 3 à 6 tâches indépendantes ; jusqu'à 8 si le sujet est particulièrement large. Aucun quota de sous-agents et aucune succession obligatoire de vagues.
+- Unités possibles : auteurs/passages ; arguments/distinctions/objections ; histoire/controverses ; exemples/fiches connexes ; liens/cohérence. Éviter les lanes qui se chevauchent.
+- Transmettre aux sous-agents les conventions pertinentes de `AGENT.md`. Éviter de leur faire refaire en parallèle la même recherche ou de relire systématiquement toute la base.
+- Le responsable intègre, déduplique, résout les contradictions évidentes et vérifie en priorité les points sensibles. Après une correction, contrôler seulement ce qu'elle peut affecter.
+- Mettre à jour `TODO.md` et cette section uniquement pour les changements durables, lacunes significatives et décisions utiles. Historique des grandes étapes → `TODO.md` § « Journal des vagues ».
+
+### Règle d'efficacité
+
+La profondeur reste élevée ; c'est la **redondance procédurale** qui doit diminuer. Ne pas multiplier les sources, passes, agents, commentaires ou fiches sans gain probable de fiabilité ou de compréhension. Les fourchettes de mots ci-dessus sont indicatives, pas des objectifs à atteindre. Ne jamais sacrifier une information importante au seul motif d'aller vite, mais ne jamais conserver une vérification qui n'apporte aucune assurance nouvelle.
 
 ## 8. Travail restant / lacunes connues
 Voir `TODO.md` (suivi détaillé) — mis à jour à chaque vague.
