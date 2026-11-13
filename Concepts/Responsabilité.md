@@ -45,7 +45,7 @@ Seconde thèse : la responsabilité se manifeste dans le refus d'être une « ro
 
 ### Strawson : la responsabilité comme pratique (mention)
 
-Dans « Freedom and Resentment » (1962), **P. F. Strawson** (fiche non créée) propose une voie compatibiliste : la responsabilité n'est pas un fait métaphysique à prouver, mais la **grammaire de nos attitudes réactives** — ressentiment, indignation, gratitude, pardon. Tenir quelqu'un pour responsable, c'est adopter l'« attitude du participant » (le traiter en interlocuteur), non l'« attitude objective » (le traiter en objet à gérer). ⚠️ À ne pas confondre avec Galen Strawson.
+Dans « Freedom and Resentment » (1962), **[[Auteurs/Peter Strawson|P. F. Strawson]]** propose une voie compatibiliste : la responsabilité n'est pas un fait métaphysique à prouver, mais la **grammaire de nos attitudes réactives** — ressentiment, indignation, gratitude, pardon. Tenir quelqu'un pour responsable, c'est adopter l'« attitude du participant » (le traiter en interlocuteur), non l'« attitude objective » (le traiter en objet à gérer). ⚠️ À ne pas confondre avec Galen Strawson.
 
 ## Distinctions
 

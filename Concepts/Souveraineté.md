@@ -9,7 +9,7 @@ tags: [politique, droit, souverainete]
 
 **Étymologie.** Du latin *superanus* (« supérieur », de *super*, « au-dessus »), par l'ancien français *soverain* : est souverain ce qui n'a rien au-dessus de soi. La souveraineté est donc la **puissance suprême** d'un ordre politique — le pouvoir qui n'a pas de supérieur et dont tous les autres pouvoirs tiennent leur autorité.
 
-**Définition classique** ([[Auteurs/Bodin|Bodin]]) : « La souveraineté est la puissance **absolue et perpétuelle** d'une République » ([[Œuvres/Les Six Livres de la République|Les Six Livres de la République]], I, ch. 8). Trois précisions gouvernent tout l'usage du concept. (a) *Absolue* ne veut pas dire *arbitraire* mais *sans supérieur* : le souverain est *legibus solutus* à l'égard de sa propre loi positive, sans être dispensé du droit naturel et divin. (b) *Perpétuelle* sépare la souveraineté — qualité permanente de l'État — de son **exercice** par un gouvernement passager. (c) La souveraineté n'est **ni la force** (un rapport de puissance de fait) **ni l'autorité morale** (une [[Concepts/Légitimité|légitimité]]) : elle est la *forme juridique* de la puissance suprême, indifférente par elle-même à la justice de son usage.
+**Définition classique** ([[Auteurs/Bodin|Bodin]]) : « La souveraineté est la puissance **absolue et perpétuelle** d'une République » ([[Œuvres/Les Six Livres de la République|Les Six Livres de la République]], I, ch. 8). Trois précisions gouvernent tout l'usage du concept. (a) *Absolue* ne veut pas dire *arbitraire* mais *sans supérieur* : le souverain est *legibus solutus* à l'égard de sa propre loi positive, sans être dispensé du droit naturel et divin. (b) *Perpétuelle* sépare la souveraineté — qualité permanente de l'État — de son **exercice** par un gouvernement passager. (c) La souveraineté n'est **ni la force** (un rapport de puissance de fait) **ni l'autorité morale** (une [[Concepts/Légitimité|légitimité]]) : elle est la *forme juridique* de la puissance suprême, indifférente par elle-même, comme catégorie juridique, à la justice de son usage.
 
 **Genèse historique** (fait, non thèse) : le concept se forme avec l'État moderne, en réponse à la crise de la pluralité médiévale des pouvoirs (empereur, pape, seigneurs, villes). Il sert à penser l'**unité** d'un corps politique après la dissolution des autorités universelles. D'où sa question constitutive : qu'est-ce qui fait qu'une multitude d'hommes forme *un* corps politique, et qui détient en dernier ressort le pouvoir de décider ?
 
@@ -21,7 +21,7 @@ Bodin écrit après les guerres de Religion, pour fonder l'unité du royaume con
 
 ### 2.2 Hobbes : souverain hors du pacte, souveraineté indivisible
 
-Chez [[Auteurs/Hobbes|Hobbes]], les individus contractent **entre eux** et transfèrent leur droit à un tiers — le souverain — qui **n'est pas partie au pacte**. Conséquence : il ne peut en être accusé, et aucune résistance n'est logiquement possible. « C'est là la génération de ce grand Léviathan […] de ce dieu mortel à qui nous devons, sous le Dieu immortel, notre paix et notre protection » ([[Œuvres/Léviathan|Léviathan]], XVII). La souveraineté est **indivisible** : les droits du souverain (XVIII) forment un tout tel que les partager, c'est les dissoudre et ramener la guerre. Le ch. XIX examine les formes de république et les maux qui naissent d'une souveraineté divisée ou mêlée. D'où l'opposition frontale à la thèse des pouvoirs limités mutuellement ([[Auteurs/Montesquieu|Montesquieu]]).
+Chez [[Auteurs/Hobbes|Hobbes]], les individus contractent **entre eux** et transfèrent leur droit à un tiers — le souverain — qui **n'est pas partie au pacte**. Conséquence : il ne peut en être accusé, et aucune résistance *organisée* n'est logiquement possible — le droit inaliénable à la vie excepté. « C'est là la génération de ce grand Léviathan […] de ce dieu mortel à qui nous devons, sous le Dieu immortel, notre paix et notre protection » ([[Œuvres/Léviathan|Léviathan]], XVII). La souveraineté est **indivisible** : les droits du souverain (XVIII) forment un tout tel que les partager, c'est les dissoudre et ramener la guerre. Le ch. XIX examine les formes de république et les maux qui naissent d'une souveraineté divisée ou mêlée. D'où l'opposition frontale à la thèse des pouvoirs limités mutuellement ([[Auteurs/Montesquieu|Montesquieu]]).
 
 ### 2.3 Rousseau : inaliénable, indivisible, non représentable
 
@@ -29,13 +29,13 @@ Chez [[Auteurs/Hobbes|Hobbes]], les individus contractent **entre eux** et trans
 
 ### 2.4 Schmitt : la souveraineté comme décision
 
-[[Auteurs/Schmitt|Schmitt]] déplace la question. Puisqu'aucune norme ne peut prévoir sa propre suspension, la souveraineté ne se laisse pas résoudre dans la règle : elle est le **pouvoir de décider**. *Théologie politique* (1922) s'ouvre sur : « **Est souverain celui qui décide de la situation exceptionnelle** » (*Souverän ist, wer über den Ausnahmezustand entscheidet*). La réponse à « qui décide quand les règles ne suffisent pas ? » est : celui qui adhère à l'**état d'exception** — la décision, non la norme, est le fond de l'ordre juridique. Nuance d'interprétation : *über* signifie à la fois « décide *de* » et « décide *pendant* ». Schmitt vise le normativisme de [[Auteurs/Kelsen|Kelsen]] ; la même œuvre soutient que « tous les concepts prégnants de la théorie moderne de l'État sont des concepts théologiques sécularisés ».
+[[Auteurs/Schmitt|Schmitt]] déplace la question. Puisqu'aucune norme ne peut prévoir sa propre suspension, la souveraineté ne se laisse pas résoudre dans la règle : elle est le **pouvoir de décider**. *Théologie politique* (1922) s'ouvre sur : « **Est souverain celui qui décide de la situation exceptionnelle** » (*Souverän ist, wer über den Ausnahmezustand entscheidet*). La réponse à « qui décide quand les règles ne suffisent pas ? » est : celui qui décide de l'**état d'exception** — la décision, non la norme, est le fond de l'ordre juridique. Nuance d'interprétation : *über* signifie à la fois « décide *de* » et « décide *pendant* ». Schmitt vise le normativisme de [[Auteurs/Kelsen|Kelsen]] ; la même œuvre soutient que « tous les concepts prégnants de la théorie moderne de l'État sont des concepts théologiques sécularisés ».
 
 ## 3. Distinctions
 
 - **Souveraineté interne / externe.** Interne : autorité suprême à l'intérieur d'un territoire, au-dessus de tous les pouvoirs domestiques (Bodin, Hobbes). Externe : aucune autorité humaine au-dessus de l'État (Bodin opposait son *summum imperium* à l'Empire et à la papauté). Le droit international contemporain la qualifie par l'**égalité souveraine** (Charte des Nations unies) — ⚠️ à recouper pour l'article précis.
 - **Souveraineté de droit / de fait.** *De jure* : validité et titre légitime. *De facto* : contrôle effectif. Un pouvoir peut être effectif sans être légitime, et légitime sans être effectif. Kelsen articule les deux : une norme est valide si elle appartient à un ordre « globalement » suivi ; une révolution réussie remplace la norme fondamentale.
-- **Pouvoir constituant / pouvoirs constitués.** Le pouvoir constituant (le peuple, la nation) crée la constitution ; les pouvoirs constitués (législatif, exécutif, judiciaire) en dérivent et sont limités par elle. Cette distinction est classiquement attribuée à **Sieyès** (1789) — ⚠️ **À vérifier** quant au libellé exact et à la localisation (*Qu'est-ce que le Tiers-État ?*).
+- **Pouvoir constituant / pouvoirs constitués.** Le pouvoir constituant (le peuple, la nation) crée la constitution ; les pouvoirs constitués (législatif, exécutif, judiciaire) en dérivent et sont limités par elle. Cette distinction est formulée par [[Auteurs/Sieyès|Sieyès]] (*Qu'est-ce que le Tiers État ?*, 1789, ch. V) ; voir [[Concepts/Pouvoir constituant|Pouvoir constituant]].
 - **Souveraineté / gouvernement.** La souveraineté est le siège permanent de la puissance ; le gouvernement n'en est que le mode d'exercice — distinction déjà chez Bodin, reprise par Rousseau (le gouvernement, « ministre » du souverain).
 
 ## 4. Œuvres et passages localisés
@@ -72,10 +72,10 @@ Le camp **indivisibiliste** — Bodin, Hobbes, Rousseau, Schmitt — tient la so
 
 ## 6. Réseau
 
-**Auteurs** : [[Auteurs/Bodin|Bodin]] · [[Auteurs/Hobbes|Hobbes]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Schmitt|Schmitt]] · [[Auteurs/Kelsen|Kelsen]] · [[Auteurs/Clastres|Clastres]] · [[Auteurs/Bakounine|Bakounine]] · [[Auteurs/Foucault|Foucault]].
+**Auteurs** : [[Auteurs/Bodin|Bodin]] · [[Auteurs/Hobbes|Hobbes]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Sieyès|Sieyès]] · [[Auteurs/Schmitt|Schmitt]] · [[Auteurs/Kelsen|Kelsen]] · [[Auteurs/Clastres|Clastres]] · [[Auteurs/Bakounine|Bakounine]] · [[Auteurs/Foucault|Foucault]].
 
 **Œuvres** : [[Œuvres/Les Six Livres de la République|Les Six Livres de la République]] · [[Œuvres/Léviathan|Léviathan]] · [[Œuvres/Contrat social|Contrat social]].
 
 **Notions** : [[Notions/Etat|État]] · [[Notions/Liberté|Liberté]] · [[Notions/Justice|Justice]].
 
-**Concepts** : [[Concepts/État de nature|État de nature]] · [[Concepts/Légitimité|Légitimité]].
+**Concepts** : [[Concepts/État de nature|État de nature]] · [[Concepts/Légitimité|Légitimité]] · [[Concepts/Pouvoir constituant|Pouvoir constituant]].

@@ -35,7 +35,7 @@ Conséquence décisive : **art et technique coïncident étymologiquement**. La 
 ## Réseau
 
 - Notions : [[Notions/Art|Art]], [[Notions/Technique|Technique]]
-- Concepts : [[Concepts/Praxis|Praxis]], [[Concepts/Poièsis|Poièsis]] ⚠️ (fiche à créer)
+- Concepts : [[Concepts/Praxis|Praxis]], [[Concepts/Poiesis|Poiesis]] ⚠️ (fiche à créer)
 - Auteurs : [[Auteurs/Aristote|Aristote]], [[Auteurs/Kant|Kant]], [[Auteurs/Batteux|Batteux]], [[Auteurs/Simondon|Simondon]]
 - Repères voisins : [[Repères/Théorie - Pratique|Théorie - Pratique]]
 - Œuvres : [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]]

@@ -5,6 +5,8 @@ tags: [religion, foi, sacré, critique]
 
 # La religion
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 La religion est le nom d'un différend. D'un côté, elle désigne ce qui lie les hommes entre eux et les attache à ce qui les dépasse : rites, croyances, communauté, consolation, morale. De l'autre, elle désigne ce dont il faut se délivrer : illusion, aliénation, superstition, instrument de pouvoir. Entre ces deux descriptions, il n'y a pas seulement un désaccord d'opinion, mais un conflit sur ce qu'est la réalité — et sur ce que vaut la vie humaine. C'est pourquoi la philosophie de la religion n'est pas une branche périphérique : elle rassemble les questions du fondement, de la vérité, de la liberté, du mal et de l'espérance.
 
 Trois avertissements de méthode. D'abord, « religion » est un mot latin devenu catégorie anthropologique universelle : projeter le concept sur toutes les sociétés est déjà une thèse, et une thèse contestée. Ensuite, il faut distinguer les **niveaux** : la croyance personnelle, l'institution, le rite, le dogme, l'expérience, la fonction sociale, la vérité métaphysique. Une critique qui atteint l'un ne touche pas nécessairement les autres. Enfin, il faut séparer les **questions** : la religion est-elle vraie ? est-elle utile ? est-elle nécessaire ? est-elle oppressive ? Ces quatre questions peuvent recevoir des réponses indépendantes, et la plupart des confusions viennent de leur contamination.
@@ -174,7 +176,7 @@ Le christianisme introduit des thèses qui bouleversent la philosophie : créati
 
 **Durkheim** (*Les Formes élémentaires de la vie religieuse*, 1912) fonde la sociologie religieuse : la religion est un **fait social**, définie par la distinction sacré/profane et par la communauté (*Église*). Le totem est l'emblème du clan ; en l'adorant, la société s'adore elle-même. L'**effervescence collective** produit les représentations religieuses. La religion n'est pas une erreur : elle est la matrice des catégories de l'entendement et du lien moral.
 
-**Weber** analyse la religion comme **action sociale** et comme **rationalisation** : l'éthique protestante et l'ascèse intramondaine ont favorisé l'esprit du capitalisme (*L'Éthique protestante et l'esprit du capitalisme*, 1904-1905) ; les types de prophétie, de prêtrise, d'Église et de secte (*Économie et société* ⚠️) ; le **désenchantement du monde** (*Entzauberung*). La religion n'est pas seulement illusion : elle est une force historique.
+**Weber** analyse la religion comme **action sociale** et comme **rationalisation** : l'éthique protestante et l'ascèse intramondaine ont favorisé l'esprit du capitalisme, c'est-à-dire une conduite méthodique du [[Notions/Travail|travail]] (*L'Éthique protestante et l'esprit du capitalisme*, 1904-1905) ; les types de prophétie, de prêtrise, d'Église et de secte (*Économie et société* ⚠️) ; le **désenchantement du monde** (*Entzauberung*). La religion n'est pas seulement illusion : elle est une force historique.
 
 **Simmel** (*Die Religion*, 1906) pense la religion comme **forme** de la vie sociale : la religiosité précède la religion instituée ; la piété, la fidélité, la gratitude sont des relations sociales qui se détachent et s'objectivent en religion. La modernité produit une tension entre la religion et la culture objective.
 
@@ -937,6 +939,7 @@ Le christianisme introduit des thèses qui bouleversent la philosophie : créati
 - [[Notions/Bonheur|Bonheur]] : salut, béatitude, espérance.
 - [[Notions/Langage|Langage]] : mythe, symbole, parole religieuse.
 - [[Notions/Inconscient|Inconscient]] : religion et psychanalyse.
+- [[Notions/Travail|Travail]] : l'éthique protestante et l'esprit du capitalisme ; l'ascèse intramondaine.
 
 ### 13.2 Auteurs
 

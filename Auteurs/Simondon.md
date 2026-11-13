@@ -89,7 +89,7 @@ Simondon occupe ainsi une position **médiane et supérieure** : il garde de Mar
 
 ## 6. Influence : Deleuze et la pensée française contemporaine
 
-L'influence directe la plus documentée est **[[Deleuze]]** : dans *Différence et répétition* (1968), Deleuze cite Simondon pour la notion d'**individuation** (l'individuation comme processus antérieur à l'individu, la distinction individuation/individu) et pour la critique du hylémorphisme ; dans *Logique du sens* (1969), il reprend la problématique de l'intensité et du préindividuel. Deleuze déclare dans l'entretien « Sur le capitalisme paradoxal » (et ailleurs) que Simondon est une référence majeure ⚠️ localisation exacte à vérifier. Au-delà de Deleuze : Bernard Stiegler (*La technique et le temps*, 1994 sqq., qui se réclame explicitement de Simondon), Gilbert Hottois, Jean-Hugues Barthélémy, et une partie de la philosophie de la technique contemporaine (Yuk Hui, cosmotechnique).
+L'influence directe la plus documentée est **[[Auteurs/Deleuze|Deleuze]]** : dans *Différence et répétition* (1968), Deleuze cite Simondon pour la notion d'**individuation** (l'individuation comme processus antérieur à l'individu, la distinction individuation/individu) et pour la critique du hylémorphisme ; dans *Logique du sens* (1969), il reprend la problématique de l'intensité et du préindividuel. Deleuze déclare dans l'entretien « Sur le capitalisme paradoxal » (et ailleurs) que Simondon est une référence majeure ⚠️ localisation exacte à vérifier. Au-delà de Deleuze : Bernard Stiegler (*La technique et le temps*, 1994 sqq., qui se réclame explicitement de Simondon), Gilbert Hottois, Jean-Hugues Barthélémy, et une partie de la philosophie de la technique contemporaine (Yuk Hui, cosmotechnique).
 
 ## 7. Objections et débats
 
@@ -102,8 +102,8 @@ L'influence directe la plus documentée est **[[Deleuze]]** : dans *Différence 
 
 - **[[Auteurs/Heidegger|Heidegger]]** : opposition sur la solution (voir §5.2) ; convergence sur la critique de l'instrumentalisme. Voir [[Concepts/Gestell|Gestell]].
 - **[[Auteurs/Marx|Marx]]** : opposition sur la réduction de la technique aux rapports de production (§5.1).
-- **[[Auteurs/Ellul|Ellul]]** : contemporains (MODE et *La Technique ou l'Enjeu du siècle* paraissent en 1958), positions opposées — Ellul pense l'autonomie du système, Simondon la genèse des objets. Simondon critique implicitement les analyses globales qui ne partent pas des objets.
-- **[[Deleuze]]** : influence directe (§6).
+- **[[Auteurs/Ellul|Ellul]]** : contemporains (MODE paraît en 1958, *La Technique ou l'Enjeu du siècle* en 1954), positions opposées — Ellul pense l'autonomie du système, Simondon la genèse des objets. Simondon critique implicitement les analyses globales qui ne partent pas des objets.
+- **[[Auteurs/Deleuze|Deleuze]]** : influence directe (§6).
 - **[[Auteurs/Merleau-Ponty|Merleau-Ponty]]** : directeur de thèse ; parenté avec la phénoménologie de la perception (Simondon critique toutefois la primauté de la perception dans ses cours).
 - **[[Auteurs/Bergson|Bergson]]** : parenté avec l'intuition de la durée et la critique de la spatialisation, mais Simondon refuse le vitalisme — l'individuation technique n'est pas un élan vital.
 - **[[Auteurs/Aristote|Aristote]]** : cible explicite — le hylémorphisme pense la forme et la matière comme données, non comme résultats de l'individuation.

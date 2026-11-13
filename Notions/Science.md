@@ -5,6 +5,8 @@ tags: [science, epistemologie, methode]
 
 # La science
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 > **Problème central.** Le mot « science » ne désigne ni un objet stable ni une essence intemporelle, mais une **manière réglée de produire et de critiquer des connaissances**. D'où l'embarras : faut-il définir la science par son **objet** (la nature, le réel, les faits), par sa **méthode** (observation, expérimentation, démonstration), par son **but** (expliquer, prédire, connaître) ou par sa **communauté** (une institution, des pairs, des normes) ? Chaque réponse exclut des savoirs que l'usage courant appelle scientifiques (les mathématiques, les sciences humaines, la médecine) ou inclut des savoirs qu'il rejette (l'astrologie est systématique, la phrénologie fut une pratique savante). Le problème n'est donc pas seulement « qu'est-ce que la science ? » mais « **qui décide, et selon quel critère, de ce qui compte comme science ?** » — question de démarcation, indissociablement logique, historique et politique.
 
 > **Avertissement de méthode.** Cette fiche distingue systématiquement : (i) ce que dit un auteur, avec la localisation du passage ; (ii) l'interprétation d'un commentateur nommé ; (iii) un fait historique daté ; (iv) une conséquence philosophique reconstruite ; (v) une objection. Les points dont je ne peux garantir la lettre ou la localisation sont marqués `⚠️ À vérifier` ; aucune citation, page, date ou attribution n'est inventée. Les citations sont données au format « citation » — *Œuvre*, localisation. Le niveau de discours est explicite à chaque fois qu'il pourrait y avoir confusion entre le texte, l'histoire et la thèse.

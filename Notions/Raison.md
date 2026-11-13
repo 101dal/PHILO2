@@ -5,6 +5,8 @@ tags: [raison, logos, rationalite, critique]
 
 # La raison
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 La raison n'est pas une chose que l'on pourrait observer, ni une faculté dont on pourrait dresser l'inventaire une fois pour toutes. Le mot désigne à la fois une **capacité** (penser, juger, inférer), une **norme** (ce qui est conforme à des raisons), un **principe d'ordre** (la rationalité du monde), un **motif** (« la raison de son départ ») et une **autorité** (la raison contre la tradition, la foi ou l'arbitraire). Cette dispersion n'est pas un défaut de vocabulaire : elle est le premier fait philosophique à élucider. Une fiche sur la raison doit donc commencer par distinguer les sens, puis montrer comment les grandes conceptions s'affrontent sur la nature de la rationalité, sur ses limites et sur sa valeur.
 
 Deux avertissements de méthode. D'abord, il faut séparer les **niveaux de discours** : ce que dit un auteur, l'interprétation d'un commentateur, le fait historique, la conséquence philosophique et l'objection ne sont pas homogènes. Ensuite, il faut résister à deux réductions symétriques : faire de la raison une faculté pure, désincarnée et universelle, ou la dissoudre dans les passions, les intérêts, la langue ou le pouvoir. La question n'est pas « la raison existe-t-elle ? » — elle existe comme pratique et comme exigence — mais **quelle raison**, **pour quoi faire**, et **à quel prix**.

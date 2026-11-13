@@ -38,7 +38,7 @@ Benjamin déplace la mimésis vers l'anthropologie et la technique : « Sur le p
 - **Mimésis vs copie** : la copie vise l'identité ; la mimésis aristotélicienne vise la vraisemblance et l'universel — elle *modifie* son modèle.
 - **Mimésis vs représentation** : la représentation moderne (le tableau, la scène) présuppose un sujet qui regarde ; la mimésis grecque implique plutôt une contagion (se rendre semblable) — d'où la peur platonicienne.
 - **Mimésis vs expression** : l'art-expression (romantisme, croquis de l'âme) renonce à imiter le réel pour exprimer une intériorité ; la querelle classique (imiter vs créer) structure toute l'esthétique moderne.
-- **Mimésis vs mimétisme (Girard)** : chez [[Girard]], le mimétisme du désir (désirer ce que l'autre désire) est un mécanisme social conflictuel — déplacement du concept esthétique vers l'anthropologie du désir.
+- **Mimésis vs mimétisme (Girard)** : chez [[Auteurs/Girard|Girard]], le mimétisme du désir (désirer ce que l'autre désire) est un mécanisme social conflictuel — déplacement du concept esthétique vers l'anthropologie du désir.
 
 ## Œuvres et passages
 
@@ -57,7 +57,7 @@ Benjamin déplace la mimésis vers l'anthropologie et la technique : « Sur le p
 
 ## Réseau
 
-[[Notions/Art]] · [[Notions/Vérité]] · [[Notions/Langage]] · [[Notions/Technique]] (reproductibilité) · [[Alètheia]] (deux théories du rapport art/vérité) · [[Platon]] · [[Auteurs/Aristote|Aristote]] · [[Auerbach]] · [[Benjamin]] · [[Girard]] · [[Durée]] (contre-partie : l'art fige, la durée flue)
+[[Notions/Art]] · [[Notions/Vérité]] · [[Notions/Langage]] · [[Notions/Technique]] (reproductibilité) · [[Concepts/Alètheia|Alètheia]] (deux théories du rapport art/vérité) · [[Auteurs/Platon|Platon]] · [[Auteurs/Aristote|Aristote]] · Auerbach · [[Auteurs/Benjamin|Benjamin]] · [[Auteurs/Girard|Girard]] · [[Concepts/Durée|Durée]] (contre-partie : l'art fige, la durée flue)
 
 ## Utilisation à l'oral
 

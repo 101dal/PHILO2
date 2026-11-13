@@ -55,7 +55,7 @@ Deleuze (*Le Bergsonisme*, 1966) relit la durée comme concept matriciel : (1) l
 
 ## Réseau
 
-[[Notions/Temps]] · [[Notions/Conscience]] · [[Notions/Liberté]] · [[Notions/Science]] · [[Notions/Technique]] (la spatialisation comme opération symbolique) · [[Auteurs/Kant|Kant]] · [[Bergson]] · [[Deleuze]] · [[Heidegger]] (autre pensée du temps non-objectif, l'ennui et l'être-vers-la-mort) · [[Mauvaise foi]] (le moi spatial comme fiction pratique)
+[[Notions/Temps]] · [[Notions/Conscience]] · [[Notions/Liberté]] · [[Notions/Science]] · [[Notions/Technique]] (la spatialisation comme opération symbolique) · [[Auteurs/Kant|Kant]] · [[Auteurs/Bergson|Bergson]] · [[Auteurs/Deleuze|Deleuze]] · [[Auteurs/Heidegger|Heidegger]] (autre pensée du temps non-objectif, l'ennui et l'être-vers-la-mort) · [[Concepts/Mauvaise foi|Mauvaise foi]] (le moi spatial comme fiction pratique)
 
 ## Utilisation à l'oral
 

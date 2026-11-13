@@ -5,6 +5,8 @@ tags: [langage, signe, signification]
 
 # Le langage
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 ## 1. Définition, étymologie, sens concurrents
 
 **Latin *lingua*, français *langue* / *langage*.** *Lingua* désigne d'abord l'organe (la langue), puis, par métonymie, la parole et l'idiome. Le français *langue* est un emprunt savant au latin ; *langage* est formé sur *langue* avec le suffixe *-age* (issu du latin *-aticum*), attesté au XII<sup>e</sup> siècle au sens de « manière de parler, idiome, éloquence ». Le latin *lingua* remonte à une forme archaïque *dingua* (⚠️ reconstruction), apparentée au germanique *Zunge* (allemand *Zunge*, anglais *tongue*) et au vieil irlandais *tengae* : la racine indo-européenne est celle de la langue comme organe. L'étymologie est donc **somato-métonymique** : le langage est d'abord pensé à partir de l'organe de la parole, non à partir du sens ou de la pensée. Les autres langues romanes conservent la même dualité : italien *lingua* / *linguaggio*, espagnol *lengua* / *lenguaje*, portugais *língua* / *linguagem*. En français, *langue* est comptable (« une langue », « les langues »), *langage* ne l'est pas au sens idiomatique (« le langage » ; « les langages » désigne des systèmes formels ou des registres) : cette asymétrie grammaticale est déjà une distinction conceptuelle.

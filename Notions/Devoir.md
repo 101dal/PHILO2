@@ -5,6 +5,8 @@ tags: [devoir, obligation, morale]
 
 # Le devoir
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 ## 1. Définition, étymologie, sens concurrents
 
 ### 1.1 L'étymologie : le devoir est d'abord une dette

@@ -39,7 +39,7 @@ Le **Gestell** (traduit par « arraisonnement » en français, « enframing » e
 
 ## Réseau
 
-- [[Auteurs/Heidegger|Heidegger]] ; [[Hölderlin]] (poète, source de la sauvegarde) ; [[Marx]] (opposition : maîtrise de la nature vs arraisonnement) ; [[Habermas]] (critique) ; [[Hans Jonas]] (postérité écologique) ; [[Auteurs/Hannah Arendt|Arendt]] (*La condition de l'homme moderne*, 1958 — distinction travail/œuvre/action, critique de la société laborieuse, proche du Gestell sans le concept).
+- [[Auteurs/Heidegger|Heidegger]] ; Hölderlin (poète, source de la sauvegarde) ; [[Auteurs/Marx|Marx]] (opposition : maîtrise de la nature vs arraisonnement) ; [[Auteurs/Habermas|Habermas]] (critique) ; [[Auteurs/Jonas|Jonas]] (postérité écologique) ; [[Auteurs/Hannah Arendt|Arendt]] (*La condition de l'homme moderne*, 1958 — distinction travail/œuvre/action, critique de la société laborieuse, proche du Gestell sans le concept).
 - [[Notions/Technique|Technique]] (notion du programme — le Gestell en est la thèse heideggerienne centrale) ; [[Notions/Nature|Nature]] (la nature comme fonds) ; [[Notions/Travail|Travail]] (l'homme comme ressource) ; [[Notions/Science|Science]] (la science moderne comme arraisonnement théorique) ; [[Notions/Vérité|Vérité]] (le dévoilement comme essence de la vérité).
 - [[Concepts/Alètheia|Alètheia]] (si créé — le Gestell est une figure de l'alètheia) ; [[Concepts/Dialectique|Dialectique]] (si pertinent — non, plutôt : [[Concepts/Phénomène - Noumène|Phénomène - Noumène]] si créé, pour la question du dévoilement).
 - Œuvres : [[Œuvres/Essais et conférences|Essais et conférences]] (si créée).

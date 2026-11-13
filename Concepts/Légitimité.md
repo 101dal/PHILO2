@@ -29,7 +29,7 @@ Si « l'homme est né libre, et partout il est dans les fers » (*Du contrat soc
 
 ### 2.3 Kant : le contrat originaire comme idée de la raison
 
-Kant déplace le fondement du consentement factuel vers la **rationalité** : le contrat originaire n'est pas un événement historique mais une *idée de la raison*, critère de conformité de toute loi publique au droit — une loi est légitime si un peuple entier pourrait y consentir (*Théorie et pratique*, 1793 ; cf. *Doctrine du droit*, §§45-49 — localisation précise de la formule ⚠️ À vérifier). L'État est « la réunion d'un certain nombre d'hommes sous des lois juridiques » (*Doctrine du droit*, §45) ; sa constitution conforme au droit est républicaine (*Vers la paix perpétuelle*, 1795, Premier article définitif). La légitimité est universalisabilité rationnelle, non coutume ni victoire.
+Kant déplace le fondement du consentement factuel vers la **rationalité** : le contrat originaire n'est pas un événement historique mais une *idée de la raison*, critère de conformité de toute loi publique au droit — une loi est légitime si un peuple entier pourrait y consentir (*Théorie et pratique*, 1793, Ak. VIII, 297 ; la *Doctrine du droit*, §45, définit l'État, non le contrat originaire). L'État est « la réunion d'un certain nombre d'hommes sous des lois juridiques » (*Doctrine du droit*, §45) ; sa constitution conforme au droit est républicaine (*Vers la paix perpétuelle*, 1795, Premier article définitif). La légitimité est universalisabilité rationnelle, non coutume ni victoire.
 
 ### 2.4 Rawls : légitimité ≠ justice
 
@@ -65,7 +65,7 @@ La crise de légitimation diagnostiquée en 1973 (*Raison et légitimité*) est 
 
 ## 6. Réseau
 
-[[Auteurs/Weber|Weber]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Rawls|Rawls]] · [[Auteurs/Habermas|Habermas]] · [[Auteurs/Marx|Marx]] · [[Auteurs/Bakounine|Bakounine]] · [[Notions/Etat|État]] · [[Notions/Justice|Justice]] · [[Concepts/Souveraineté|Souveraineté]] · [[Repères/Légal - Légitime|Légal / Légitime]] · [[Repères/En fait - En droit|En fait / En droit]] · [[Concepts/Volonté générale|Volonté générale]]
+[[Auteurs/Weber|Weber]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Rawls|Rawls]] · [[Auteurs/Habermas|Habermas]] · [[Auteurs/Marx|Marx]] · [[Auteurs/Bakounine|Bakounine]] · [[Notions/Etat|État]] · [[Notions/Justice|Justice]] · [[Notions/Devoir|Devoir]] · [[Notions/Liberté|Liberté]] · [[Concepts/Souveraineté|Souveraineté]] · [[Repères/Légal - Légitime|Légal / Légitime]] · [[Repères/En fait - En droit|En fait / En droit]] · [[Concepts/Volonté générale|Volonté générale]]
 
 Compléments : [[Auteurs/Saint Augustin|Saint Augustin]] · [[Auteurs/Hume|Hume]].
 

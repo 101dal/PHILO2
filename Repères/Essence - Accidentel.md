@@ -17,7 +17,7 @@ L'opposition n'a de sens que si l'on peut **définir** la chose, c'est-à-dire f
 
 ## Pièges usuels
 - **Confondre l'essence avec l'origine** : ce dont une chose vient (son histoire) n'est pas ce qu'elle est. Voir [[Repères/Origine - Fondement|Origine - Fondement]].
-- **Naturaliser l'accidentel** : traiter comme essence ce qui n'est qu'un état de fait (ex. « la nature féminine »). C'est le geste critique de [[Platon]] contre les sophistes, et de toute critique de la domination.
+- **Naturaliser l'accidentel** : traiter comme essence ce qui n'est qu'un état de fait (ex. « la nature féminine »). C'est le geste critique de [[Auteurs/Platon|Platon]] contre les sophistes, et de toute critique de la domination.
 - **Croire que l'essence s'observe** : l'essence ne se voit pas, elle se définit et se discute. C'est pourquoi la question « qu'est-ce que X ? » est une question philosophique et non empirique.
 - **Substantialiser** : supposer qu'à toute essence correspond une « substance » cachée. Locke critique cette fiction : la « substance » n'est que le support supposé des qualités (⚠️ À vérifier : *Essai sur l'entendement humain*, II, XXIII).
 

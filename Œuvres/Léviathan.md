@@ -74,4 +74,4 @@ La quatrième partie est une guerre contre le « royaume des ténèbres » : non
 - **En aval** : [[Auteurs/Spinoza|Spinoza]], [[Auteurs/Locke|Locke]], [[Auteurs/Rousseau|Rousseau]], Schmitt, la théorie des jeux.
 - **Œuvre liée** : [[Œuvres/Méditations métaphysiques|Méditations métaphysiques]] (les Troisièmes objections de Hobbes, 1641).
 - **Notions** : [[Notions/Etat|État]], [[Notions/Justice|Justice]], [[Notions/Liberté|Liberté]], [[Notions/Nature|Nature]], [[Notions/Religion|Religion]].
-- **Concepts** : [[État de nature]], [[Contrat social]], [[Souveraineté]] (fiches à venir ; [[Volonté générale]] existe).
+- **Concepts** : [[Concepts/État de nature|État de nature]], [[Concepts/Contrat social|Contrat social]], [[Concepts/Souveraineté|Souveraineté]] (fiches à venir ; [[Concepts/Volonté générale|Volonté générale]] existe).

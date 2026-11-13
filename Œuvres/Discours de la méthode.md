@@ -70,4 +70,4 @@ Historiquement, l'objection est formulée par **Arnauld** dans les *Quatrièmes 
 - **En amont** : [[Auteurs/Épictète|Épictète]] (morale par provision, maxime 3), la mathématique euclidienne (modèle des préceptes), la scolastique critiquée.
 - **En aval** : [[Auteurs/Spinoza|Spinoza]] (le géométrisme et l'idée de méthode, *Traité de la réforme de l'entendement*), [[Auteurs/Kant|Kant]] (le sujet transcendantal transformé), Malebranche, la querelle de l'animal-machine (La Mettrie), Jonas et la critique de la technique.
 - **Notions** : [[Notions/Raison|Raison]], [[Notions/Science|Science]], [[Notions/Vérité|Vérité]], [[Notions/Conscience|Conscience]], [[Notions/Technique|Technique]].
-- **Concepts** : [[Cogito]], [[Méthode]], [[Morale par provision]] (fiches à venir sauf [[Cogito]]).
+- **Concepts** : [[Concepts/Cogito|Cogito]], Méthode, Morale par provision (fiches à venir sauf [[Concepts/Cogito|Cogito]]).

@@ -56,4 +56,4 @@ Publiée à Riga en 1781 (préface A), remaniée en 1787 (préface B — la pagi
 - **En amont** : [[Auteurs/Hume|Hume]] (le réveil), [[Auteurs/Leibniz|Leibniz]] et Wolff (le dogmatisme critiqué), [[Auteurs/Descartes|Descartes]] (le cogito transformé), [[Auteurs/Newton|Newton]] (le paradigme scientifique).
 - **En aval** : [[Œuvres/Critique de la raison pratique|Critique de la raison pratique]], [[Auteurs/Fichte|Fichte]], [[Auteurs/Hegel|Hegel]], [[Auteurs/Schopenhauer|Schopenhauer]].
 - **Notions** : [[Notions/Raison|Raison]], [[Notions/Science|Science]], [[Notions/Vérité|Vérité]], [[Notions/Conscience|Conscience]], [[Notions/Temps|Temps]], [[Notions/Liberté|Liberté]].
-- **Concepts** (fiches à venir) : [[Aperception transcendantale]], [[Phénomène]], [[Noumène]], [[Révolution copernicienne]], [[Antinomie]], [[Catégorie]].
+- **Concepts** (fiches à venir) : [[Concepts/Aperception transcendantale|Aperception transcendantale]], [[Concepts/Phénomène - Noumène|Phénomène]], [[Concepts/Phénomène - Noumène|Noumène]], [[Révolution copernicienne]], [[Antinomie]], [[Concepts/Entendement|Catégorie]].

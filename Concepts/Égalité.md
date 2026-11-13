@@ -65,7 +65,7 @@ Sen (« Equality of What? », 1979) déplace la question vers les **capabilités
 
 ## 5. Objections et controverses
 
-1. **La « tyrannie de l'égalité »** (Burke, Tocqueville) : tout égaliser détruit les hiérarchies légitimes et ouvre la voie au despotisme ⚠️ (formule à attribuer).
+1. **La passion égalitaire et le despotisme** (Tocqueville) : l'égalisation des conditions peut produire la « tyrannie de la majorité » et le « despotisme démocratique » ; Burke critique de son côté la politique de l'égalité abstraite. La formule « tyrannie de l'égalité » n'est pas de Tocqueville.
 2. **Le nivellement** : l'égalité de résultat décourage l'excellence et rabaisse le sommet (critique libérale et nietzschéenne).
 3. **Égalité et mérite** : Rawls montre que les talents eux-mêmes sont le produit d'une « loterie » arbitraire ; Nozick réplique qu'ils se confondent avec l'usage légitime de ce que chacun détient.
 4. **Le « paradoxe de l'égalité »** : traiter également des inégaux reconduit l'inégalité, mais traiter inégalement pour la corriger crée une inégalité de traitement (Isaiah Berlin, essai « Égalité », 1956 ⚠️).

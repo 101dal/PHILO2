@@ -15,7 +15,7 @@ Le problème philosophique : l'action humaine a-t-elle sa valeur en elle-même (
 
 ### Aristote : praxis, poiesis, theōria
 
-Aristote hiérarchise les activités selon leur fin. La *poiesis* (art, *technè*) produit un objet qui lui est extérieur ; la *praxis* (action morale et politique) a sa fin en elle-même ; la *theōria* (contemplation) est l'activité la plus haute, car la plus autosuffisante (voir [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Phronesis|Phronesis]]). Le savoir de la *praxis* n'est pas la *technè* (savoir-faire) mais la *phronesis* (sagesse pratique) : une disposition à délibérer sur ce qui est bon pour l'homme, non un savoir technique applicable (*Éthique à Nicomaque* VI, 5). Corollaire : la *praxis* porte sur le contingent et le singulier, non sur l'universel démontrable.
+Aristote hiérarchise les activités selon leur fin. La *poiesis* (art, *technè*) produit un objet qui lui est extérieur ; la *praxis* (action morale et politique) a sa fin en elle-même ; la *theōria* (contemplation) est l'activité la plus haute, car la plus autosuffisante (voir [[Concepts/Eudaimonia|Eudaimonia]], phronèsis). Le savoir de la *praxis* n'est pas la *technè* (savoir-faire) mais la *phronesis* (sagesse pratique) : une disposition à délibérer sur ce qui est bon pour l'homme, non un savoir technique applicable (*Éthique à Nicomaque* VI, 5). Corollaire : la *praxis* porte sur le contingent et le singulier, non sur l'universel démontrable.
 
 ### Kant : la raison pratique et la dignité de l'agir
 
@@ -54,5 +54,5 @@ Hannah Arendt reprend la distinction aristotélicienne dans une analytique des a
 ## Réseau
 
 - **Notions** : [[Notions/Travail|Travail]], [[Notions/Devoir|Devoir]], [[Notions/Liberté|Liberté]], [[Notions/Etat|État]], [[Notions/Technique|Technique]], [[Notions/Art|Art]].
-- **Concepts** : [[Concepts/Poiesis|Poiesis]], [[Concepts/Phronesis|Phronesis]], [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Impératif catégorique|Impératif catégorique]], [[Concepts/Aliénation|Aliénation]].
+- **Concepts** : [[Concepts/Poiesis|Poiesis]], phronèsis, [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Impératif catégorique|Impératif catégorique]], [[Concepts/Aliénation|Aliénation]].
 - **Auteurs** : [[Auteurs/Aristote|Aristote]], [[Auteurs/Kant|Kant]], [[Auteurs/Marx|Marx]], [[Auteurs/Hannah Arendt|Arendt]], [[Auteurs/Habermas|Habermas]].

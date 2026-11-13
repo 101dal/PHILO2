@@ -71,7 +71,7 @@ Ses adversaires sont nommés : les scolastiques, les « anticipations de l'espri
 
 **Conséquence.** Naissance d'un **programme technoscientifique** : la science doit transformer le monde, soulager les misères, guérir, naviguer, produire. C'est ce programme que la Théorie critique, puis [[Auteurs/Jonas|Jonas]] et [[Auteurs/Hannah Arendt|Arendt]], critiqueront comme matrice de la domination technique de la nature — lecture partielle, car Bacon insiste aussi sur les limites de la puissance humaine. Voir [[Notions/Technique|Technique]].
 
-**Objection.** « Savoir c'est pouvoir » est-il une formule de Bacon ? La formule française est un raccourci ; le latin dit que savoir et pouvoir **coïncident**, et la phrase *ipsa scientia potestas est* se lit dans les *Meditationes Sacrae* (1597) ⚠️ contexte exact à vérifier. La thèse est bien de Bacon ; la formule populaire est une condensation.
+**Objection.** « Savoir c'est pouvoir » est-il une formule de Bacon ? La formule française est un raccourci ; le latin dit que savoir et pouvoir **coïncident**, et la phrase *ipsa scientia potestas est* se lit dans les *Meditationes Sacrae* (1597), mais dans un contexte théologique : elle y nomme la puissance de la connaissance divine, non la domination humaine. La thèse opératoire est bien de Bacon (*Novum Organum* I, 3) ; la formule populaire est une condensation postérieure.
 
 ## 6. La politique de la science : *New Atlantis*
 

@@ -74,7 +74,7 @@ Cette position est **pessimiste dans le diagnostic, non dans la conclusion** : E
 - **[[Auteurs/Simondon|Simondon]]** : contemporains (1958), positions opposées — Ellul pense le système global, Simondon la genèse des objets ; Ellul est pessimiste, Simondon propose une culture technique.
 - **[[Auteurs/Hannah Arendt|Arendt]]** : parenté sur la critique de la société de masse et du comportementnisme, mais Ellul est plus radical — pour lui, la technique envahit aussi l'action, non seulement le travail.
 - **[[Auteurs/Jonas|Jonas]]** : parenté sur la responsabilité et la limite ; Jonas fonde éthiquement ce qu'Ellul décrit sociologiquement.
-- **[[Weber]]** : parenté avec la rationalisation et le désenchantement, mais Ellul radicalise : la rationalité technique n'est pas neutre, elle a une logique propre.
+- **[[Auteurs/Weber|Weber]]** : parenté avec la rationalisation et le désenchantement, mais Ellul radicalise : la rationalité technique n'est pas neutre, elle a une logique propre.
 - **[[Auteurs/Descartes|Descartes]]** : cible implicite — le projet de « nous rendre comme maîtres et possesseurs de la nature » (Discours VI) est la matrice de la technique moderne que Ellul critique.
 
 ## 8. Pour la dissertation

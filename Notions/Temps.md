@@ -5,6 +5,8 @@ tags: [temps, duree, memoire, temporalite]
 
 # Le temps
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 Le temps est la notion la plus familière et la plus énigmatique : nous savons ce que veut dire « attendre », « vieillir », « se souvenir », mais dès que nous demandons ce qu'est le temps lui-même, nous ne savons plus. Saint Augustin a donné à cette expérience sa formule définitive : « Qu'est-ce donc que le temps ? Si personne ne me le demande, je le sais ; si je veux l'expliquer à qui me le demande, je ne le sais plus » (*Confessions*, XI, 14, 17). Cette fiche part de cette aporie, mais elle ne s'y enferme pas : elle distingue les sens du mot, les niveaux de réalité (temps physique, temps vécu, temps historique) et les grandes conceptions qui tentent de les articuler.
 
 Deux avertissements de méthode. D'abord, il faut séparer ce que dit un auteur, l'interprétation d'un commentateur, le fait scientifique et la conséquence philosophique. Ensuite, il faut résister à deux réductions symétriques : réduire le temps à une coordonnée physique, ou le réduire à une pure intuition subjective. Le temps est à la fois **mesure**, **vécu** et **histoire** ; la question est de savoir comment ces dimensions s'articulent, et laquelle est première.

@@ -7,7 +7,7 @@ tags: [metaphysique, modalite]
 
 ## Définition des deux termes
 - **Possible** : ce qui **peut être** — non contradictoire, réalisable, mais non effectif. Le possible est un mode de l'être, non un être affaibli : le possible n'existe pas, il est pensable sans contradiction.
-- **Réel** : ce qui **est** — effectif, existant. Leibniz : le réel est le possible **choisi** — Dieu actualise le meilleur des mondes possibles (*Monadologie*, § 53-55 ⚠️ À vérifier). Voir [[Leibniz]] (⚠️ pas encore de fiche Auteurs/Leibniz).
+- **Réel** : ce qui **est** — effectif, existant. Leibniz : le réel est le possible **choisi** — Dieu actualise le meilleur des mondes possibles (*Monadologie*, § 53-55 ⚠️ À vérifier). Voir [[Auteurs/Leibniz|Leibniz]] (⚠️ pas encore de fiche Auteurs/Leibniz).
 
 ## Distinction : quand l'opposition est-elle pertinente ?
 1. **Modalité** : possible / impossible / nécessaire / contingent — quatre opérateurs à ne pas confondre. Le réel est possible (ce qui est n'est pas contradictoire) mais tout possible n'est pas réel. Aristote fonde la distinction sur la puissance et l'acte (*Métaphysique*, Θ). Voir [[Repères/Actuel - Potentiel|Actuel - Potentiel]].

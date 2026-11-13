@@ -5,6 +5,8 @@ tags: [inconscient, psychanalyse, freud, conscience]
 
 # L'inconscient
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 L'inconscient est le nom d'un scandale. Il désigne ce qui, en nous, pense, désire et agit sans que nous le sachions — et il conteste donc la thèse la plus constante de la tradition philosophique, celle qui fait de la conscience le lieu du sujet et la condition de la vérité. Freud en tire une formule célèbre : le moi « n'est pas maître dans sa propre maison ». Mais l'inconscient n'est pas seulement une découverte clinique : c'est un problème philosophique, épistémologique et moral. S'il existe, que reste-t-il de la connaissance de soi, de la liberté, de la responsabilité ? Et d'abord : comment prouver l'existence de ce qui, par définition, se dérobe à l'observation ?
 
 Trois avertissements de méthode. D'abord, le mot « inconscient » est un **adjectif** avant d'être un **substantif** : « une représentation inconsciente » et « l'Inconscient » ne sont pas la même chose. Ensuite, il faut séparer les **sens** : descriptif (ce qui n'est pas actuellement conscient), dynamique (ce qui est activement maintenu hors de la conscience), topique (un système avec ses lois propres), cognitif (un traitement d'information non conscient), métaphysique (un principe du monde), social (des schèmes incorporés). Enfin, il faut distinguer les **niveaux de discours** : ce que Freud écrit, ce que ses élèves ont construit, ce que les historiens ont établi, ce que les sciences cognitives mesurent, et ce que la philosophie en conclut. La plupart des confusions viennent de la contamination de ces niveaux.

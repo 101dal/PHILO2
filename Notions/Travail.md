@@ -5,6 +5,8 @@ tags: [travail, alienation, technique, economie]
 
 # Le travail
 
+> **Carte des transversalités** : [[Notions/Transversalités|Transversalités]].
+
 Le travail est à la fois la plus banale des activités humaines et l'une des notions les plus difficiles à définir. Il désigne l'effort par lequel l'homme transforme la nature pour produire les moyens de sa subsistance, mais aussi l'activité par laquelle il se forme, se socialise, s'aliène parfois, et se reconnaît dans une œuvre. Le français « travail » recouvre ce que l'anglais distingue en *labour* et *work*, ce que le grec sépare en *ponos*, *ergon* et *praxis*, et ce que l'allemand nomme *Arbeit* en gardant la mémoire de la peine. Cette polysémie n'est pas un accident : elle est le premier problème philosophique.
 
 Deux avertissements de méthode. D'abord, il faut distinguer le **travail** (activité), l'**emploi** (statut social et juridique), l'**œuvre** (produit durable) et le **labeur** (peine). Ensuite, il faut séparer les niveaux de discours : ce que dit un auteur, l'interprétation d'un commentateur, le fait historique et la conséquence philosophique. La question n'est pas seulement « faut-il travailler ? » mais **quel travail**, **pour qui**, **à quelles conditions** et **au prix de quoi**.

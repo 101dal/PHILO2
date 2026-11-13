@@ -98,10 +98,10 @@ Faire **une seule passe finale**, en contrôlant les points suivants :
 
 ## 5. État d'avancement (mis à jour en continu)
 
-### État du vault (dernier relevé détaillé : 2026-10-28, après Religion)
-- Notions : 17 fiches (~180 600 mots), approfondies au format ENS ; **10 notions refondues** : Conscience, Devoir, Langage, Vérité, Science, Raison, Temps (2026-10-20 → 27), **Travail, Inconscient et Religion (2026-10-28)** ; Art refondue le 2026-09-22, Justice refondue et État enrichi le 2026-10-04.
-- Auteurs : **220 fiches** (~683 900 mots). Derniers apports : 33 auteurs pour Travail, 20 pour Inconscient et 25 pour Religion (Anselme, Tertullien, Maître Eckhart, Malebranche, Voltaire, Bayle, Schleiermacher, Dostoïevski, Simmel, Lucien Lévy-Bruhl, Ernst Bloch, Rudolf Otto, Mircea Eliade, Marcel Mauss, Georges Dumézil, Martin Buber, Franz Rosenzweig, Karl Barth, Dietrich Bonhoeffer, Paul Tillich, Rudolf Bultmann, Georges Bataille, Albert Camus, Mary Douglas, Clifford Geertz). La liste détaillée et les auteurs restant à créer sont dans `TODO.md`.
-- Œuvres : **78 fiches** (~269 800 mots) ; Concepts : **125** (~260 800 mots) ; Exemples : **58** (~81 300 mots) ; Repères : **61** (~47 200 mots) ; Méthodologie : 4 fiches (~3 900 mots), dont « L'oral de philosophie ».
+### État du vault (dernier relevé détaillé : 2026-11-13, après la phase de mise en relation)
+- Notions : **18 fichiers** (~275 000 mots) — les 17 notions et la carte `Notions/Transversalités.md` ; **17 notions refondues** : Conscience, Devoir, Langage, Vérité, Science, Raison, Temps (2026-10-20 → 27), Travail, Inconscient, Religion, Technique, Nature, Liberté, Bonheur, Art (2026-11-10), **Etat et Justice (2026-11-13)**.
+- Auteurs : **262 fiches** (~841 000 mots). Derniers apports : Sieyès (2026-11-13), 3 pour Technique (Alfred Espinas, André-Georges Haudricourt, Gilbert Hottois), 4 pour Nature (Philippe Descola, Charles Darwin, Arne Naess, Carolyn Merchant) et 3 pour Liberté (Harry Frankfurt, Peter Strawson, La Boétie). La liste détaillée et les auteurs restant à créer sont dans `TODO.md`.
+- Œuvres : **105 fiches** (~382 400 mots) ; Concepts : **166** (~381 100 mots, dont Pouvoir constituant) ; Exemples : **63** (~94 700 mots) ; Repères : **68** (~63 500 mots) ; Méthodologie : 4 fiches (~3 900 mots), dont « L'oral de philosophie ».
 - **Règle de longueur (décision utilisateur, 2026-10-28)** : les fourchettes de mots sont des **minimums**, pas des plafonds. Ne jamais écrire « 1000-1500 mots » comme une cible à ne pas dépasser.
 
 ### Décisions d'architecture et d'hygiène

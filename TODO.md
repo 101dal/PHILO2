@@ -1,8 +1,198 @@
 # TODO.md — Suivi de couverture du vault
 
-## État : campagne en cours — 10/17 notions faites (Conscience, Devoir, Langage, Vérité, Science, Raison, Temps, Travail, Inconscient, Religion)
+## État : campagne terminée — 17/17 notions faites + phase de mise en relation réalisée (première passe)
 
-## Dernier run — 2026-10-28 — Notion 10. Religion
+## Dernier run — 2026-11-13 — Phase de mise en relation
+
+**Livré.** `Notions/Transversalités.md` (2 392 mots) : dix groupes G1-G10, six ponts inattendus, tableau des 17 notions, trois sujets transversaux avec plans ; bannière `[[Notions/Transversalités|Transversalités]]` ajoutée aux 17 fiches.
+
+**Harmonisation.**
+- `Concepts/Souveraineté` : Hobbes (résistance organisée, droit à la vie), Schmitt (« décide » et non « adhère »), Bodin (souveraineté comme catégorie juridique).
+- `Concepts/Légitimité` : Kant (*Théorie et pratique*, Ak. VIII, 297 ; la *Doctrine du droit* §45 définit l'État), réseau Devoir/Liberté.
+- `Concepts/État de nature` : *trust* (traduction conceptuelle, non Mazel), Kant (*Théorie et pratique*), réseau Justice/Liberté.
+- `Concepts/Droit naturel` : *lex injusta* (Augustin/Thomas, non formule littérale), Cicéron I, 6, 18, Grotius, Hart, liens Maritain/Moore/Doctrine du droit retirés.
+- `Concepts/Égalité` : correction de l'attribution « tyrannie de l'égalité » (Tocqueville : tyrannie de la majorité / despotisme démocratique).
+- `Repères/Légal - Légitime` : date du 9 août 1944, Hart distingué de Kelsen, Rawls §§55-59.
+- `Repères/Droit naturel - Droit positif` : *lex injusta* nuancée, Radbruch 1946, réseau.
+- `Repères/Égalité - Équité` : citations 1789 (art. 1 et 6), Rawls §13/§17, Rousseau I, 9 et II, 11, réseau ajouté.
+
+**Réseau.**
+- Liens transversaux ajoutés : Etat 11/16, Justice 10/16, Vérité → Etat/Justice, Religion → Travail, Conscience → Travail.
+- Corrections : `Phénomène`/`Noumène` → `Concepts/Phénomène - Noumène`, `Karl Jaspers` → `Auteurs/Jaspers`, `Catégorie` → `Concepts/Entendement`, `Contrat social` → `Concepts/Contrat social` dans Léviathan.
+- 0 lien cassé dans les 17 notions.
+
+**Résiduels.**
+- ~109 occurrences cassées dans 44 fiches satellites (auteurs/œuvres sans fiche) : Kant (Fichte, Schelling, Jugement réfléchissant, Postulat), Nozick (Hayek, Rothbard, Auto-propriété), Éthique à Nicomaque (Hexis, Mésotès, Phronesis, Sophia), etc.
+- Auteurs non fichés : Okin, Nussbaum, Radbruch, Fuller, Grotius, Ulpien, Anaximandre, Calliclès, Thrasymaque, Maritain, G. E. Moore, Fichte, Schelling, Hayek, Rothbard, Fanon, etc.
+- Œuvres sans fiche : *Doctrine du droit*, *De re publica*, *De legibus*, *Digeste*, *Somme théologique*, etc.
+- Ces résiduels ne bloquent pas la campagne ; ils constituent la liste de travail pour un run « satellites » ultérieur.
+
+**Bilan.** Campagne 17/17 + phase de mise en relation réalisée (première passe).
+
+## Run précédent — 2026-11-13 — Notion 17. Justice
+
+**Livré.** `Notions/Justice.md` enrichie (7 279 mots, 14 sections, 137 wikilinks, 0 lien cassé, 0 ⚠️). La fiche existante (5 498 mots, 21 conceptions) a été conservée et complétée : §13 Traductions divergentes (11 entrées), §14.6 Lacunes et points sensibles, §5.22 justice pénale (rétribution/dissuasion/réhabilitation), §3 critères de distribution (mérite/besoin/droit) ; §1, §8, §11 et §12 mis à jour.
+
+**Corrections.**
+- Les 8 ⚠️ de l'audit sont résorbées : *dikē* (racine *\*deyḱ-*, formation discutée), *ius* (étymologie discutée, de Vaan), *lex injusta non est lex* (maxime augustinienne-thomiste, non formule littérale de Thomas), Cicéron *De re publica* III, 22, 33 (« présente chez tous », fragment transmis par Lactance), Rousseau I, 7 (formule exacte), Kant *Doctrine du droit* §B (*Willkür* / « arbitre », Ak. VI, 230), Nietzsche *Généalogie* II, §11 (justice et forces actives, non « affects actifs »).
+- Ulpien : ajout de « et perpétuelle » dans la définition de la justice (*Digeste*, I, 1, 10).
+- Liens décoratifs `Auteurs/Habermas` et `Auteurs/Gramsci` retirés ; `Auteurs/Alasdair MacIntyre` et `Auteurs/Amartya Sen` liés ; `Concepts/Mérite` et `Concepts/Bien commun` ajoutés.
+- Les références Kant (4:429) et Cicéron sont données avec leur localisation ; les citations non localisées sont paraphrasées.
+
+**Résiduels / à faire.**
+- Points sensibles en §14.6 : traduction française de Cicéron (CUF non collationnée), pagination Vrin de la *Doctrine du droit*, traductions du *Digeste*, première occurrence de *lex injusta non est lex* ; auteurs non fichés (Okin, Nussbaum, Radbruch, Fuller, Grotius, Ulpien, Anaximandre, Calliclès, Thrasymaque) ; œuvres et concepts sans fiche.
+- La fiche n'a pas eu de relecture adversariale indépendante (relecture différée).
+
+**Suite donnée.** Phase de mise en relation réalisée le 2026-11-13 : `Notions/Transversalités.md`, harmonisation des fiches partagées, liens transversaux et audit ciblé. Les résiduels (liens cassés de satellites, auteurs/œuvres sans fiche) sont listés dans le run en tête de `TODO.md`.
+
+## Run précédent — 2026-11-13 — Notion 16. Etat
+
+**Livré.** `Notions/Etat.md` enrichie (12 635 mots, 13 sections, 178 wikilinks, 0 lien cassé). La fiche existante (9 417 mots, 29 conceptions) a été conservée et complétée : §4 histoire conceptuelle enrichie (Sieyès, Kelsen), trois conceptions nouvelles (§5.29 Kelsen, §5.30 Sieyès, §5.31 Burke), §12 Traductions divergentes (11 entrées), §13.6 Lacunes et points sensibles ; §1, §3, §8, §10 et §11 mis à jour ; réseau porté à 178 liens.
+
+**Satellites.**
+- `Auteurs/Sieyès` (5 582 mots) : nation comme concept juridique, pouvoir constituant, représentation-commission, réception (Schmitt, Habermas, Arendt, Kelsen), objections.
+- `Concepts/Pouvoir constituant` (4 513 mots) : définition, Sieyès, Schmitt, Kelsen, Habermas, Arendt, 8 distinctions, 5 objections, usages.
+- `Auteurs/Burke` : nouvelle §4 « La pensée politique » (1 412 mots), tags et réseau mis à jour ; la fiche reste centrée sur l'esthétique mais traite désormais la critique du contrat.
+- `Concepts/Souveraineté` : lien vers Sieyès et le pouvoir constituant ; ⚠️ de localisation résorbé.
+
+**Corrections factuelles.**
+- Les 12 ⚠️ de l'audit sont résorbées ou requalifiées : Platon 369b/433a (Chambry), Machiavel ch. XV (Fournel-Zancarini), Hobbes XXI (Tricaud p. 224), Locke §95 (Mazel), Rousseau I, 7 (« y sera contraint par tout le corps »), Proudhon (Premier Mémoire, ch. I), Bakounine (*Fédéralisme, socialisme et antithéologisme*, 1867), Arendt (sources et traductions), Nietzsche (Albert), Durkheim (4e leçon, p. 55), Bourdieu (cours du 18 janvier 1990), Habermas (principe D, p. 123).
+- Locke §149 : « pouvoir fiduciaire » requalifié comme traduction conceptuelle de *fiduciary power*, non comme citation de Mazel.
+- Weber : *Économie et société*, I, ch. III (types de domination), au lieu de « ch. I §3 ».
+- Sieyès : date de première édition signalée (1789 ; parfois novembre 1788) ; Rousseau II, 4 retiré (la non-représentation est en III, 15).
+
+**Résiduels / à faire.**
+- Points sensibles en §13.6 : paginations (Hobbes XVII, Burke *entailed inheritance*, Kelsen *Reine Rechtslehre*², Bourdieu *Sur l'État*), éditions (Sieyès 1822/Zapperi), auteurs non fichés (Althusius, Renan, B. Anderson, Abrams, Mitchell, Luhmann, Agamben, Devlin, Figgis, Laski, Pufendorf, Paine, Maistre), œuvres et concepts sans fiche.
+- Les fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée).
+
+**Suite donnée.** 17. Justice (run du 2026-11-13) : 7 279 mots, 0 ⚠️, §13 Traductions et §14.6 ajoutés ; §5.22 justice pénale ; MacIntyre/Sen liés.
+
+## Run précédent — 2026-11-10 — Notion 15. Art
+
+**Livré.** `Notions/Art.md` complétée (7 968 mots, 14 sections, 94 wikilinks, 0 lien cassé). La fiche existante (6 492 mots, déjà solide sur l'étymologie, l'histoire, les conceptions et l'art hors d'Occident) a été conservée : ajout de §13 Traductions divergentes (quinze entrées) et d'un §14.6 Lacunes et points à vérifier ; réseau renuméroté §14.
+
+**Corrections.**
+- Lien `Notions/Imagination` supprimé (notion transversale à créer, signalée en 14.6) ; mention « Plotin à créer » retirée (la fiche existe).
+- Le « doublon » §4.6/§5.6 (Schopenhauer/Nietzsche) est thématique et non textuel : aucune phrase répétée ; la complémentarité histoire/conceptions est conservée.
+- 14.6 nettoie les renvois obsolètes (Danto, Schaeffer, Genette, Benjamin, Adorno sont fichés) et distingue les œuvres réellement sans fiche.
+
+**Points sensibles documentés (14.6).**
+- Édition française de Shiner (*L'Invention de l'art*, 2013) à confirmer.
+- Attribution à Valéry de la formule sur le mot « art » et le musée.
+- Hegel : formule « apparition sensible de l'Idée » probablement reformulée par Hotho ; « fin de l'art » à citer dans sa lettre (*ist und bleibt ein Vergangenes*).
+- « Souliers de Van Gogh » : controverse Schapiro / Heidegger / Derrida.
+- Goodman : « quand y a-t-il art ? » dans *Manières de faire des mondes* (1978), non dans *Langages de l'art* (1968).
+- Bourdieu : *La Distinction* (goût), *L'Amour de l'art* (musées), *Les Héritiers* (étudiants).
+- *Rasa* ≠ *catharsis* ; *wabi* et Sen no Rikyū ne doivent pas s'appuyer sur le *Nampôroku* comme texte contemporain.
+
+**Résiduels / à faire.**
+- Auteurs non fichés : Shiner, Dufrenne, Weitz, Dickie, Wollheim, Levinson, Gaut, Bell, Fry, Pseudo-Denys, Bharata, Abhinavagupta, Zeami, Motoori Norinaga, Sen no Rikyū, Valéry, Proust.
+- Œuvres sans fiche : *Gorgias*, *Timée*, *Ennéades*, *Les Beaux-Arts réduits à un même principe*, *Aesthetica*, *La Distinction*, *Langages de l'art*, *La Transfiguration du banal*.
+- 15 marques `⚠️` maintenues, toutes justifiées (édition, attribution, localisation, controverse) ; aucune n'est une omission.
+
+**Suite donnée.** 16. Etat (run du 2026-11-13) : fiche portée à 12 635 mots, 0 ⚠️, §12 Traductions et §13.6 ajoutés ; satellites Sieyès et Pouvoir constituant.
+
+## Run précédent — 2026-11-10 — Notion 14. Bonheur
+
+**Livré.** `Notions/Bonheur.md` complétée (12 079 mots, 13 sections, 140 wikilinks, 0 lien cassé). La fiche existante (8 520 mots, déjà solide sur l'étymologie, l'eudémonisme, les théories du bien-être et les controverses) a été conservée et enrichie plutôt que réécrite : §12 Traductions divergentes (huit entrées) et §13 Réseau complet avec 13.6 lacunes.
+
+**Satellites créés (6).** `Concepts/Béatitude`, `Concepts/Divertissement`, `Concepts/Eudémonisme`, `Concepts/Souverain bien`, `Concepts/Utilitarisme`, `Concepts/Machine à expériences`.
+
+**Corrections.**
+- 7 liens cassés résolus (six concepts + `Notions/Désir` → `Concepts/Désir`).
+- Coquilles « un joie » et « débaqués » corrigées.
+- Au §4.5, Boèce et Thomas d'Aquin renvoyaient à Aristote : corrigés vers `Auteurs/Boèce` et `Auteurs/Saint Thomas d'Aquin`.
+- Repère Contingent - Nécessaire : mention « fiche à créer » supprimée (le repère existe).
+- §13.6 documente les points sensibles : Rousseau (*La Nouvelle Héloïse* VI, 8, non *Émile*), Leibniz (*De la félicité*, titre douteux), Diogène Laërce sur Aristippe, Spinoza V, 42 (scolie), Camus, numérotations Pascal, troncature d'*EN* I, 7, pagination Nozick, indice GNH.
+
+**Résiduels / à faire.**
+- Auteurs non fichés : Haybron, Sumner, Parfit, Easterlin, Ryan & Deci, Ryff, Brickman et Campbell, Annas, Nussbaum, Cooper, Sara Ahmed, Susan Wolf, Diogène Laërce.
+- Œuvres sans fiche : *Gorgias*, *Lettre à Ménécée*, *Manuel*, *De la vie heureuse*, *De finibus*, *Consolation de la philosophie*, *La Nouvelle Héloïse*, *Rêveries*, *Fondements de la métaphysique des mœurs*, *Introduction aux principes de la morale et de la législation*, *L'Utilitarisme*, *Le Monde comme volonté et représentation*, *Ainsi parlait Zarathoustra*, *Malaise dans la culture*, *Propos sur le bonheur*, *Qu'est-ce que la philosophie antique ?*, *Le Droit à la paresse*, *Reasons and Persons*, *Welfare, Happiness, and Ethics*.
+- Les 6 fiches satellites n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 15. Art (`Notions/Art.md`, ~6 492 mots, 18/20) : 2 liens cassés (Plotin, Imagination), traductions partielles, doublon interne §4.6/§5.6, 17 ⚠️.
+
+## Run précédent — 2026-11-10 — Notion 13. Liberté
+
+**Livré.** `Notions/Liberté.md` refondue (33 401 mots, 13 sections, 352 wikilinks, 0 lien cassé). L'ancien noyau (§1-3, §3 I-V) a été réutilisé et réécrit ; §1-13 : étymologie (grec, latin, germanique, hébreu) et sept sens, 12 problématiques, 12 distinctions, histoire conceptuelle en cinq déplacements (statut → volonté → autonomie → histoire → relation), 21 conceptions (Aristote à Pettit), 18 concepts, 14 ensembles d'œuvres localisées, 9 controverses (libre arbitre, objection de la conséquence, neurosciences, responsabilité, MacCallum, paternalisme, liberté formelle, non-domination, illusion), 7 exemples, 7 plans de dissertation, oral, 10 entrées de traduction, réseau et lacunes.
+
+**Satellites créés (10).**
+- Auteurs (3) : Harry Frankfurt, Peter Strawson, La Boétie.
+- Concepts (5) : Libre arbitre, Compatibilisme, Liberté négative et positive, Servitude volontaire, Domination.
+- Œuvres (1) : De la liberté (Mill).
+- Repères (1) : Liberté - Déterminisme.
+
+**Corrections factuelles importantes.**
+- H1 rétabli (`# La liberté`) ; liens nus `[[Sartre]]`, `[[Freud]]`, `[[Frankfurt]]`, `[[Strawson]]` remplacés par les cibles réelles ; coquille « en elle seul » disparue.
+- « Tous les hommes sont libres ou esclaves » : attribué aux *Institutes* de Justinien I, 3, non à Gaius.
+- Libet : potentiel de préparation à ~500 ms (et non 550), conscience de l'intention à ~200 ms ; le résultat ne réfute pas le libre arbitre.
+- Rousseau : « on le forcera d'être libre » replacé dans *Contrat social* I, 7 (contexte de la dépendance personnelle) ; I, 8 pour la liberté morale.
+- Descartes : distinction indifférence négative/positive (lettre à Mesland, 9 février 1645) ; la liberté d'évidence n'abolit pas la volonté.
+- La Boétie : datation de 1548 signalée comme tradition biographique, publication posthume (1576).
+- Âne de Buridan : cas non attesté sous cette forme chez Buridan, signalé.
+
+**Résiduels / à faire.**
+- Points sensibles en §13.6 : âne de Buridan, datation du *Discours de la servitude volontaire*, traduction de *free will*, statut des expériences de Libet, formule de Berlin, « forcé d'être libre ».
+- Auteurs non fichés : Pettit, Skinner, van Inwagen, Smilansky, MacCallum, Pélage, Érasme.
+- Œuvres sans fiche : *De la servitude volontaire*, *Deux concepts de la liberté*, *Fondements de la métaphysique des mœurs*, *1984*, *L'Étranger*.
+- Les 8 fiches satellites et la fiche de notion n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 14. Bonheur (`Notions/Bonheur.md`, ~8 520 mots, 17/20) : 8 concepts manquants (Béatitude, Divertissement, Eudémonisme, Machine à expériences, Souverain bien, Utilitarisme, Désir, Contingent - Nécessaire), coquilles, lacunes.
+
+## Run précédent — 2026-11-10 — Notion 12. Nature
+
+**Livré.** `Notions/Nature.md` refondue (30 076 mots, 13 sections, 0 lien cassé). L'ancien noyau (§1 et §5A-H) a été réutilisé et réécrit ; §1-13 : étymologie croisée *physis*/*natura* et six couches de sens, 12 problématiques, 12 distinctions, histoire conceptuelle en six déplacements (cosmos → création → machine → histoire → environnement → construction), 18 conceptions (Aristote à l'Anthropocène), 18 concepts, 14 ensembles d'œuvres localisées, 9 controverses (nature/culture, nature humaine, sophisme naturaliste, Gaïa, Anthropocène/Capitalocène, écologie profonde/sociale, écoféminisme, wilderness, droits de la nature), 7 exemples, 7 plans de dissertation, oral, 9 entrées de traduction, réseau et lacunes.
+
+**Satellites créés (8).**
+- Auteurs (4) : Philippe Descola, Charles Darwin, Arne Naess, Carolyn Merchant.
+- Concepts (3) : Physis, Nomos, Écologie.
+- Œuvres (1) : Par-delà nature et culture.
+
+**Corrections factuelles importantes.**
+- H1 rétabli (`# La nature`) ; coquilles « Appendre » et « vituellement » supprimées par la réécriture.
+- Descartes : « comme maîtres et possesseurs de la nature » (AT VI, 62) — le « comme » est systématiquement maintenu.
+- « L'homme est un loup pour l'homme » : Plaute (*Asinaria*), reprise dans l'épître dédicatoire du *De Cive* (1642) et dans le *Léviathan* — la localisation « livre XIII » a été retirée faute de certitude.
+- Anthropocène : concept non ratifié comme époque géologique officielle (proposition écartée en 2024) ; présenté comme concept, non comme unité stratigraphique.
+- Gaïa (Lovelock, 1972/1979) : hypothèse discutée, non théorie consensuelle ; distinction Gaïa forte / Gaïa faible.
+- Exceptions à la prohibition de l'inceste : traitement en termes de « privilège » signalé comme thèse anthropologique, non comme fait brut.
+- Date de première attestation française de « nature » : marquée `⚠️ À vérifier`.
+
+**Résiduels / à faire.**
+- Points sensibles en §13.6 : date de « nature » en français, statut de l'hypothèse Gaïa, exceptions à l'inceste, « loi du plus fort » (Calliclès/Thrasymaque, non La Fontaine), nombre d'espèces de pinsons.
+- Auteurs non fichés mais mobilisés : Lovelock, Margulis, Crutzen, Malm, Carson, Leopold, Haeckel, Buffon, Linné, Humboldt, Schelling, Goethe, von Uexküll, Tansley, Ostrom, Hardin, Serres, Stengers, Morizot, Viveiros de Castro.
+- Œuvres citées sans fiche : *L'Origine des espèces*, *Les Structures élémentaires de la parenté*, *Printemps silencieux*, *Gaïa*, *Le Contrat naturel*, *Face à Gaïa*, *Fossil Capital*, *La Mort de la nature*.
+- Les 8 fiches satellites et la fiche de notion n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 13. Liberté (`Notions/Liberté.md`, ~3 237 mots, 15,5/20) : refonte ENS complète, H1 à rétablir, 3 liens cassés (Frankfurt, Strawson), histoire conceptuelle et controverses à structurer.
+
+## Run précédent — 2026-11-10 — Notion 11. Technique
+
+**Livré.** `Notions/Technique.md` refondue (28 690 mots, 13 sections, 427 wikilinks, 0 lien cassé). Les §1-3 existants (définition/étymologie, quatre sens, critères et frontières, 12 problématiques, 12 distinctions) ont été conservés et corrigés ; §4-13 ajoutés : histoire conceptuelle en six déplacements (technè grecque dispersée → *ars* chrétien → système de machines → destin → culture et construction sociale → milieu informationnel et planétaire), 21 grandes conceptions (Aristote à Zuboff), 18 concepts associés, 18 ensembles d'œuvres et passages localisés, 11 controverses (neutralité, autonomie, continuité/rupture, déterminisme, ponts de Moses, politique des artefacts, Heidegger, IA, technoscience, technodiversité, Anthropocène), 7 exemples fonctionnels, 7 plans de dissertation, usage oral, 12 entrées de traduction, réseau et lacunes.
+
+**Satellites créés (6).**
+- Concepts (2) : Prolétarisation, Cosmotechnique.
+- Auteurs (3) : Alfred Espinas, André-Georges Haudricourt, Gilbert Hottois.
+- Œuvres (1) : La Question de la technique.
+
+**Corrections factuelles importantes.**
+- Artefact rédactionnel « popularisé par Bacon ? — non : par Gilbert Hottois » supprimé ; technoscience réattribuée à Hottois (*Le Signe et la technique*, 1984).
+- *Protagoras* : le don de la pudeur et de la justice par Zeus est en 322c-d, non 321c-322a.
+- *Le Capital* : la numérotation des chapitres (procès de travail, machinisme) varie selon les éditions françaises et allemandes — les renvois sont requalifiés au lieu d'afficher un « ch. 15 » trompeur.
+- « Pouvoir instrumentaire » harmonisé avec la fiche Zuboff (au lieu de « instrumentarien »).
+- Entretien du *Spiegel* : réalisé en 1966, publié en 1976.
+- `Auteurs/Simondon` : Ellul date de 1954, non 1958.
+- « Comme maîtres et possesseurs de la nature » : le « comme » est systématiquement relevé ; « savoir, c'est pouvoir » présenté comme condensation, non citation du *Novum Organum*.
+
+**Résiduels / à faire.**
+- Points sensibles en §13.6 : date de la conférence de Heidegger (18 novembre 1953 retenu, 1er décembre selon d'autres notices), statut empirique de l'exemple des ponts de Long Island (Joerges), contexte théologique de *ipsa scientia potestas est*, préfiguration des conférences de Brême (1949).
+- Auteurs non fichés mais mobilisés : Dessauer, Gille, Dreyfus, Joerges, Pinch et Bijker, Perrow, Pacey, Sigaut.
+- Œuvres citées sans fiche : *Les Origines de la technologie*, *Philosophie der Technik*, *Histoire des techniques*, *Le Travail en miettes*, *Labor and Monopoly Capital*, *Feminism Confronts Technology*, *Le Système des objets*, *Vitesse et politique*, *The Whale and the Reactor*, *La Technologie, science humaine*.
+- `Concepts/Technique` duplique presque mot pour mot le §1 de la notion : à réécrire comme fiche de concept ou à fusionner, sans suppression sans accord.
+- Les 6 fiches satellites et la fiche de notion n'ont pas eu de relecture adversariale indépendante (relecture différée à la phase finale).
+
+**Prochaine notion.** 12. Nature (`Notions/Nature.md`, ~3 511 mots, 15,5/20) : refonte ENS complète, H1 à rétablir, section S (traductions) absente, exemples et réseau à développer.
+
+## Run précédent — 2026-10-28 — Notion 10. Religion
 
 **Livré.** `Notions/Religion.md` refondue (12 923 mots, 13 sections, 0 lien cassé). Sections : définition/étymologie/sens concurrents, problématiques, distinctions, histoire conceptuelle (Antiquité → théologie du XX<sup>e</sup> siècle → critiques contemporaines), 17 grandes conceptions, concepts associés, œuvres et passages localisés, controverses, exemples, dissertation, oral, traductions divergentes, réseau et lacunes.
 
@@ -268,7 +458,16 @@
   - [x] Temps (approfondie ENS ~2950 mots : Augustin Conf. XI (15-28, 20, 26, 23-24, 12-13) + Ricœur Temps et récit III ; Kant Esthétique A33/B49, A35/B52 + schématisme A138 ; Hegel Encycl. §258 + La Raison dans l'Histoire + Leçons intro (« n'ont jamais rien appris de l'histoire ») + Kojève/Popper ; Bergson EDD 1889 ch. 2 / MM 1896 ch. 3 / EC 1907 ch. 1 (citations vérifiées) ; Husserl Leçons 1905 rétention/protention/mélodie ; Heidegger SZ §65 extases + §46-53 Vorlaufen ; Pascal divertissement vs Nietzsche GS §341/§276 (+ Heidegger/Deleuze commentateurs) ; Jankélévitch irréversible/irréparable 1974 ; Arendt pardon/promesse 1958 ; McTaggart Mind 1908 séries A/B + relativité + Sénèque ; distinctions + plan)
   - [x] Raison (approfondie ENS ~2650 mots : logos/ratio — Héraclite DK B50/B1, Stoïciens, Aristote Seconds Analytiques II,19 (noûs) ; Kant tribunal Axii + primauté raison pratique CPrR + « deux choses » (conclusion) ; rationalisme/empirisme — Descartes Méd. III idées innées vs Hume copie/fourche/habitude (Enquête II, IV-VII) + Locke Essai II,1,2 + synthèse Kant A51/B75 ; Pascal finesse (« principes se sentent », Laf. 110) + trois ordres vs Hume Traité II,3,3 + objection kantienne (Fondements II, humanité comme fin) ; Nietzsche généalogie (GS §110, Vérité et mensonge 1873, Zarathoustra petite/grande raison, GM III,27) + auto-réfutation (Habermas 1985) ; Sartre CRD 1960 ; Weber É&S 1922 + « Science et vocation » 1919 ; Horkheimer/Adorno Dialektik der Aufklärung 1944 + Eclipse of Reason 1947 ; Habermas TCA 1981 ; Arendt Eichmann 1963 ; distinctions + plan)
   - [x] Religion (refondue ENS 2026-10-28, 12 923 mots, 13 sections : étymologies concurrentes *religare*/*relegere*, sens concurrents, définition substantive/fonctionnelle, 17 conceptions de Durkheim à Girard, 18 concepts, 16 œuvres localisées, 12 controverses, 5 exemples, 8 dissertations, traductions ; 71 satellites créés, 0 lien cassé)
-   - [ ] 1 notion restante (Technique)
+   - [x] Technique (refondue ENS 2026-11-10, 28 690 mots, 13 sections : §1-3 conservés et corrigés, histoire conceptuelle, 21 conceptions, 18 concepts, 18 ensembles d'œuvres, 11 controverses, 7 exemples, 7 plans, oral, traductions, réseau ; 6 satellites créés, 0 lien cassé)
+   - [x] Nature (refondue ENS 2026-11-10, 30 076 mots, 13 sections : six couches de sens, 12 problématiques, 12 distinctions, histoire en six déplacements, 18 conceptions, 18 concepts, 14 ensembles d'œuvres, 9 controverses, 7 exemples, 7 plans, oral, traductions, réseau ; 8 satellites créés, 0 lien cassé)
+   - [x] Liberté (refondue ENS 2026-11-10, 33 401 mots, 13 sections : étymologie et sept sens, 12 problématiques, 12 distinctions, histoire en cinq déplacements, 21 conceptions, 18 concepts, 14 ensembles d'œuvres, 9 controverses, 7 exemples, 7 plans, oral, traductions, réseau ; 8 satellites créés, 0 lien cassé)
+   - [x] Bonheur (complétée ENS 2026-11-10, 12 079 mots, 13 sections : §12 Traductions et §13 Réseau/lacunes ajoutés ; 6 concepts créés, 7 liens cassés résolus, 0 lien cassé)
+   - [x] Art (complétée ENS 2026-11-10, 7 968 mots, 14 sections : §13 Traductions et §14.6 lacunes ajoutés ; liens Plotin/Imagination corrigés, 0 lien cassé)
+   - [x] Etat (enrichie ENS 2026-11-13, 12 635 mots, 13 sections : §12 Traductions et §13.6 lacunes ajoutés ; Kelsen/Sieyès/Burke ; 0 ⚠️, 0 lien cassé)
+   - [x] Justice (enrichie ENS 2026-11-13, 7 279 mots, 14 sections : §13 Traductions et §14.6 lacunes ajoutés ; §5.22 justice pénale ; 0 ⚠️, 0 lien cassé)
+   - [x] 17 notions traitées (dernière : Justice, 2026-11-13)
+   - [x] Phase de mise en relation (groupes G1-G10, audit global ciblé) — première passe : `Notions/Transversalités.md`, harmonisation, liens transversaux
+   - [ ] Nettoyage des liens cassés de satellites (~109 occurrences dans 44 fiches) et création des auteurs/œuvres manquants, si utile
 
 ## Repères
 - [x] Fusionner les 2 paires de doublons (gardé `Essence - Accidentel.md` et `Objectif - Subjectif.md`, supprimé les doublons)
@@ -356,11 +555,13 @@ Tâches relancées avec consigne « écrire tôt » : Cicéron, Contrat social, 
 
 ## Session « État/Justice » — approfondissement ENS (2026-10-04)
 
+> **Mise à jour 2026-11-13.** Les notions Etat et Justice sont désormais `fait` : voir les runs en tête de `TODO.md` et la grille §4 de `CAMPAGNE.md`. Les points résiduels des fiches sont consignés dans `Notions/Etat.md` §13.6 et `Notions/Justice.md` §14.6. La phase de mise en relation a été réalisée en première passe le 2026-11-13.
+
 **Couple conceptuel traité ensemble** (choix explicite de l'utilisateur) : la justice comme fin de l'État ⇄ l'État comme institution du droit.
 
 ### Fiches centrales
 - **`Notions/Justice.md`** — refondue intégralement (frontmatter ajouté, format ENS, **5498 mots**, 13 sections : définition/étymologie (*dikē/themis*, *ius/iustitia*, *Recht* ; 3 sens : vertu / institution / idéal normatif) ; problématiques (droit naturel vs positif, juste vs légal, égalité vs équité, justice vs force, universalisme vs relativisme, justice vs bien) ; distinctions ; histoire conceptuelle (Hésiode, Anaximandre, Platon, Aristote, stoïciens/Cicéron, droit romain, Augustin/Thomas, Ockham/Grotius, contractualismes, Kant/Hegel, critiques, XXe) ; **21 grandes conceptions 5.1-5.21** [Platon, Aristote EN V, Cicéron, Augustin/Thomas, Hobbes, Locke, Rousseau, Kant, Hegel, utilitarisme, Marx, Nietzsche, Rawls, Nozick, Walzer, Sandel/MacIntyre, Kelsen, Hart, Dworkin, Sen, critique féministe] ; **§6 pont Justice-État** ; concepts associés ; œuvres/passages localisés ; controverses ; exemples ; dissertation ; oral ; réseau).
-- **`Notions/Etat.md`** — enrichie sans destruction, **9417 mots** (conceptions 5.1-5.29 ; ajouts : Bentham/Panoptique, Constant, Tocqueville, Mill, Nietzsche, Durkheim, Bourdieu, Habermas, Althusser, Popper, **§5.29 pont « la justice comme fin »**).
+- **`Notions/Etat.md`** — enrichie sans destruction, **9417 mots** (état 2026-10-04 : conceptions 5.1-5.29 ; ajouts : Bentham/Panoptique, Constant, Tocqueville, Mill, Nietzsche, Durkheim, Bourdieu, Habermas, Althusser, Popper, **§5.29 pont « la justice comme fin »**). Depuis le run du 2026-11-13, la fiche compte 32 conceptions (§5.29 Kelsen, §5.30 Sieyès, §5.31 Burke, §5.32 pont) et 12 635 mots.
 
 ### Nouvelles fiches (39)
 - **Auteurs (19)** : Benjamin Constant, Louis Althusser, Michael Walzer, Michael Sandel, Ronald Dworkin, Herbert Hart, Saint Thomas d'Aquin, Henry David Thoreau, Max Stirner, Pierre Kropotkine, Amartya Sen, Alasdair MacIntyre, Martin Luther King, Gandhi, Isaiah Berlin, Claude Lévi-Strauss, Charles Taylor (+ Rawls/Kelsen/Nozick enrichis).

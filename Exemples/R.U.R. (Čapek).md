@@ -33,7 +33,7 @@ Pièce de théâtre de Karel Čapek, créée le 25 janvier 1921 au Théâtre nat
 
 - [[Notions/Technique|Technique]] — la technique comme système autonome ; le robot comme homme réduit à sa fonction.
 - [[Notions/Travail|Travail]] — le travail comme condition de l'humanité ; l'absence de travail comme destruction.
-- [[Aliénation]] — le travail aliéné et l'absence de travail ; fiche concept à créer.
+- [[Concepts/Aliénation|Aliénation]] — le travail aliéné et l'absence de travail ; fiche concept à créer.
 - [[Notions/Conscience|Conscience]] — la conscience comme événement chez les machines.
 - [[Auteurs/Descartes|Descartes]] — l'animal-machine ; la machine qui imite l'homme.
 - [[Auteurs/Marx|Marx]] — le travail comme essence de l'homme (fiche à créer).

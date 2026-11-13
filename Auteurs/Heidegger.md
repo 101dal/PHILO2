@@ -7,7 +7,7 @@ tags: [phénoménologie, ontologie, technique, XXe siècle]
 
 ## 1. Repères biographiques et situation intellectuelle
 
-Né à Messkirch (Bade) en 1889 dans une famille catholique modeste, destiné d'abord à la théologie, Heidegger étudie à Fribourg-en-Brisgau, où il devient l'assistant d'[[Husserl]] (1919) — le fondateur de la phénoménologie, dont il sera le successeur à la chaire de Fribourg en 1928. *Sein und Zeit* (*Être et temps*, 1927) paraît dans le *Jahrbuch* husserlien, avec une dédicace à Husserl (dédicace retirée en 1941, rétablie ensuite). Habilité en 1915, professeur à Marbourg (1923-1928) puis Fribourg, il est **recteur de l'université de Fribourg du 21 avril 1933 à avril 1934**, adhère au parti nazi (mai 1933) et prononce le discours de rectorat (« L'auto-affirmation de l'université allemande », 27 mai 1933). Il démissionne en 1934, reste membre du parti jusqu'en 1945, est interdit d'enseignement par la commission d'épuration (1946-1951), puis réhabilité comme professeur émérite. Il meurt en 1976.
+Né à Messkirch (Bade) en 1889 dans une famille catholique modeste, destiné d'abord à la théologie, Heidegger étudie à Fribourg-en-Brisgau, où il devient l'assistant d'[[Auteurs/Husserl|Husserl]] (1919) — le fondateur de la phénoménologie, dont il sera le successeur à la chaire de Fribourg en 1928. *Sein und Zeit* (*Être et temps*, 1927) paraît dans le *Jahrbuch* husserlien, avec une dédicace à Husserl (dédicace retirée en 1941, rétablie ensuite). Habilité en 1915, professeur à Marbourg (1923-1928) puis Fribourg, il est **recteur de l'université de Fribourg du 21 avril 1933 à avril 1934**, adhère au parti nazi (mai 1933) et prononce le discours de rectorat (« L'auto-affirmation de l'université allemande », 27 mai 1933). Il démissionne en 1934, reste membre du parti jusqu'en 1945, est interdit d'enseignement par la commission d'épuration (1946-1951), puis réhabilité comme professeur émérite. Il meurt en 1976.
 
 Le nazisme de Heidegger est un **fait historique établi** (adhésion au parti, rectorat, discours de rectorat, activités de propagande en 1933-1934, maintien de la carte du parti) et une **controverse philosophique permanente** : révélé publiquement par Victor Farías (*Heidegger et le nazisme*, 1987), débattu par Habermas, Levinas, Derrida, Faye (*Heidegger, l'introduction du nazisme dans la philosophie*, 2005) et les éditeurs des *Cahiers noirs* (2014 sqq.), où des passages antisémites ont été identifiés. La question — le nazisme est-il un accident biographique ou est-il lié à la pensée ? — reste ouverte ; la fiche le mentionne factuellement sans trancher (voir §8).
 
@@ -21,7 +21,7 @@ Pour poser la question, il faut partir de l'étant qui **interroge** l'être : l
 
 ### 3.1 Être-au-monde (*In-der-Welt-sein*)
 
-*Être et temps*, division 1 (§9-44). Le Dasein n'est pas un sujet face à des objets : son être est **être-au-monde** — structure unitaire où le « au » (*bei*) désigne la familiarité avec le monde, non la localisation spatiale d'un sujet dans un contenant. Contre [[Descartes]] (le sujet pensant face à l'étendue) et contre la tradition (l'âme dans le corps), Heidegger affirme que le Dasein n'a pas à sortir de son intériorité pour atteindre le monde : il est **toujours déjà** au monde. Le monde n'est pas la somme des objets : c'est la **totalité de renvois** (*Verweisungszusammenhang*) dans laquelle les étants se signifient mutuellement — le marteau renvoie au clou, au bois, à la maison, à l'habiter.
+*Être et temps*, division 1 (§9-44). Le Dasein n'est pas un sujet face à des objets : son être est **être-au-monde** — structure unitaire où le « au » (*bei*) désigne la familiarité avec le monde, non la localisation spatiale d'un sujet dans un contenant. Contre [[Auteurs/Descartes|Descartes]] (le sujet pensant face à l'étendue) et contre la tradition (l'âme dans le corps), Heidegger affirme que le Dasein n'a pas à sortir de son intériorité pour atteindre le monde : il est **toujours déjà** au monde. Le monde n'est pas la somme des objets : c'est la **totalité de renvois** (*Verweisungszusammenhang*) dans laquelle les étants se signifient mutuellement — le marteau renvoie au clou, au bois, à la maison, à l'habiter.
 
 ### 3.2 L'outil et la disponibilité (*Zuhandenheit* / *Vorhandenheit*)
 
@@ -53,7 +53,7 @@ L'authenticité culmine dans la **résolution anticipatrice** (*vorlaufende Ents
 
 ### 6.1 La conférence « La question de la technique »
 
-Conférence prononcée le **1er décembre 1953** à Munich (académie Bavaroise des Beaux-Arts, dans le cycle « L'art dans l'âge technique »), publiée dans *Vorträge und Aufsätze* (1954), traduite en français dans *Essais et conférences* (Gallimard, 1958, trad. A. Préau). Localisation vérifiable.
+Conférence prononcée le **18 novembre 1953** à Munich (académie Bavaroise des Beaux-Arts, dans le cycle « L'art dans l'âge technique » — plusieurs notices donnent le 1er décembre), reprenant la deuxième des conférences de Brême de 1949 (*Das Gestell*), publiée dans *Vorträge und Aufsätze* (1954), traduite en français dans *Essais et conférences* (Gallimard, 1958, trad. A. Préau).
 
 ### 6.2 L'essence de la technique n'est rien de technique
 
@@ -112,14 +112,14 @@ La fiche ne tranche pas : la controverse est ouverte. Ce qui est établi : les f
 
 ## 11. Relations aux auteurs
 
-- **[[Husserl]]** : élève puis transformation (voir §7).
+- **[[Auteurs/Husserl|Husserl]]** : élève puis transformation (voir §7).
 - **[[Auteurs/Hannah Arendt|Arendt]]** : élève (1924-1926), liaison personnelle, puis critique. Arendt retourne l'Être-et-temps : le Dasein heideggérien est un être **seul** (être-pour-la-mort individualise), tandis que la condition humaine est la **pluralité** ; le monde heideggérien est un horizon de souci, tandis que le monde arendtien est un **espace public**. Arendt voit dans le rectorat le symptôme de la confusion entre pensée et action : le philosophe qui veut « agir » par la pensée devient tyrannique.
-- **[[Descartes]]** : critique du sujet pensant (le Dasein n'est pas une res cogitante), de la primauté de la connaissance théorique, de la vérité comme certitude.
-- **[[Kant]]** : lecture de la Critique de la raison pure comme ontologie finie (le temps comme forme de l'intuition), mais critique du subjectivisme transcendantal.
-- **[[Nietzsche]]** : lecture comme « dernier métaphysicien » (la volonté de puissance comme dernier mode de l'être) — lecture contestée mais structurante pour la pensée de l'être.
-- **[[Sartre]]** : Sartre reprend l'analyse du Dasein (conscience, projet, néant) mais la sécularise en philosophie de la liberté ; Heidegger critique l'existentialisme sartrien dans la *Lettre sur l'humanisme* (l'humanisme comme métaphysique de la subjectivité).
-- **[[Aristote]]** : reprise de la question de l'être (être comme acte), de la praxis, de la phronèsis — mais destruction du téléologisme.
-- **[[Spinoza]]**, **[[Hume]]**, **[[Rousseau]]** : moins centraux.
+- **[[Auteurs/Descartes|Descartes]]** : critique du sujet pensant (le Dasein n'est pas une res cogitante), de la primauté de la connaissance théorique, de la vérité comme certitude.
+- **[[Auteurs/Kant|Kant]]** : lecture de la Critique de la raison pure comme ontologie finie (le temps comme forme de l'intuition), mais critique du subjectivisme transcendantal.
+- **[[Auteurs/Nietzsche|Nietzsche]]** : lecture comme « dernier métaphysicien » (la volonté de puissance comme dernier mode de l'être) — lecture contestée mais structurante pour la pensée de l'être.
+- **[[Auteurs/Sartre|Sartre]]** : Sartre reprend l'analyse du Dasein (conscience, projet, néant) mais la sécularise en philosophie de la liberté ; Heidegger critique l'existentialisme sartrien dans la *Lettre sur l'humanisme* (l'humanisme comme métaphysique de la subjectivité).
+- **[[Auteurs/Aristote|Aristote]]** : reprise de la question de l'être (être comme acte), de la praxis, de la phronèsis — mais destruction du téléologisme.
+- **[[Auteurs/Spinoza|Spinoza]]**, **[[Auteurs/Hume|Hume]]**, **[[Auteurs/Rousseau|Rousseau]]** : moins centraux.
 
 ## 12. Pour la dissertation
 
