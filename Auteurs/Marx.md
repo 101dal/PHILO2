@@ -92,8 +92,8 @@ Deux lectures de Marx s'affrontent au XXᵉ siècle :
 
 ## 12. Références croisées
 
-- **Notions** : [[Notions/Travail|Travail]], [[Notions/Justice|Justice]] (critique de l'exploitation), [[Notions/Etat|État]] (instrument de classe), [[Notions/Liberté|Liberté]] (émancipation), [[Histoire]] (matérialisme historique), [[Notions/Désir]] (besoin et consommation).
-- **Auteurs** : [[Auteurs/Hegel|Hegel]] (dialectique retournée), [[Auteurs/Kant|Kant]] (le mot « critique »), [[Auteurs/Descartes|Descartes]] (matérialisme contre dualisme), [[Auteurs/Sartre|Sartre]] (engagement, reprise de Marx), [[Freud]] (l'inconscient social — Althusser rapprochera idéologie et inconscient).
+- **Notions** : [[Notions/Travail|Travail]], [[Notions/Justice|Justice]] (critique de l'exploitation), [[Notions/Etat|État]] (instrument de classe), [[Notions/Liberté|Liberté]] (émancipation), Histoire (matérialisme historique), [[Concepts/Désir|Désir]] (besoin et consommation).
+- **Auteurs** : [[Auteurs/Hegel|Hegel]] (dialectique retournée), [[Auteurs/Kant|Kant]] (le mot « critique »), [[Auteurs/Descartes|Descartes]] (matérialisme contre dualisme), [[Auteurs/Sartre|Sartre]] (engagement, reprise de Marx), [[Auteurs/Freud|Freud]] (l'inconscient social — Althusser rapprochera idéologie et inconscient).
 
 ## 13. À retenir (l'essentiel)
 

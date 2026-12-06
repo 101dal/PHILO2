@@ -27,7 +27,7 @@ Recueil en prose d'Arthur Rimbaud, composé en 1873 à Londres et Bruxelles, pub
 
 **2. L'ironie comme forme de la lucidité.** Le livre est une auto-dénonciation : Rimbaud se montre comme le coupable de sa propre aventure. L'exemple permet de penser l'ironie non comme un procédé rhétorique mais comme une **position philosophique** : dire sa propre faute pour la désamorcer. On peut mobiliser [[Auteurs/Kierkegaard|Kierkegaard]] (l'ironie comme stade de la vie, fiche à créer) : Rimbaud pratique une ironie existentielle — il se moque de lui-même au moment où il dit le plus vrai.
 
-**3. La modernité comme impératif impossible.** « Il faut absolument être moderne » est une thèse sur le temps : la modernité n'est pas un état atteignable, c'est une *tâche* qui se déplace à mesure qu'on l'accomplit. L'exemple permet de discuter la notion de modernité : elle n'est pas une époque mais une exigence — et cette exigence est destructrice (Rimbaud cesse d'écrire *parce qu'il* est moderne). On peut mobiliser [[Auteurs/Baudelaire|Baudelaire]] (fiche à créer : la modernité comme « le transitoire, le fugitif, le contingent ») : Rimbaud radicalise Baudelaire jusqu'à l'auto-destruction.
+**3. La modernité comme impératif impossible.** « Il faut absolument être moderne » est une thèse sur le temps : la modernité n'est pas un état atteignable, c'est une *tâche* qui se déplace à mesure qu'on l'accomplit. L'exemple permet de discuter la notion de modernité : elle n'est pas une époque mais une exigence — et cette exigence est destructrice (Rimbaud cesse d'écrire *parce qu'il* est moderne). On peut mobiliser Baudelaire (fiche à créer : la modernité comme « le transitoire, le fugitif, le contingent ») : Rimbaud radicalise Baudelaire jusqu'à l'auto-destruction.
 
 **4. La poésie comme échec de la vérité.** « La vraie vie est absente » : la poésie devait produire la vie authentique (le voyant « se fait voyant par un long, immense et raisonné dérèglement de tous les sens ») ; elle échoue. L'exemple permet de discuter la thèse de l'art comme révélation : Rimbaud est le cas limite — celui qui a *essayé* le plus radical et qui constate l'échec. C'est une objection interne à la conception visionnaire de l'art, formulée par son propre théoricien.
 
@@ -39,7 +39,7 @@ Recueil en prose d'Arthur Rimbaud, composé en 1873 à Londres et Bruxelles, pub
 - [[Notions/Religion|Religion]] — la rupture avec la tradition chrétienne ; l'enfer comme catégorie vécue.
 - [[Auteurs/Sartre|Sartre]] — la liberté comme condamnation ; l'échec de la pure négation.
 - [[Auteurs/Kierkegaard|Kierkegaard]] — l'ironie existentielle (fiche à créer).
-- [[Auteurs/Baudelaire|Baudelaire]] — la modernité comme transitoire (fiche à créer).
+- Baudelaire — la modernité comme transitoire (fiche à créer).
 
 ## Pourquoi cet exemple plutôt qu'un autre
 

@@ -41,7 +41,7 @@ L'**ataraxie** (ἀταραξία) est, dans la philosophie hellénistique, l'**
 
 ## Réseau
 
-- [[Auteurs/Épictète|Épictète]] (stoïcisme, apatheia, comparé) ; [[Épicure]] ; [[Pyrrhon]] ; [[Sextus Empiricus]] ; [[Cicéron]] (source) ; [[Aristote]] (opposition eudaimonia) ; [[Auteurs/Descartes|Descartes]] (provisoire et tranquillité d'esprit, *Discours de la méthode*, III — ⚠️ à vérifier pour la localisation exacte).
+- [[Auteurs/Épictète|Épictète]] (stoïcisme, apatheia, comparé) ; [[Auteurs/Épicure|Épicure]] ; Pyrrhon ; [[Auteurs/Sextus Empiricus|Sextus Empiricus]] ; [[Auteurs/Cicéron|Cicéron]] (source) ; [[Auteurs/Aristote|Aristote]] (opposition eudaimonia) ; [[Auteurs/Descartes|Descartes]] (provisoire et tranquillité d'esprit, *Discours de la méthode*, III — ⚠️ à vérifier pour la localisation exacte).
 - [[Notions/Bonheur|Bonheur]] (notion du programme — l'ataraxie en est la thèse épicurienne) ; [[Notions/Liberté|Liberté]] (liberté intérieure, indépendance des désirs) ; [[Notions/Raison|Raison]] (la physique comme thérapeutique) ; [[Notions/Conscience|Conscience]] (la suspension du jugement).
 - [[Concepts/Eudaimonia|Eudaimonia]] (opposition directe) ; [[Concepts/Conatus|Conatus]] (si créé — désir et tranquillité chez Spinoza, comparé).
 - Œuvres : [[Œuvres/Lettre à Ménécée|Lettre à Ménécée]] (si créée).

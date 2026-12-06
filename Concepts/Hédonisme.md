@@ -52,10 +52,10 @@ S'y ajoute la distinction entre hédonisme **quantitatif** (Aristippe, Bentham :
 
 ## Réseau
 
-- Auteurs : [[Auteurs/Aristippe de Cyrène|Aristippe de Cyrène]] · [[Auteurs/Épicure|Épicure]] · [[Auteurs/Bentham|Bentham]] · [[Auteurs/Mill|Mill]] · [[Auteurs/Platon|Platon]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Nozick|Nozick]] (si créée) · [[Auteurs/G. E. Moore|Moore]] (si créée).
+- Auteurs : [[Auteurs/Aristippe de Cyrène|Aristippe de Cyrène]] · [[Auteurs/Épicure|Épicure]] · [[Auteurs/Bentham|Bentham]] · [[Auteurs/Mill|Mill]] · [[Auteurs/Platon|Platon]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Nozick|Nozick]] (si créée) · Moore (si créée).
 - Concepts : [[Concepts/Ataraxie|Ataraxie]] (le plaisir stable épicurien) · [[Concepts/Désir|Désir]] · [[Concepts/Eudémonisme|Eudémonisme]] · [[Concepts/Eudaimonia|Eudaimonia]] · [[Concepts/Utilitarisme|Utilitarisme]] · [[Concepts/Machine à expériences|Machine à expériences]].
-- Notions : [[Notions/Bonheur|Bonheur]] (notion du programme) · [[Notions/Plaisir|Plaisir]] (si créée) · [[Notions/Morale|Morale]] (si créée) · [[Notions/Liberté|Liberté]] (l'esclave de ses plaisirs, contre-modèle chez Épicure et Aristippe).
-- Œuvres : [[Œuvres/Lettre à Ménécée|Lettre à Ménécée]] (si créée) · [[Œuvres/L'Utilitarisme|L'Utilitarisme]] (si créée).
+- Notions : [[Notions/Bonheur|Bonheur]] (notion du programme) · Plaisir (si créée) · Morale (si créée) · [[Notions/Liberté|Liberté]] (l'esclave de ses plaisirs, contre-modèle chez Épicure et Aristippe).
+- Œuvres : [[Œuvres/Lettre à Ménécée|Lettre à Ménécée]] (si créée) · L'Utilitarisme (si créée).
 
 ## Utilisation à l'oral
 

@@ -77,5 +77,5 @@ Le cœur de la Troisième Méditation est un argument de *causalité* appliqué 
 - **Œuvre sœur** : [[Œuvres/Discours de la méthode|Discours de la méthode]] (1637) — version narrative du même fondement.
 - **En amont** : la scolastique (dédicace à la Sorbonne), Augustin (le « si fallor, sum » de *La Cité de Dieu*, XI, 26 — antécédent du cogito que Descartes reconnaît), la mathématique.
 - **En aval** : [[Auteurs/Spinoza|Spinoza]] (le Dieu substance des Méd. III et V transformé), Malebranche, [[Auteurs/Kant|Kant]] (le cogito transformé en aperception, la critique des preuves de Dieu), Husserl (la réduction comme doute radical), Levinas (l'idée d'infini), la philosophie de l'esprit (le problème corps-esprit).
-- **Notions** : [[Notions/Vérité|Vérité]], [[Notions/Conscience|Conscience]], [[Notions/Raison|Raison]], [[Notions/Réel|Réel]].
-- **Concepts** : [[Cogito]], [[Idée innée]], [[Substance]], [[Union substantielle]] (fiches à venir sauf [[Cogito]]).
+- **Notions** : [[Notions/Vérité|Vérité]], [[Notions/Conscience|Conscience]], [[Notions/Raison|Raison]], Réel.
+- **Concepts** : [[Concepts/Cogito|Cogito]], Idée innée, [[Concepts/Substance|Substance]], Union substantielle (fiches à venir sauf [[Concepts/Cogito|Cogito]]).

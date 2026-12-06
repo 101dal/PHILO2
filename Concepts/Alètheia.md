@@ -51,7 +51,7 @@ Il faut distinguer deux Aristote. L'Aristote de la *Métaphysique* (Δ, 7, 1017a
 
 ## Réseau
 
-[[Notions/Vérité]] · [[Notions/Science]] · [[Notions/Art]] (vérité mise à l'œuvre) · [[Notions/Langage]] (le langage comme demeure du dévoilement) · [[Mimésis]] (deux théories du rapport à l'apparence) · [[Cogito]] (certitude subjective vs dévoilement ontologique) · [[Durée]] (événement vs mesure) · [[Heidegger]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Descartes|Descartes]] · [[Husserl]] · [[Tugendhat]]
+[[Notions/Vérité]] · [[Notions/Science]] · [[Notions/Art]] (vérité mise à l'œuvre) · [[Notions/Langage]] (le langage comme demeure du dévoilement) · [[Concepts/Mimésis|Mimésis]] (deux théories du rapport à l'apparence) · [[Concepts/Cogito|Cogito]] (certitude subjective vs dévoilement ontologique) · [[Concepts/Durée|Durée]] (événement vs mesure) · [[Auteurs/Heidegger|Heidegger]] · [[Auteurs/Aristote|Aristote]] · [[Auteurs/Descartes|Descartes]] · [[Auteurs/Husserl|Husserl]] · Tugendhat
 
 ## Utilisation à l'oral
 

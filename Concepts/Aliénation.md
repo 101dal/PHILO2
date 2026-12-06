@@ -63,7 +63,7 @@ La tradition reprend le concept : Lukács (*Histoire et conscience de classe*, 1
 
 ## Réseau
 
-[[Notions/Travail]] · [[Notions/Liberté]] · [[Notions/Etat|État]] · [[Notions/Conscience]] · [[Autonomie]] (l'aliénation comme hétéronomie socialisée) · [[Mauvaise foi]] (la dépossession intime) · [[Volonté générale]] (aliéner ou non sa liberté au corps politique) · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Hegel]] · [[Marx]] · [[Lukács]] · [[Sartre]] · [[Adorno]]
+[[Notions/Travail]] · [[Notions/Liberté]] · [[Notions/Etat|État]] · [[Notions/Conscience]] · [[Concepts/Autonomie|Autonomie]] (l'aliénation comme hétéronomie socialisée) · [[Concepts/Mauvaise foi|Mauvaise foi]] (la dépossession intime) · [[Concepts/Volonté générale|Volonté générale]] (aliéner ou non sa liberté au corps politique) · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Hegel|Hegel]] · [[Auteurs/Marx|Marx]] · Lukács · [[Auteurs/Sartre|Sartre]] · [[Auteurs/Adorno|Adorno]]
 
 ## Utilisation à l'oral
 

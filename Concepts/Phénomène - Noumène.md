@@ -40,7 +40,7 @@ Le **phénomène** (φαινόμενον, « ce qui apparaît ») est, chez [[Au
 
 ## Réseau
 
-- [[Auteurs/Kant|Kant]] ; [[Hegel]] (critique) ; [[Husserl]] (abandon du noumène) ; [[Platon]] (opposition : Idée vs noumène) ; [[Auteurs/Hume|Hume]] (scepticisme, point de départ kantien) ; [[Auteurs/Descartes|Descartes]] (le doute cartésien comme préparation de la question du noumène) ; [[Auteurs/Spinoza|Spinoza]] (opposition : la substance est connaissable chez Spinoza, non chez Kant).
+- [[Auteurs/Kant|Kant]] ; [[Auteurs/Hegel|Hegel]] (critique) ; [[Auteurs/Husserl|Husserl]] (abandon du noumène) ; [[Auteurs/Platon|Platon]] (opposition : Idée vs noumène) ; [[Auteurs/Hume|Hume]] (scepticisme, point de départ kantien) ; [[Auteurs/Descartes|Descartes]] (le doute cartésien comme préparation de la question du noumène) ; [[Auteurs/Spinoza|Spinoza]] (opposition : la substance est connaissable chez Spinoza, non chez Kant).
 - [[Notions/Vérité|Vérité]] (notion du programme — la distinction phénomène/noumène en est la thèse kantienne centrale) ; [[Notions/Science|Science]] (les limites de la connaissance scientifique) ; [[Notions/Liberté|Liberté]] (la liberté comme noumène) ; [[Notions/Raison|Raison]] (la critique de la raison par elle-même) ; [[Notions/Conscience|Conscience]] (le sujet transcendantal).
 - [[Concepts/Dialectique|Dialectique]] (postérité critique de Hegel) ; [[Concepts/Cogito|Cogito]] (si créé — le sujet transcendantal kantien vs le cogito cartésien).
 - Œuvres : [[Œuvres/Critique de la raison pure|Critique de la raison pure]] (si créée).

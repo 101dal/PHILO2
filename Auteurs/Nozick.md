@@ -11,9 +11,9 @@ Né le 16 novembre 1938 à Brooklyn, mort le 23 janvier 2002 à Cambridge (Massa
 
 Trois coordonnées :
 
-1. **Méthode analytique.** Nozick procède par expériences de pensée (Wilt Chamberlain, « demoktesis », « conte de l'esclave » ⚠️ À vérifier pour la localisation), par réfutation des alternatives et par « explications » : montrer qu'une institution a pu naître sans violer les droits tient lieu de justification. ASU relève d'une explication par la « main invisible » au sens de [[Auteurs/Hayek|Hayek]] ⚠️ — ordre produit par les actions humaines sans avoir été conçu par personne.
+1. **Méthode analytique.** Nozick procède par expériences de pensée (Wilt Chamberlain, « demoktesis », « conte de l'esclave » ⚠️ À vérifier pour la localisation), par réfutation des alternatives et par « explications » : montrer qu'une institution a pu naître sans violer les droits tient lieu de justification. ASU relève d'une explication par la « main invisible » au sens de Hayek ⚠️ — ordre produit par les actions humaines sans avoir été conçu par personne.
 2. **Héritage lockéen radicalisé.** Droits naturels (vie, liberté, propriété) antérieurs à l'État ; de [[Auteurs/Locke|Locke]], Nozick retient l'état de nature, la propriété de soi et la clause de l'appropriation — poussés jusqu'à un État réduit à la protection.
-3. **Double front.** Contre l'égalitarisme de Rawls (et l'utilitarisme de [[Auteurs/Mill|Mill]] et [[Auteurs/Bentham|Bentham]] en amont) : la redistribution viole les droits ; contre l'anarchisme de Rothbard ⚠️ ([[Auteurs/Rothbard|Rothbard]], à créer) : l'État minimal, lui, est justifiable. ASU occupe cet intervalle — plus qu'aucun anarchisme, moins que l'État-providence.
+3. **Double front.** Contre l'égalitarisme de Rawls (et l'utilitarisme de [[Auteurs/Mill|Mill]] et [[Auteurs/Bentham|Bentham]] en amont) : la redistribution viole les droits ; contre l'anarchisme de Rothbard ⚠️ (Rothbard, à créer) : l'État minimal, lui, est justifiable. ASU occupe cet intervalle — plus qu'aucun anarchisme, moins que l'État-providence.
 
 Par la suite, Nozick délaisse la politique pour la métaphysique (*Philosophical Explanations*, 1981 ; *The Examined Life*, 1989 ; *The Nature of Rationality*, 1993 ; *Invariances*, 2001), jugeant sa position libertarienne « sérieusement inadéquate » ⚠️.
 
@@ -39,7 +39,7 @@ Est juste une distribution qui résulte d'une chaîne de titres légitimes — n
 
 Deux corollaires :
 
-- **Auto-propriété** ([[Concepts/Auto-propriété|Auto-propriété]], à créer). Chacun est propriétaire de sa personne — corps, talents, travail. D'où la critique du « fonds commun » : traiter les talents comme un actif collectif, c'est disposer des personnes. Voir [[Repères/Propriété - possession|Propriété - possession]].
+- **Auto-propriété** (Auto-propriété, à créer). Chacun est propriétaire de sa personne — corps, talents, travail. D'où la critique du « fonds commun » : traiter les talents comme un actif collectif, c'est disposer des personnes. Voir [[Repères/Propriété - possession|Propriété - possession]].
 - **Clause lockéenne affaiblie.** L'appropriation n'est juste que si elle « n'aggrave pas la situation d'autrui » : Nozick reprend le *proviso* de Locke (« assez et aussi bon »), en propose une lecture faible (comparaison avec l'état sans appropriation) et reconnaît ne pas en donner la formulation rigoureuse ⚠️ (ASU, chap. 7).
 
 **Rectification et aveu.** Nozick admet que la rectification des injustices passées est « le plus difficile » et qu'il n'en fournit pas la théorie ⚠️ (ASU, p. 152-153). Sa théorie ne dit donc pas immédiatement ce qui est dû dans un monde saturé de conquêtes et de spoliations : elle rend l'application réelle de la justice historique indéterminée — lacune plutôt que conservatisme.
@@ -94,7 +94,7 @@ Sont exclues : la **redistribution** (transférer par contrainte ce qu'un autre 
 ## 10. Postérité
 
 - **Libertarianisme philosophique.** ASU en est la matrice académique : théorie des titres, auto-propriété, contraintes d'action sont devenues le vocabulaire standard du débat sur la justice. Influence sur la mouvance libertarienne américaine ; Nozick a lui-même marqué ses distances ⚠️.
-- **École autrichienne et libéralisme classique** : la main invisible vient de [[Auteurs/Hayek|Hayek]] ⚠️ ; Nozick est proche de la tradition Mises-Hayek-Rothbard, dont il refuse la version anarcho-capitaliste (l'État minimal est justifié, donc l'anarchie ne l'est pas). Dialogue aussi avec Milton Friedman (*Capitalism and Freedom*, 1962 ⚠️) et le choix public.
+- **École autrichienne et libéralisme classique** : la main invisible vient de Hayek ⚠️ ; Nozick est proche de la tradition Mises-Hayek-Rothbard, dont il refuse la version anarcho-capitaliste (l'État minimal est justifié, donc l'anarchie ne l'est pas). Dialogue aussi avec Milton Friedman (*Capitalism and Freedom*, 1962 ⚠️) et le choix public.
 - **Critiques** : rawlsiens (les circonstances structurelles comptent) ; communautariens (Sandel, Walzer ⚠️) ; marxistes (travail, exploitation, classe) ; G. A. Cohen (auto-propriété conservée, appropriation illimitée du monde rejetée) ; libertariens de gauche (Steiner, Vallentyne, Otsuka ⚠️) ; critiques de la domination privée (employeur, entreprise), pour qui l'État minimal ne voit de menace que dans l'État ⚠️.
 - **Dans l'œuvre de Nozick** : tournant métaphysique et recul sur le libertarisme (*The Examined Life*, 1989 ⚠️).
 

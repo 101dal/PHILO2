@@ -77,4 +77,4 @@ Aristippe naît à **Cyrène** (colonie grecque de Libye, actuelle Shahhat) vers
 - [[Auteurs/Épicure|Épicure]] — l'hédonisme rival : plaisir stable contre plaisir présent.
 - [[Auteurs/Platon|Platon]] — le *Gorgias* : la réfutation de l'hédonisme radical (Callicles).
 - [[Auteurs/Aristote|Aristote]] — la critique du plaisir comme vie de bête (EN I, 5).
-- [[Notions/Bonheur|Bonheur]], [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Ataraxie|Ataraxie]], [[Notions/Désir|Désir]] (fiche à créer).
+- [[Notions/Bonheur|Bonheur]], [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Ataraxie|Ataraxie]], [[Concepts/Désir|Désir]] (fiche à créer).

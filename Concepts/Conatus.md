@@ -55,7 +55,7 @@ Leibniz reprend le conatus dans ses écrits de dynamique (dès la *Theoria motus
 
 ## Réseau
 
-[[Notions/Nature]] · [[Notions/Bonheur]] · [[Notions/Conscience]] · [[Autonomie]] (conatus assumé vs loi donnée) · [[Aliénation]] · [[Auteurs/Spinoza|Spinoza]] · [[Auteurs/Descartes|Descartes]] · [[Auteurs/Hume|Hume]] · [[Hobbes]] · [[Leibniz]] · [[Bergson]] · [[Freud]] · [[Auteurs/Nietzsche|Nietzsche]] (puissance comme catégorie centrale, héritée contre la morale)
+[[Notions/Nature]] · [[Notions/Bonheur]] · [[Notions/Conscience]] · [[Concepts/Autonomie|Autonomie]] (conatus assumé vs loi donnée) · [[Concepts/Aliénation|Aliénation]] · [[Auteurs/Spinoza|Spinoza]] · [[Auteurs/Descartes|Descartes]] · [[Auteurs/Hume|Hume]] · [[Auteurs/Hobbes|Hobbes]] · [[Auteurs/Leibniz|Leibniz]] · [[Auteurs/Bergson|Bergson]] · [[Auteurs/Freud|Freud]] · [[Auteurs/Nietzsche|Nietzsche]] (puissance comme catégorie centrale, héritée contre la morale)
 
 ## Utilisation à l'oral
 

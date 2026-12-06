@@ -31,7 +31,7 @@ La définition canonique se trouve dans *Esquisse d'une théorie de la pratique*
 
 L'habitus est fait de **schèmes** : schèmes de perception (voir telle chose comme vulgaire ou distinguée), d'appréciation (classer), d'action (marche, posture, accent). Il faut le distinguer de deux réductions symétriques :
 
-- **contre le mécanisme** (Sartre le taxera de déterminisme : *voir [[Sartre]]*) : l'habitus n'est pas un programme ; il est **inventif** dans les limites de ses dispositions — il génère des conduites inédites adaptées à des situations inédites ;
+- **contre le mécanisme** (Sartre le taxera de déterminisme : *voir [[Auteurs/Sartre|Sartre]]*) : l'habitus n'est pas un programme ; il est **inventif** dans les limites de ses dispositions — il génère des conduites inédites adaptées à des situations inédites ;
 - **contre le rationalisme** (l'agent calculant maximisant de la théorie économique) : la plupart des pratiques ne sont pas des choix calculés mais des **prises de position ajustées** par le sens pratique.
 
 *Cf. [[Concepts/Habitus|Habitus]] pour le développement conceptuel complet.*
@@ -99,7 +99,7 @@ Sous-titre : *Critique sociale du jugement* — le titre vise explicitement Kant
 
 ### La déconstruction de Kant
 
-Kant, dans la *Critique de la faculté de juger* (1790), analyse le jugement de goût comme jugement **désintéressé** prétendant à une **universalité subjective** fondée sur le *sensus communis* (CJF, § 28 pour le sensus communis ; § 1-22 pour l'analyse du beau — *cf. [[Kant]]*). Bourdieu retourne chaque terme :
+Kant, dans la *Critique de la faculté de juger* (1790), analyse le jugement de goût comme jugement **désintéressé** prétendant à une **universalité subjective** fondée sur le *sensus communis* (CJF, § 28 pour le sensus communis ; § 1-22 pour l'analyse du beau — *cf. [[Auteurs/Kant|Kant]]*). Bourdieu retourne chaque terme :
 
 1. **Le désintéressement est une position de classe** : la « pureté » du goût (aimer l'art pour l'art, refuser la fonction) n'est accessible qu'à ceux qui peuvent se permettre la distance à la nécessité économique. Le goût « pur » est le luxe de l'aisance ; le goût « barbare » du populaire est une soumission à la nécessité, non un défaut de faculté.
 2. **L'universalité prétendue est une imposture** : quand je dis « c'est beau », je prétends parler au nom de tous ; or cette prétention masque une **affirmation de supériorité** — mon goût vaut comme norme parce que ma position sociale le garantit. La « sociabilité » kantienne du jugement de goût est en réalité une **sociologie** : le jugement esthétique est un acte de distinction sociale, vérifiable empiriquement (les corrélations entre position de classe et styles de goût établies par les enquêtes de *La Distinction*).
@@ -125,7 +125,7 @@ Thèses vérifiables :
 
 ## 7. Sociologie réflexive
 
-Dernier pilier : le sociologue est lui-même dans un champ (le champ scientifique) et son habitus de classe et de champ informe ses catégories. La **réflexivité** bourdieusienne n'est pas l'introspection : c'est l'objectivation **de l'objectivant** — prendre pour objet les conditions sociales de production de la sociologie elle-même (*Science de la science et réflexivité*, 2001). Différence avec Sartre et avec la philosophie du sujet : la réflexivité n'est pas conscience de soi, mais **objectivation des conditions sociales** de la conscience de soi. *Cf. [[Notions/Conscience|Conscience]], [[Sartre]]*.
+Dernier pilier : le sociologue est lui-même dans un champ (le champ scientifique) et son habitus de classe et de champ informe ses catégories. La **réflexivité** bourdieusienne n'est pas l'introspection : c'est l'objectivation **de l'objectivant** — prendre pour objet les conditions sociales de production de la sociologie elle-même (*Science de la science et réflexivité*, 2001). Différence avec Sartre et avec la philosophie du sujet : la réflexivité n'est pas conscience de soi, mais **objectivation des conditions sociales** de la conscience de soi. *Cf. [[Notions/Conscience|Conscience]], [[Auteurs/Sartre|Sartre]]*.
 
 ---
 
@@ -140,7 +140,7 @@ Dernier pilier : le sociologue est lui-même dans un champ (le champ scientifiqu
 
 ## 9. Relations et usage en dissertation
 
-- **Influences** : Pascal (le titre *Méditations pascaliennes* l'assume — la « raison des effets », la puissance des apparences), Marx (lutte et capital, généralisés), Weber (légitimité, champ religieux), Merleau-Ponty (le corps propre, socialisé en habitus — *cf. [[Merleau-Ponty]]*), Lévi-Strauss (règles, contre lesquelles l'habitus est pensé comme sens pratique).
+- **Influences** : Pascal (le titre *Méditations pascaliennes* l'assume — la « raison des effets », la puissance des apparences), Marx (lutte et capital, généralisés), Weber (légitimité, champ religieux), Merleau-Ponty (le corps propre, socialisé en habitus — *cf. [[Auteurs/Merleau-Ponty|Merleau-Ponty]]*), Lévi-Strauss (règles, contre lesquelles l'habitus est pensé comme sens pratique).
 - **Oppositions** : Kant (goût), Sartre (liberté et conscience), Rawls (justice), théorie du choix rationnel, Saussure/Chomsky (langage).
 - **Notions** : [[Notions/Art|Art]] (goût et distinction), [[Notions/Langage|Langage]] (pouvoir symbolique), [[Notions/Justice|Justice]] (mérite scolaire), [[Notions/Travail|Travail]] (capital), [[Notions/Conscience|Conscience]] (préconscient social).
 - **Concepts** : [[Concepts/Habitus|Habitus]], [[Concepts/Aliénation|Aliénation]] (la méconnaissance comme forme moderne), [[Concepts/Volonté générale|Volonté générale]] (critique de la volonté abstraite).

@@ -24,7 +24,7 @@ Dans la *Méditation seconde*, les hommes « vus de la fenêtre » : « je vois 
 
 ### Hegel : la reconnaissance
 
-Dans la dialectique du maître et de l'esclave, la conscience de soi ne devient telle qu'en étant **reconnue** par une autre conscience : le désir humain est désir de reconnaissance (voir [[Notions/Désir|Désir]]). Autrui est ici constitutif de ma propre ipséité, non un simple obstacle externé (*Phénoménologie de l'esprit*, IV. A).
+Dans la dialectique du maître et de l'esclave, la conscience de soi ne devient telle qu'en étant **reconnue** par une autre conscience : le désir humain est désir de reconnaissance (voir [[Concepts/Désir|Désir]]). Autrui est ici constitutif de ma propre ipséité, non un simple obstacle externé (*Phénoménologie de l'esprit*, IV. A).
 
 ### Husserl : l'intersubjectivité et l'apprésentation
 
@@ -74,6 +74,6 @@ Chez Lacan, le « grand Autre » désigne le lieu symbolique (langage, loi, dés
 
 ## Réseau
 
-- **Notions** : [[Notions/Conscience|Conscience]], [[Notions/Liberté|Liberté]], [[Notions/Devoir|Devoir]], [[Notions/Justice|Justice]], [[Notions/Langage|Langage]], [[Notions/Désir|Désir]].
+- **Notions** : [[Notions/Conscience|Conscience]], [[Notions/Liberté|Liberté]], [[Notions/Devoir|Devoir]], [[Notions/Justice|Justice]], [[Notions/Langage|Langage]], [[Concepts/Désir|Désir]].
 - **Concepts** : [[Concepts/Intersubjectivité|Intersubjectivité]], [[Concepts/Cogito|Cogito]], [[Concepts/Mauvaise foi|Mauvaise foi]], [[Concepts/Phénomène - Noumène|Phénomène - Noumène]].
 - **Auteurs** : [[Auteurs/Descartes|Descartes]], [[Auteurs/Hegel|Hegel]], [[Auteurs/Husserl|Husserl]], [[Auteurs/Sartre|Sartre]], [[Auteurs/Merleau-Ponty|Merleau-Ponty]], [[Auteurs/Levinas|Levinas]], [[Auteurs/Hannah Arendt|Arendt]].

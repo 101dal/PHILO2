@@ -63,7 +63,7 @@ L'État est défini comme l'**actualité de l'idée éthique** (*Wirklichkeit de
 
 ### 5.3 Guerre, histoire universelle, World-Spirit
 
-Dans la philosophie du droit, Hegel intègre la dimension **internationale** : entre les États, il n'y a pas de juge suprême, et la guerre (qu'il ne glorifie pas) est un moment de la nécessité historique par laquelle les peuples se jugent. L'histoire universelle (dont les cours sur la philosophie de l'histoire détaillent le mouvement : Orient, Grèce, Rome, monde germanique) est le tribunal du monde (Weltgerichtshof) : les peuples qui incarnent un moment du développement de l'esprit se succèdent, portés par la ruse de la raison (List der Vernunft) — les passions des hommes servent, sans le savoir, le progrès de la conscience de liberté. Hegel croit voir dans son présent (l'État moderne, post-révolutionnaire) la fin de cette histoire — non pas la fin des événements, mais celle du **progrès de la conscience de liberté** (thèse discutée : voir [[Notions/Etat|État]], [[Histoire]]).
+Dans la philosophie du droit, Hegel intègre la dimension **internationale** : entre les États, il n'y a pas de juge suprême, et la guerre (qu'il ne glorifie pas) est un moment de la nécessité historique par laquelle les peuples se jugent. L'histoire universelle (dont les cours sur la philosophie de l'histoire détaillent le mouvement : Orient, Grèce, Rome, monde germanique) est le tribunal du monde (Weltgerichtshof) : les peuples qui incarnent un moment du développement de l'esprit se succèdent, portés par la ruse de la raison (List der Vernunft) — les passions des hommes servent, sans le savoir, le progrès de la conscience de liberté. Hegel croit voir dans son présent (l'État moderne, post-révolutionnaire) la fin de cette histoire — non pas la fin des événements, mais celle du **progrès de la conscience de liberté** (thèse discutée : voir [[Notions/Etat|État]], Histoire).
 
 ## 6. Relations : Kant et la Révolution française
 
@@ -88,7 +88,7 @@ Dans la philosophie du droit, Hegel intègre la dimension **internationale** : e
 
 ## 9. Références croisées
 
-- **Notions** : [[Notions/Etat|État]], [[Notions/Travail|Travail]], [[Notions/Art|Art]], [[Histoire]], [[Notions/Liberté|Liberté]], [[Notions/Désir]] (le désir comme conscience de soi insatisfaite — PhG IV).
+- **Notions** : [[Notions/Etat|État]], [[Notions/Travail|Travail]], [[Notions/Art|Art]], Histoire, [[Notions/Liberté|Liberté]], [[Concepts/Désir|Désir]] (le désir comme conscience de soi insatisfaite — PhG IV).
 - **Auteurs** : [[Auteurs/Kant|Kant]] (à dépasser), [[Auteurs/Marx|Marx]] (retournement matérialiste de la dialectique), [[Auteurs/Sartre|Sartre]] (critique du système), [[Auteurs/Descartes|Descartes]] (l'inconscient et la certitude de soi).
 
 ## 10. À retenir (l'essentiel)

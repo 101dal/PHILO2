@@ -7,7 +7,7 @@ tags: [désobéissance, individu, XIXe siècle]
 
 ## 1. Situation
 
-**Un Américain de la Nouvelle-Angleterre.** Henry David Thoreau naît à Concord (Massachusetts) en 1817 et y meurt en 1862, sans presque jamais quitter sa région. Fils d'un fabricant de crayons, formé à Harvard (1833-1837), il exerce brièvement le métier d'instituteur, puis choisit une vie de travail discontinu, de marche et d'écriture — il gagne quelque temps sa vie comme arpenteur et comme journalier. Sa vie brève (44 ans) se confond avec un lieu : Concord, village intellectuel où vit aussi [[Auteurs/Emerson|Ralph Waldo Emerson]], de quatorze ans son aîné.
+**Un Américain de la Nouvelle-Angleterre.** Henry David Thoreau naît à Concord (Massachusetts) en 1817 et y meurt en 1862, sans presque jamais quitter sa région. Fils d'un fabricant de crayons, formé à Harvard (1833-1837), il exerce brièvement le métier d'instituteur, puis choisit une vie de travail discontinu, de marche et d'écriture — il gagne quelque temps sa vie comme arpenteur et comme journalier. Sa vie brève (44 ans) se confond avec un lieu : Concord, village intellectuel où vit aussi Ralph Waldo Emerson, de quatorze ans son aîné.
 
 **Le transcendentalisme.** Thoreau appartient au mouvement **transcendentaliste** américain, dont Emerson est la figure centrale (essai *Nature*, 1836 ; fondation du Transcendental Club la même année ; revue *The Dial*, 1840-1844). Le transcendentalisme est un idéalisme pratique d'inspiration romantique : il pose la primauté de l'intuition et de l'âme sur l'empirisme et les conventions sociales, l'unité de l'homme et de la nature, la confiance en soi (*self-reliance*) contre l'autorité des institutions et des majorités. Emerson fut pour Thoreau un mentor, un ami et un voisin ; leur relation, faite d'admiration et de rivalité intellectuelle, est structurante. De 1845 à 1847, Thoreau construit de ses mains une cabane sur un terrain d'Emerson au bord de l'étang de **Walden** et y vit deux ans, deux mois et deux jours (4 juillet 1845 – 6 septembre 1847) — expérience d'économie personnelle et d'observation qui nourrira *Walden* (1854).
 
@@ -64,7 +64,7 @@ tags: [désobéissance, individu, XIXe siècle]
 
 **Concepts** : [[Concepts/Désobéissance civile|Désobéissance civile]] · [[Concepts/Légitimité|Légitimité]] · [[Concepts/Autonomie|Autonomie]] · [[Concepts/Hétéronomie|Hétéronomie]].
 
-**Auteurs** : [[Auteurs/Rawls|Rawls]] · [[Auteurs/Hannah Arendt|Arendt]] · [[Auteurs/Michael Walzer|Walzer]] · [[Auteurs/Habermas|Habermas]] · [[Auteurs/Saint Augustin|Saint Augustin]] · [[Auteurs/Saint Thomas d'Aquin|Thomas d'Aquin]] · [[Auteurs/Mill|Mill]] (individualisme libéral). À créer : [[Auteurs/Emerson|Emerson]] (mentor transcendentaliste), [[Auteurs/Martin Luther King|Martin Luther King]], Gandhi, Tolstoi.
+**Auteurs** : [[Auteurs/Rawls|Rawls]] · [[Auteurs/Hannah Arendt|Arendt]] · [[Auteurs/Michael Walzer|Walzer]] · [[Auteurs/Habermas|Habermas]] · [[Auteurs/Saint Augustin|Saint Augustin]] · [[Auteurs/Saint Thomas d'Aquin|Thomas d'Aquin]] · [[Auteurs/Mill|Mill]] (individualisme libéral). À créer : Emerson (mentor transcendentaliste), [[Auteurs/Martin Luther King|Martin Luther King]], Gandhi, Tolstoi.
 
 **Œuvres à créer** : *Walden* (1854) · *La Désobéissance civile* (1849) · *Une vie sans principe* (1863).
 

@@ -91,7 +91,7 @@ La justice est donc la mise en question réciproque de la responsabilité et de 
 ## 11. Pour les dissertations (cartographie)
 
 - **Devoir / Justice** : l'éthique comme philosophie première, responsabilité non contractuelle, correction de l'asymétrie par le tiers. Voir [[Notions/Devoir|Devoir]], [[Notions/Justice|Justice]].
-- **Autrui** : altérité irréductible contre l'alter ego husserlien et contre le regard sartrien ; le désir métaphysique (voir aussi [[Notions/Désir]]).
+- **Autrui** : altérité irréductible contre l'alter ego husserlien et contre le regard sartrien ; le désir métaphysique (voir aussi [[Concepts/Désir|Désir]]).
 - **Désir** : désir métaphysique (désir de ce que je ne suis pas) contre le besoin et le manque.
 - **Religion** : Dieu comme idée d'infini, la « religion » comme lien à autrui — Levinas ne fait pas la théologie d'un Dieu-objet, mais pense Dieu **à travers** le visage (attention : il n'y a pas de lien direct entre l'expérience religieuse et la philosophie de l'Autre ; le visage **est** la « religion »).
 - **Rapports aux autres philosophes** : [[Auteurs/Husserl|Husserl]] (contre la constitution d'autrui comme alter ego), [[Auteurs/Heidegger|Heidegger]] (contre l'ontologie et l'être-pour-la-mort ; la mort d'autrui première), [[Auteurs/Sartre|Sartre]] (le regard transformé), [[Auteurs/Descartes|Descartes]] (l'idée d'infini reprise), [[Auteurs/Kant|Kant]] (hétéronomie contre autonomie), [[Auteurs/Merleau-Ponty|Merleau-Ponty]] (contre l'intercorporéité totale : autrui ne se réduit pas à mon semblable incarné).

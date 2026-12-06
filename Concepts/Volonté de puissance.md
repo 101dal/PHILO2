@@ -7,7 +7,7 @@ tags: [nietzsche, metaphysique, morale, vie]
 
 ## Définition précise
 
-La **volonté de puissance** (*Wille zur Macht*) est, chez [[Auteurs/Nietzsche|Nietzsche]], le principe fondamental d'interprétation de la vie : toute activité vivante — connaître, aimer, détruire, créer — est une expression d'une volonté d'accroître sa puissance, c'est-à-dire sa capacité à s'approprier, surmonter et transformer. Ce n'est pas une volonté *de* puissance au sens d'un désir d'objet absent, mais la structure même du vivant : la vie est « volonté de puissance » comme l'eau est mouillée. Étymologiquement, *Macht* (puissance) se distingue de *Herrschaft* (domination) et de *Kraft* (force brute) : la puissance est une capacité d'agir et de se surmonter, non un pouvoir sur autrui. Le concept remplace la « volonté de vivre » de [[Schopenhauer]] : ce n'est pas la conservation qui anime le vivant, mais l'expansion et la dépense.
+La **volonté de puissance** (*Wille zur Macht*) est, chez [[Auteurs/Nietzsche|Nietzsche]], le principe fondamental d'interprétation de la vie : toute activité vivante — connaître, aimer, détruire, créer — est une expression d'une volonté d'accroître sa puissance, c'est-à-dire sa capacité à s'approprier, surmonter et transformer. Ce n'est pas une volonté *de* puissance au sens d'un désir d'objet absent, mais la structure même du vivant : la vie est « volonté de puissance » comme l'eau est mouillée. Étymologiquement, *Macht* (puissance) se distingue de *Herrschaft* (domination) et de *Kraft* (force brute) : la puissance est une capacité d'agir et de se surmonter, non un pouvoir sur autrui. Le concept remplace la « volonté de vivre » de [[Auteurs/Schopenhauer|Schopenhauer]] : ce n'est pas la conservation qui anime le vivant, mais l'expansion et la dépense.
 
 ## Chez quel(s) auteur(s) : contexte et problème
 
@@ -40,10 +40,10 @@ Nietzsche hérite de Schopenhauer une métaphysique de la volonté : le fond du 
 
 ## Réseau
 
-- [[Auteurs/Nietzsche|Nietzsche]] — concept central ; [[Schopenhauer]] (opposé) ; [[Heidegger]] (lecture critique) ; [[Spinoza]] (conatus, comparé) ; [[Deleuze]] (traduction « puissance »).
+- [[Auteurs/Nietzsche|Nietzsche]] — concept central ; [[Auteurs/Schopenhauer|Schopenhauer]] (opposé) ; [[Auteurs/Heidegger|Heidegger]] (lecture critique) ; [[Auteurs/Spinoza|Spinoza]] (conatus, comparé) ; [[Auteurs/Deleuze|Deleuze]] (traduction « puissance »).
 - [[Notions/Liberté|Liberté]] (la liberté comme auto-dépassement, non comme libre arbitre) ; [[Notions/Inconscient|Inconscient]] (la volonté de puissance opère sous le seuil conscient) ; [[Notions/Vérité|Vérité]] (perspectivisme) ; [[Notions/Nature|Nature]] (la vie comme volonté de puissance, contre le finalisme).
 - [[Concepts/Refoulé|Refoulé]] (parallèle Freud : forces inconscientes qui s'expriment) ; [[Concepts/Dialectique|Dialectique]] (rapport de forces, mais sans dépassement hégélien).
-- Œuvres : [[Œuvres/Généalogie de la morale|Généalogie de la morale]] (si créée), [[Œuvres/Ainsi parlait Zarathoustra|Ainsi parlait Zarathoustra]] (si créée).
+- Œuvres : [[Œuvres/Généalogie de la morale|Généalogie de la morale]] (si créée), Ainsi parlait Zarathoustra (si créée).
 
 ## Utilisation à l'oral
 

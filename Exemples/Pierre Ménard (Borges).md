@@ -39,7 +39,7 @@ Le cœur de la nouvelle est alors une **comparaison** (*cotejo*) entre les deux 
 - **[[Auteurs/Danto|Danto]]** — méthode des indiscernables ; le « monde de l'art » (1964).
 - **[[Auteurs/Genette|Genette]]** — ontologie de l'œuvre : immanence (texte) et transcendance (contextes, états).
 - **[[Concepts/Mimésis|Mimésis]]** — imitation et production ; copie et création.
-- **[[Auteurs/Borges|Borges]]** `⚠️ fiche à créer` — fiction, érudition, lecture, éternel retour.
+- **Borges** `⚠️ fiche à créer` — fiction, érudition, lecture, éternel retour.
 - **[[Repères/Original - Copie|Original - Copie]]** — l'original n'est plus une antériorité matérielle mais un statut historique.
 - **[[Auteurs/Girard|Girard]]** — le *Quichotte* comme roman du désir mimétique (parallèle, non équivalence).
 - **[[Repères/Réel - Fictif|Réel - Fictif]]** — la critique d'une œuvre inexistante ; le faux comme véhicule du vrai.

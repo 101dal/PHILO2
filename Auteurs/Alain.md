@@ -48,7 +48,7 @@ La liberté n'est pas un état ni un pouvoir métaphysique démontrable : elle e
 3. **Contre la souveraineté du peuple comme idole** : Alain refuse de diviniser l'État, même démocratique. La souveraineté n'appartient à personne ; elle est un **vide** que les institutions organisent pour que nul ne l'occupe. Le suffrage n'est pas un pouvoir mais un **jugement** périodique.
 4. **Le soldat et le citoyen** : distinction politique centrale — le soldat obéit (fonction technique), le citoyen juge (fonction souveraine). Confondre les deux, c'est le fascisme. Cette distinction est le cœur de *Éléments de philosophie politique*.
 
-*Cf. [[Notions/Etat|État]], [[Concepts/Volonté générale|Volonté générale]] : Alain relit Rousseau (la loi comme volonté générale) mais en tire une conséquence anti-étatiste que Rousseau n'assume pas — *voir [[Rousseau]]*.*
+*Cf. [[Notions/Etat|État]], [[Concepts/Volonté générale|Volonté générale]] : Alain relit Rousseau (la loi comme volonté générale) mais en tire une conséquence anti-étatiste que Rousseau n'assume pas — *voir [[Auteurs/Rousseau|Rousseau]]*.*
 
 ---
 
@@ -66,8 +66,8 @@ La liberté n'est pas un état ni un pouvoir métaphysique démontrable : elle e
 
 ### Portée philosophique
 
-- **Contre le platonisme de l'art** : l'art n'imitate pas une idée préalable ; il produit l'idée. *Cf. [[Platon]]*, [[Notions/Art|Art]].
-- **Contre la définition kantienne du génie comme règle donnée par la nature** : Alain rapproche plutôt le génie de l'effort et de la difficulté vaincue — position anti-romantique. *Cf. [[Kant]]*.
+- **Contre le platonisme de l'art** : l'art n'imitate pas une idée préalable ; il produit l'idée. *Cf. [[Auteurs/Platon|Platon]]*, [[Notions/Art|Art]].
+- **Contre la définition kantienne du génie comme règle donnée par la nature** : Alain rapproche plutôt le génie de l'effort et de la difficulté vaincue — position anti-romantique. *Cf. [[Auteurs/Kant|Kant]]*.
 - **Extension** : la distinction artisan/artiste vaut pour toute activité — le penseur aussi est artiste quand il invente son problème, artisan quand il applique une méthode.
 
 ---
@@ -76,7 +76,7 @@ La liberté n'est pas un état ni un pouvoir métaphysique démontrable : elle e
 
 ### Localisation
 
-La critique d'Alain s'exerce dans *Éléments de philosophie*, 2ᵉ série, et dans des *Propos* des années 1920-1930 (⚠️ localisation précise du propos ou du chapitre contre Freud à vérifier ; la critique vise aussi Janet et la psychologie pathologique). *Cf. [[Notions/Inconscient|Inconscient]], [[Freud]]*.
+La critique d'Alain s'exerce dans *Éléments de philosophie*, 2ᵉ série, et dans des *Propos* des années 1920-1930 (⚠️ localisation précise du propos ou du chapitre contre Freud à vérifier ; la critique vise aussi Janet et la psychologie pathologique). *Cf. [[Notions/Inconscient|Inconscient]], [[Auteurs/Freud|Freud]]*.
 
 ### L'argument
 
@@ -85,7 +85,7 @@ La critique d'Alain s'exerce dans *Éléments de philosophie*, 2ᵉ série, et d
 3. **Conséquence morale** : l'inconscient est une **excuse** — « c'est mon inconscient » déresponsabilise. Pour Alain, toute pensée est imputable : c'est la condition même de la liberté et de la dignité. L'inconscient freudien est donc, philosophiquement, une machine à aliéner le sujet.
 4. **Ce que la critique ne touche pas** : Alain ne nie pas les faits cliniques (rêves, lapsus, symptômes) mais leur interprétation en termes de sujet inconscient — les faits relèvent du corps et de l'habitude, non d'une seconde pensée.
 
-**Discussion** : Freud répondrait que l'inconscient n'est pas une « autre pensée » mais un fonctionnement psychique sans conscience de soi — la critique d'Alain suppose que penser = juger réfléchi, ce qui est précisément la question. Sartre reprendra la critique (la mauvaise foi explique sans l'inconscient) — *voir [[Sartre]]*.
+**Discussion** : Freud répondrait que l'inconscient n'est pas une « autre pensée » mais un fonctionnement psychique sans conscience de soi — la critique d'Alain suppose que penser = juger réfléchi, ce qui est précisément la question. Sartre reprendra la critique (la mauvaise foi explique sans l'inconscient) — *voir [[Auteurs/Sartre|Sartre]]*.
 
 ---
 
@@ -101,7 +101,7 @@ La critique d'Alain s'exerce dans *Éléments de philosophie*, 2ᵉ série, et d
 2. **Contre les justifications idéales** : on fait la guerre au nom d'idéaux (droit, civilisation) ; mais la guerre détruit précisément ce qu'elle prétend défendre. Le jugement doit porter sur la guerre **réelle**, non sur la guerre rêvée — d'où le titre : Mars, le dieu, jugé par la pensée.
 3. **Le pacifisme comme politique** : non lâcheté mais **jugement** — la seule position cohérente du citoyen est de refuser la guerre comme institution, car elle est le point où tout pouvoir échappe au jugement. Alain influencera la génération des années 1930 (Simone Weil, qui le discutera après l'Espagne).
 
-*Cf. [[Notions/Etat|État]], [[Notions/Devoir|Devoir]] : le devoir de désobéir au pouvoir quand il commande la mort — position kantienne radicalisée, *voir [[Kant]]*.*
+*Cf. [[Notions/Etat|État]], [[Notions/Devoir|Devoir]] : le devoir de désobéir au pouvoir quand il commande la mort — position kantienne radicalisée, *voir [[Auteurs/Kant|Kant]]*.*
 
 ---
 
@@ -109,7 +109,7 @@ La critique d'Alain s'exerce dans *Éléments de philosophie*, 2ᵉ série, et d
 
 ### Alain et Kant
 
-Alain est un lecteur profond de Kant (*cf. [[Kant]]*) : il retient l'**autonomie** (la morale ne reçoit sa loi d'aucun pouvoir extérieur — *cf. [[Concepts/Autonomie|Autonomie]]*), la distinction du phénomène et de la chose (l'ordre de la science ne épuise pas l'esprit), et la primauté de la raison pratique. Mais il **kantianise Kant** : là où Kant fonde l'autonomie sur une législation rationnelle formelle, Alain la fonde sur l'**acte concret de juger** — la morale est moins une loi qu'un courage.
+Alain est un lecteur profond de Kant (*cf. [[Auteurs/Kant|Kant]]*) : il retient l'**autonomie** (la morale ne reçoit sa loi d'aucun pouvoir extérieur — *cf. [[Concepts/Autonomie|Autonomie]]*), la distinction du phénomène et de la chose (l'ordre de la science ne épuise pas l'esprit), et la primauté de la raison pratique. Mais il **kantianise Kant** : là où Kant fonde l'autonomie sur une législation rationnelle formelle, Alain la fonde sur l'**acte concret de juger** — la morale est moins une loi qu'un courage.
 
 ### Alain et Sartre
 
@@ -128,8 +128,8 @@ Sartre (élève indirect d'Alain par l'enseignement français) prolonge le volon
 
 ## 8. Relations et usage en dissertation
 
-- **Influences** : Descartes (l'attention, le jugement — *cf. [[Descartes]]*), Kant (autonomie), Spinoza (lu et discuté — la critique du déterminisme spinoziste est constante, *cf. [[Spinoza]]*), Pascal (la grandeur et misère, *cf. [[Pascal]]*).
-- **Oppositions** : Freud (inconscient), Bergson (l'intuition contre le jugement — Alain refuse la métaphysique bergsonienne, *cf. [[Bergson]]*), tout pouvoir.
+- **Influences** : Descartes (l'attention, le jugement — *cf. [[Auteurs/Descartes|Descartes]]*), Kant (autonomie), Spinoza (lu et discuté — la critique du déterminisme spinoziste est constante, *cf. [[Auteurs/Spinoza|Spinoza]]*), Pascal (la grandeur et misère, *cf. [[Auteurs/Pascal|Pascal]]*).
+- **Oppositions** : Freud (inconscient), Bergson (l'intuition contre le jugement — Alain refuse la métaphysique bergsonienne, *cf. [[Auteurs/Bergson|Bergson]]*), tout pouvoir.
 - **Notions** : [[Notions/Liberté|Liberté]] (acte de juger), [[Notions/Art|Art]] (invention), [[Notions/Etat|État]] (citoyen contre les pouvoirs), [[Notions/Inconscient|Inconscient]] (critique), [[Notions/Raison|Raison]] (volontarisme).
 - **Concepts** : [[Concepts/Autonomie|Autonomie]], [[Concepts/Volonté générale|Volonté générale]].
-- **Auteurs** : [[Kant]], [[Sartre]], [[Rousseau]], [[Freud]], [[Descartes]], [[Bergson]].
+- **Auteurs** : [[Auteurs/Kant|Kant]], [[Auteurs/Sartre|Sartre]], [[Auteurs/Rousseau|Rousseau]], [[Auteurs/Freud|Freud]], [[Auteurs/Descartes|Descartes]], [[Auteurs/Bergson|Bergson]].

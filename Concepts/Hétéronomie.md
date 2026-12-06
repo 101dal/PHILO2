@@ -29,7 +29,7 @@ La *Religion dans les limites de la simple raison* (1793) précise que Kant ne r
 
 ### Rousseau : le précurseur de l'auto-prescription
 
-Le *Contrat social* (1762) formule avant Kant que la liberté est obéissance à une loi qu'on s'est prescrite : « l'impulsion du seul appétit est esclavage, et l'obéissance à la loi qu'on s'est prescrite est liberté » (I, 8). Rousseau nomme donc deux hétéronomies : la sujétion à un maître et la servitude à l'égard de ses penchants. Mais l'auto-prescription est chez lui **collective** — la loi est l'expression de la [[Volonté générale]] (II, 6) —, tandis que Kant la rapporte à la raison de tout être raisonnable.
+Le *Contrat social* (1762) formule avant Kant que la liberté est obéissance à une loi qu'on s'est prescrite : « l'impulsion du seul appétit est esclavage, et l'obéissance à la loi qu'on s'est prescrite est liberté » (I, 8). Rousseau nomme donc deux hétéronomies : la sujétion à un maître et la servitude à l'égard de ses penchants. Mais l'auto-prescription est chez lui **collective** — la loi est l'expression de la [[Concepts/Volonté générale|Volonté générale]] (II, 6) —, tandis que Kant la rapporte à la raison de tout être raisonnable.
 
 ### Scolastique : la loi reçue de Dieu
 

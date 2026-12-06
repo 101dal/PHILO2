@@ -41,7 +41,7 @@ L'**eudaimonia** (εὐδαιμονία) est, chez [[Auteurs/Aristote|Aristote]]
 
 ## Réseau
 
-- [[Auteurs/Aristote|Aristote]] ; [[Auteurs/Épictète|Épictète]] (opposition : indépendance des biens extérieurs) ; [[Épicure]] (opposition : ataraxie vs activité) ; [[Kant]] (opposition : bonheur exclu du fondement moral) ; [[Stoïciens]] (opposition) ; [[Platon]] (source : le bien suprême de la *République*, VI, 504d-505a — ⚠️ à vérifier pour la localisation exacte).
+- [[Auteurs/Aristote|Aristote]] ; [[Auteurs/Épictète|Épictète]] (opposition : indépendance des biens extérieurs) ; [[Auteurs/Épicure|Épicure]] (opposition : ataraxie vs activité) ; [[Auteurs/Kant|Kant]] (opposition : bonheur exclu du fondement moral) ; Stoïciens (opposition) ; [[Auteurs/Platon|Platon]] (source : le bien suprême de la *République*, VI, 504d-505a — ⚠️ à vérifier pour la localisation exacte).
 - [[Notions/Bonheur|Bonheur]] (notion du programme — l'eudaimonia en est la thèse aristotélicienne centrale) ; [[Notions/Liberté|Liberté]] (l'eudaimonia exige-t-elle la liberté ?) ; [[Notions/Devoir|Devoir]] (opposition téléologie/déontologie) ; [[Notions/Raison|Raison]] (la vie selon la raison).
 - [[Concepts/Ataraxie|Ataraxie]] (opposition directe) ; [[Concepts/Dialectique|Dialectique]] (si pertinent — non, plutôt : [[Concepts/Eudaimonia|Eudaimonia]] est le concept central ici).
 - Œuvres : [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]] (si créée).

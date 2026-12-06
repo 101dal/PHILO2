@@ -47,10 +47,10 @@ L'**intersubjectivité** est la structure par laquelle la conscience d'un sujet 
 
 ## Réseau
 
-- [[Husserl]] ; [[Auteurs/Sartre|Sartre]] ; [[Levinas]] ; [[Habermas]] ; [[Auteurs/Hannah Arendt|Arendt]] ; [[Auteurs/Descartes|Descartes]] (le problème de l'autrui après le cogito) ; [[Auteurs/Kant|Kant]] (l'intersubjectivité comme condition de l'objectivité, comparé) ; [[Merleau-Ponty]] (*Phénoménologie de la perception*, 1945 — l'intersubjectivité incarnée, intermonde).
+- [[Auteurs/Husserl|Husserl]] ; [[Auteurs/Sartre|Sartre]] ; [[Auteurs/Levinas|Levinas]] ; [[Auteurs/Habermas|Habermas]] ; [[Auteurs/Hannah Arendt|Arendt]] ; [[Auteurs/Descartes|Descartes]] (le problème de l'autrui après le cogito) ; [[Auteurs/Kant|Kant]] (l'intersubjectivité comme condition de l'objectivité, comparé) ; [[Auteurs/Merleau-Ponty|Merleau-Ponty]] (*Phénoménologie de la perception*, 1945 — l'intersubjectivité incarnée, intermonde).
 - [[Notions/Conscience|Conscience]] (notion du programme — autrui comme autre conscience) ; [[Notions/Langage|Langage]] (le langage comme medium de l'intersubjectivité) ; [[Notions/Vérité|Vérité]] (l'objectivité comme intersubjectivité) ; [[Notions/Justice|Justice]] (l'asymétrie levinassienne et la justice) ; [[Notions/Liberté|Liberté]] (autrui comme limite ou condition de ma liberté).
 - [[Concepts/Phénomène - Noumène|Phénomène - Noumène]] (si pertinent — la phénoménologie comme étude des phénomènes) ; [[Concepts/Cogito|Cogito]] (si créé — le solipsisme comme problème post-cartésien).
-- Œuvres : [[Œuvres/Méditations cartésiennes|Méditations cartésiennes]] (si créée), [[Œuvres/Être et le Néant|Être et le Néant]] (si créée).
+- Œuvres : Méditations cartésiennes (si créée), Être et le Néant (si créée).
 
 ## Utilisation à l'oral
 

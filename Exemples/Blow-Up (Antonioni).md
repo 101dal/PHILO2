@@ -30,7 +30,7 @@ Film de Michelangelo Antonioni, produit par Carlo Ponti (MGM), tourné à Londre
 - [[Notions/Vérité|Vérité]] — la preuve photographique, l'indice, l'indécidabilité.
 - [[Notions/Conscience|Conscience]] — perception comme interprétation ; le regard d'autrui.
 - [[Notions/Art|Art]] — la photographie comme art de l'indice ; le grain comme limite de la représentation.
-- [[Notions/Réel|Réel]] — (fiche à créer) la réalité comme effet de regards croisés.
+- Réel — (fiche à créer) la réalité comme effet de regards croisés.
 - [[Auteurs/Sartre|Sartre]] — le regard, l'être-pour-autrui.
 - [[Auteurs/Platon|Platon]] — contrepoint : la vérité comme fond à atteindre ; objection antonionienne.
 

@@ -31,7 +31,7 @@ Film d'Ingmar Bergman, sorti en 1966 (Suède), tourné en noir et blanc par Sven
 
 ## Notions et concepts concernés
 
-- [[Intersubjectivité]] — le rapport à autrui comme lutte pour le regard ; fiche concept à créer.
+- [[Concepts/Intersubjectivité|Intersubjectivité]] — le rapport à autrui comme lutte pour le regard ; fiche concept à créer.
 - [[Notions/Conscience|Conscience]] — l'identité comme succession de rôles ; la dépossession par le regard.
 - [[Notions/Langage|Langage]] — le silence comme mensonge ; la parole comme trahison de l'intime.
 - [[Notions/Art|Art]] — le cinéma comme machine à produire des personae.

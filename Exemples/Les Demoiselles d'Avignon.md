@@ -32,7 +32,7 @@ Le détail décisif : Picasso a peint d'abord une version avec un **homme** (un 
 
 ## Notions et concepts concernés
 
-- [[Mimésis]] — brisure de la définition de l'art comme imitation ; fiche concept à créer.
+- [[Concepts/Mimésis|Mimésis]] — brisure de la définition de l'art comme imitation ; fiche concept à créer.
 - [[Notions/Art|Art]] — la représentation comme convention ; l'œuvre comme présentation, non représentation.
 - [[Notions/Vérité|Vérité]] — l'art révèle-t-il autre chose que l'apparence ?
 - [[Notions/Conscience|Conscience]] — le regard du spectateur intégré à l'œuvre (l'homme supprimé des croquis).

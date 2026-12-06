@@ -19,7 +19,7 @@ Kant part d'un constat : la seule chose bonne sans restriction, c'est une **bonn
 
 - **Formule de la loi universelle** (4:421) : agis d'après la maxime que tu peux vouloir comme loi universelle. L'argument est le **test de contradiction** : une maxime comme « je mens pour obtenir un prêt » ne peut être universalisée sans se détruire elle-même (si tous mentaient, la promesse — donc le mensonge promissoire — deviendrait impossible) : contradiction *dans la conception* (4:422-423) ; d'autres maximes (ne pas aider autrui) sont pensables mais invouables si universales : contradiction *dans la volonté* (4:424). L'universalisation n'est pas une règle d'or naïve : c'est un test de **rationnalité de la maxime**.
 - **Formule de la fin en soi** (4:429) : « Agis de telle sorte que tu traites l'humanité aussi bien dans ta personne que dans la personne de tout autre toujours en même temps comme une fin, et jamais simplement comme un moyen. » L'argument : la valeur conditionnée (ce qui vaut *pour* un désir) suppose un être dont le désir fonde la valeur — un être dont l'existence a une valeur *en soi*. Seul l'être raisonnable, source de la loi, est tel.
-- **Formule de l'autonomie / législation universelle** (4:431-433) : agis comme si ta maxime devait servir de loi universelle (pour tous les êtres raisonnables) — c'est-à-dire comme si tu étais **législateur** de cette loi, non simple sujet. Elle relie l'impératif à l'[[Autonomie]] : la contrainte morale est auto-législation.
+- **Formule de l'autonomie / législation universelle** (4:431-433) : agis comme si ta maxime devait servir de loi universelle (pour tous les êtres raisonnables) — c'est-à-dire comme si tu étais **législateur** de cette loi, non simple sujet. Elle relie l'impératif à l'[[Concepts/Autonomie|Autonomie]] : la contrainte morale est auto-législation.
 
 Les trois formules sont « en substance » la même loi (4:436) : l'universalisabilité, la valeur des personnes, l'auto-législation sont trois faces de l'inconditionné.
 
@@ -49,7 +49,7 @@ L'impératif catégorique achève un geste amorcé par la scolastique et radical
 
 ## Réseau
 
-[[Notions/Devoir]] · [[Notions/Liberté]] · [[Notions/Raison]] · [[Notions/Justice]] · [[Autonomie]] · [[Volonté générale]] (législation universelle et volonté législatrice) · [[Mauvaise foi]] (la fuite devant l'inconditionné) · [[Auteurs/Kant|Kant]] · [[Auteurs/Rousseau|Rousseau]] · [[Benjamin Constant]] · [[Hegel]] · [[Auteurs/Nietzsche|Nietzsche]] (critique généalogique du devoir)
+[[Notions/Devoir]] · [[Notions/Liberté]] · [[Notions/Raison]] · [[Notions/Justice]] · [[Concepts/Autonomie|Autonomie]] · [[Concepts/Volonté générale|Volonté générale]] (législation universelle et volonté législatrice) · [[Concepts/Mauvaise foi|Mauvaise foi]] (la fuite devant l'inconditionné) · [[Auteurs/Kant|Kant]] · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Benjamin Constant|Benjamin Constant]] · [[Auteurs/Hegel|Hegel]] · [[Auteurs/Nietzsche|Nietzsche]] (critique généalogique du devoir)
 
 ## Utilisation à l'oral
 

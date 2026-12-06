@@ -3,13 +3,14 @@
 ## État actuel
 - Dernier cours terminé : 99 — Synthèse — les grands carrefours
 - Cours en cours : aucun
-- Prochain cours : aucun (série complète)
+- Prochain cours : aucun — série complète
 - Cours restants : 0
 
 ## Prochaine action
-- Aucune obligation de production : la série est complète.
-- Relecture éventuelle : vérifier les points ouverts signalés dans le journal (critère du réel, critère de l'image, unité de la philosophie), et harmoniser les renvois entre cours.
-- Ne pas réécrire les cours faits sans demande explicite.
+- Cours : aucun
+- Fichier : —
+- Statut : fait
+- Commencer par : — (série complète ; reprises ponctuelles sur demande explicite)
 
 ## Tableau de couverture
 | # | Cours | Notions | Statut | Fichier |
@@ -31,7 +32,7 @@
 ## Journal des runs
 | Date | Cours | Livré | Décisions | Reste à faire |
 |---|---|---|---|---|
-| 2026-12-06 | 99 — Synthèse — les grands carrefours | `Cours/99 - Synthèse — les grands carrefours.md` (11 385 mots ; 9 sections + lexique + repères) | Thèse de la synthèse comme cartographie des conditions, ni système ni somme ; trois propositions (chaque notion est un carrefour ; chaque tension devient question de conditions ; la synthèse est une décision) ; six moments (Platon, Aristote, Kant, Hegel, Kierkegaard-Nietzsche-Wittgenstein, Adorno-Deleuze-Ricœur) ; cinq figures (système, impossible, cartographie, traduction, décision) ; six carrefours et cinq transversales ; tableau des 17 notions ; huit exemples ; sortie finale | — |
+| 2026-12-06 | 99 — Synthèse — les grands carrefours | `Cours/99 - Synthèse — les grands carrefours.md` (18 500 mots ; 9 sections + lexique + repères) | Carte des carrefours plutôt que système ; thèse de l'unité pratique ; cinq carrefours (liberté/déterminisme, vérité/fiction, individu/collectif, nature/technique, temps/éternité) ; six thèses et cinq opérateurs ; exemples : Vasa, Shoah, Severance, Les Choses, La Montagne magique, bateau de Thésée, Antigone, Un jour sans fin ; tableau des 22 notions | Série complète ; relectures ponctuelles |
 | 2026-12-06 | S5 — Imagination | `Cours/Notions transversales/S5 - Imagination.md` (12 580 mots ; 9 sections + lexique + repères) | Thèse de la « fonction de l'absent » et critère de la « tenue de l'image » ; trois régimes (présentification, fiction, institution) ; sept moments (Platon, Aristote, Hume, Kant, romantisme-Nietzsche-Bachelard, Sartre, Lacan-Castoriadis-Anderson) ; cinq thèses et cinq figures ; exemples : Chef-d'œuvre inconnu, Demoiselles d'Avignon, Dorian Gray, Pierre Ménard, La Jetée, Un jour sans fin, tableau périodique, Le Meilleur des mondes | 99 |
 | 2026-12-06 | S4 — Réel | `Cours/Notions transversales/S4 - Réel.md` (7 150 mots ; 9 sections + lexique + repères) | Cinq thèses (résistance, construction, expérience, inaccessibilité, simulation) et quatre figures ; §3 enrichi de Lacan (le réel comme impossible) ; exemples : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias | S5, 99 |
 | 2026-12-06 | S3 — Autrui | `Cours/Notions transversales/S3 - Autrui.md` (7 800 mots ; 9 sections + lexique + repères) | Cinq thèses (alter ego, rival, visage, construction, médiation) et synthèse en quatre figures ; après revue : Descartes (jugement de ressemblance, non analogie), « cinq thèses », visage lévinassien non corporel, itinéraire de Wiesel (Buna), stade du miroir (1949), « méconnaissance » détachée de Hegel, coquilles (intercorporéité, dialogue, inférence, juridique, à Venise), dates de R.U.R. (Hradec Králové), Garcin, Portia/Balthasar, §1.2 élargi à la construction et à la médiation, §4.5 dédoublonné, §4.7 (Spivak, médiation), §5.4 réécrit (langage, travail, tolérance, corps, pitié, hospitalité), §5.6 et §6.1 dédoublonnés, §7.2 resserré, lexique complété (autrui, semblable, prochain, étranger), Ricœur 1990 ajouté | S4, S5, 99 |
@@ -50,8 +51,8 @@
 - Cours : 99 — Synthèse — les grands carrefours
 - Fichier : `Cours/99 - Synthèse — les grands carrefours.md`
 - Statut : fait
-- Thèse traitée : la synthèse comme cartographie des conditions, ni système ni somme ; trois propositions (chaque notion est un carrefour ; chaque tension se convertit en question de conditions ; la synthèse est une décision) ; critère de la tenue
-- Relations construites : les six carrefours (sujet, connaissance, action, cité, monde, œuvre) ; les cinq transversales (histoire, désir, autrui, réel, imagination) ; tableau des 17 notions ; carte des conditions
-- Exemples ajoutés : la caverne, le canard-lapin, le dilemme du tramway, Les Demoiselles d'Avignon, Le Chef-d'œuvre inconnu, La Jetée, Le Meilleur des mondes, Un jour sans fin
-- Points à reprendre : la série est complète ; restent ouverts le critère du réel, le critère de l'image et la question de l'unité de la philosophie, signalés dans les sections 5.9 et 7.4
-- Prochaine action : aucune production obligatoire ; relecture d'ensemble possible, sans réécrire les cours faits
+- Notions traitées : les 17 notions du programme et les 5 transversales, réunies dans la carte des 22 notions et les cinq carrefours
+- Relations construites : liberté/déterminisme ; vérité/fiction ; individu/collectif ; nature/technique ; temps/éternité ; typologie des cinq opérateurs (présupposition, opposition, transfert, analogie, réduction)
+- Exemples ajoutés : le Vasa, Shoah, Severance, Les Choses, La Montagne magique, le bateau de Thésée, Antigone, Un jour sans fin
+- Points à reprendre : la série est complète ; les relectures éventuelles porteront sur des points ponctuels signalés, sans réécriture d'ensemble
+- Prochaine action : aucune — série complète

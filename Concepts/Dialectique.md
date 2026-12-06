@@ -45,7 +45,7 @@ La **dialectique** (διαλεκτική, de *dialegein* : converser, discuter, 
 
 ## Réseau
 
-- [[Platon]] ; [[Hegel]] ; [[Marx]] ; [[Adorno]] ; [[Kojève]] (lecture française) ; [[Aristote]] (dialectique comme méthode des endoxales, *Topiques*) ; [[Auteurs/Kant|Kant]] (dialectique transcendantale comme logique de l'illusion, *Critique de la raison pure*, Dialectique transcendantale — usage différent).
+- [[Auteurs/Platon|Platon]] ; [[Auteurs/Hegel|Hegel]] ; [[Auteurs/Marx|Marx]] ; [[Auteurs/Adorno|Adorno]] ; [[Auteurs/Kojève|Kojève]] (lecture française) ; [[Auteurs/Aristote|Aristote]] (dialectique comme méthode des endoxales, *Topiques*) ; [[Auteurs/Kant|Kant]] (dialectique transcendantale comme logique de l'illusion, *Critique de la raison pure*, Dialectique transcendantale — usage différent).
 - [[Notions/Travail|Travail]] (l'esclave se forme par le travail) ; [[Notions/Etat|Etat]] (la dialectique comme fondement de l'État hégélien) ; [[Notions/Liberté|Liberté]] (la reconnaissance comme condition de la liberté) ; [[Notions/Vérité|Vérité]] (le vrai comme tout) ; [[Notions/Raison|Raison]] (la dialectique comme logique de la raison).
 - [[Concepts/Phénomène - Noumène|Phénomène - Noumène]] (postérité critique de Hegel contre Kant) ; [[Concepts/Habitus|Habitus]] (si pertinent — non, plutôt : [[Concepts/Dialectique|Dialectique]] est le concept central ici).
 - Œuvres : [[Œuvres/Phénoménologie de l'esprit|Phénoménologie de l'esprit]] (si créée), [[Œuvres/Le Capital|Le Capital]] (si créée).

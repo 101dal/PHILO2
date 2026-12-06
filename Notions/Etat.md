@@ -19,6 +19,8 @@ tags: [politique, souverainete, contrat-social, legitimite]
 
 **Ambiguïtés du mot.** 1) **État / pouvoir** : cadre institutionnel ou pouvoir lui-même ? 2) **État / gouvernement** : le premier permanent, le second conjoncturel. 3) **État / nation** : l'un juridico-politique, l'autre culturel-historique (ils coïncident dans l'« État-nation » sans s'identifier). 4) **État / société** : l'État se distingue de la société civile ([[Auteurs/Hegel|Hegel]]) ou s'y confond ([[Auteurs/Gramsci|Gramsci]], « État intégral »). 5) **État / force** : le confondre avec la contrainte qu'il exerce revient à manquer la question du **droit** de contraindre.
 
+**Définition de travail.** L'État est l'**organisation politique d'une société**, revendiquant avec succès, sur un territoire déterminé, le monopole de la contrainte légitime, et se présentant comme l'instance qui détient la souveraineté et produit le droit. Cette définition est **nominale** : elle décrit un mode d'institution, non une essence ; elle laisse ouvertes les questions de son fondement, de ses fins et de ses limites — c'est-à-dire l'essentiel du problème.
+
 ## 2. Problématiques fondamentales
 
 - **À quoi sert l'État ?** Sécurité ([[Auteurs/Hobbes|Hobbes]], *salus populi*), liberté ([[Auteurs/Rousseau|Rousseau]]), justice ([[Auteurs/Rawls|Rawls]]), « bien vivre » ([[Auteurs/Aristote|Aristote]]), ou intérêts d'une classe ([[Auteurs/Marx|Marx]]) ? La question de la **fin** de l'État engage celle de sa définition.
@@ -417,24 +419,294 @@ tags: [politique, souverainete, contrat-social, legitimite]
 
 ## 10. Problématiques de dissertation
 
-- L'État est-il l'ennemi de la liberté ou sa condition ?
-- Peut-on fonder l'obéissance à l'État sur la seule raison ?
-- L'État n'est-il qu'un instrument de domination ?
-- Y a-t-il un droit de résistance à l'État ?
-- Peut-on concevoir une société sans État ?
-- La souveraineté est-elle indivisible ?
-- L'État n'est-il qu'un ordre juridique ?
-- Le pouvoir constituant est-il au-dessus de la constitution ?
-- L'État peut-il être neutre ?
-- L'État est-il une fiction ?
+### 10.1 « L'État est-il l'ennemi de la liberté ou sa condition ? »
+
+**Présupposé.** L'État et la liberté se partagent une même grandeur, et « liberté » aurait un sens univoque.
+
+**Problématique reformulée.** L'alternative ignore les espèces de liberté : absence d'obstacle (l'État est ennemi), autonomie (il peut être condition), indépendance privée (il est tantôt garant, tantôt menace). Vraie question : **quelle liberté un État peut-il rendre possible, et à quel prix ?**
+
+**I. L'État se présente d'abord comme ennemi, parce qu'il est monopole de contrainte.**
+- [[Auteurs/Hobbes|Hobbes]] : la liberté est absence d'obstacle externe ([[Œuvres/Léviathan|Léviathan]], XIV, XXI) ; le pacte transfère le droit de se gouverner, la loi est un lien artificiel.
+- [[Auteurs/Rousseau|Rousseau]] le concède : l'état civil fait perdre la liberté naturelle ([[Œuvres/Contrat social|Contrat social]], I, 8) ; [[Auteurs/Kant|Kant]] nomme contrainte la loi juridique, même rationnelle.
+- [[Auteurs/Montesquieu|Montesquieu]] : « tout homme qui a du pouvoir est porté à en abuser » ([[Œuvres/De l'esprit des lois|De l'esprit des lois]], XI, 4) ; [[Auteurs/Tocqueville|Tocqueville]] : un pouvoir qui « ne brise pas les volontés, mais les amollit » ; [[Auteurs/Bakounine|Bakounine]] : « là où commence l'État, la liberté individuelle cesse ».
+
+*Transition.* Cette thèse mesure la liberté à l'absence de règle : elle confond liberté et indépendance.
+
+**II. Il en est la condition, parce qu'il convertit une liberté précaire en liberté garantie.**
+- Hobbes : sans puissance commune, pas de loi, et sans loi rien n'est injuste (XIII) ; [[Auteurs/Locke|Locke]] : l'état de nature manque d'un juge impartial, non de droit (Second Traité, ch. IX).
+- Rousseau : le récalcitrant « sera contraint par tout le corps », donc « forcé d'être libre » (I, 7) ; [[Auteurs/Hegel|Hegel]] : l'État est « la réalité effective de la liberté concrète » (§ 260).
+- [[Auteurs/Durkheim|Durkheim]] : il protège l'individu contre les groupes et dégage l'individualisme moral ; [[Auteurs/Hannah Arendt|Arendt]] : la sécurité instituée rend possible l'agir de concert.
+
+*Transition.* Telle quelle, la thèse justifierait tout État, y compris oppressif.
+
+**III. Il n'en est la condition qu'à condition d'être borné et justifié.**
+- [[Auteurs/Benjamin Constant|Constant]] : « Aucune autorité sur la terre n'est illimitée » (1815) ; les droits individuels circonscrivent la souveraineté, fût-elle populaire.
+- Montesquieu XI, 3-4 et 6 ; [[Auteurs/Kelsen|Kelsen]] : hiérarchie des normes et contrôle de légalité — l'État de droit est un État aux compétences juridiquement fermées.
+- [[Auteurs/Habermas|Habermas]] : validité par acceptabilité rationnelle ; [[Auteurs/Rawls|Rawls]] : les libertés égales ne se monnaient pas ; Arendt : un régime réduit à la violence a déjà perdu le pouvoir.
+
+**Piège.** Glisser de « liberté » à « indépendance » et conclure que tout État est liberticide — Hobbes et Locke ont établi que l'indépendance absolue est la guerre. Ne pas faire de Rousseau un libéral ni un totalitaire ; ne pas répondre sur le gouvernement quand la question porte sur l'État.
+
+### 10.2 « Peut-on fonder l'obéissance à l'État sur la seule raison ? »
+
+**Présupposé.** L'obéissance est un fait à justifier, la raison est un principe un et disponible, et « fonder » signifie déduire.
+
+**Problématique reformulée.** La raison peut-elle **justifier** l'obligation, et peut-elle **produire** l'obéissance ? Une raison instrumentale ne donne qu'un impératif hypothétique ; une raison pratique prétend au devoir. Le problème est le passage de la justification au motif.
+
+**I. Oui : elle montre l'absurdité de la désobéissance.**
+- Hobbes : la droite raison établit que la guerre de tous contre tous ruine la conservation de soi ; les lois de nature sont des théorèmes (XIII-XV).
+- Kant : le contrat originaire est « une idée de la raison », critère du droit public (Doctrine du droit, § 47 ; Théorie et pratique, 1793).
+- Habermas : une norme est valide si tous les concernés pouvaient l'accepter dans une discussion rationnelle (principe D) ; Rawls : la raison publique oblige à justifier devant des citoyens libres et égaux.
+
+*Transition.* Si la raison suffisait, on obéirait toujours par raison.
+
+**II. Non : elle ne motive pas et présuppose ce qu'elle veut établir.**
+- [[Auteurs/Hume|Hume]] : la raison « est et ne doit être que l'esclave des passions » (Traité, II, III, 3) ; le consentement originaire n'a jamais eu lieu (*Du contrat originaire*).
+- [[Auteurs/Weber|Weber]] : la domination légale-rationnelle repose sur la **croyance** en la légalité ; [[Auteurs/Bourdieu|Bourdieu]] : l'« esprit d'État » inculque le bien commun et fournit à l'État les catégories qui le pensent.
+- [[Auteurs/La Boétie|La Boétie]] : la servitude vient de l'accoutumance ; Rousseau : le raisonnement ne fait pas la vertu, d'où la religion civile ; [[Auteurs/Machiavel|Machiavel]] : les hommes jugent par les yeux ([[Œuvres/Le Prince|Le Prince]], XVIII).
+
+*Transition.* L'opposition raison/passion est grossière : la raison peut justifier sans motiver.
+
+**III. Déplacement : elle fonde une légitimité, non une obéissance.**
+- Weber décrit la croyance, Kant prescrit le devoir : la légitimité normative n'entraîne aucune obéissance de fait, et réciproquement.
+- La raison critique fonde la désobéissance : [[Auteurs/Henry David Thoreau|Thoreau]] (1849), Rawls ([[Œuvres/Théorie de la justice|Théorie de la justice]], §§ 55-59), [[Auteurs/Martin Luther King|King]] (1963). Voir [[Concepts/Désobéissance civile|Désobéissance civile]].
+- Habermas : la raison réside dans les procédures, non dans les consciences ; Kelsen : l'État de droit est la raison formalisée en compétences contrôlables.
+
+*Conclusion.* Motiver : non. Justifier : oui, mais un droit **conditionnel** d'obéir.
+
+**Piège.** Prendre « raison » pour le calcul d'intérêt et croire avoir répondu au devoir ; ou opposer un kantisme abstrait à toute sociologie de la croyance. La loi de Hume interdit la déduction, non la justification.
+
+### 10.3 « L'État n'est-il qu'un instrument de domination ? »
+
+**Présupposé.** L'État a une essence instrumentale — un moyen aux mains de quelqu'un — et la domination est une réalité univoque.
+
+**Problématique reformulée.** Deux prédicats à examiner séparément : **instrument** (l'État est-il maniable, appropriable ?) et **domination** (fonction exclusive ou effet parmi d'autres ?). La question devient : la domination est-elle l'essence de l'État ou la forme dominante de son exercice ?
+
+**I. L'État est bien un appareil de domination.**
+- [[Auteurs/Marx|Marx]] : « Le gouvernement moderne n'est qu'un comité qui gère les affaires communes de la classe bourgeoise tout entière » ; le pouvoir politique est « le pouvoir organisé d'une classe pour l'oppression d'une autre » (Manifeste, I-II). Engels : l'État naît de la division en classes (*Anti-Dühring*, 1878).
+- Weber : monopole de la violence physique légitime ; la domination légale-rationnelle est obéissance à des règles impersonnelles — d'autant plus efficace que nul dominateur ne s'y montre.
+- [[Auteurs/Louis Althusser|Althusser]] : appareils répressifs et idéologiques concourent à la reproduction ; Bourdieu : l'État fait reconnaître sa violence comme légitime ; [[Auteurs/Foucault|Foucault]] : le pouvoir est productif et capillaire, l'État n'en est qu'un site.
+
+*Transition.* « Instrument » et « domination » sont deux thèses distinctes : la seconde peut être vraie sans la première.
+
+**II. Mais « instrument » est faux, et la domination ne dit pas toute la fonction.**
+- Kelsen : l'État est l'ordre juridique, non une volonté cachée derrière les normes ; Bourdieu : le champ bureaucratique est un espace de luttes, non un levier ; la classe ne le manie pas comme un outil (autonomie **relative**, Poulantzas).
+- Il produit des effets irréductibles : sécurité (Hobbes), droits (Locke, *trust*), justice (Rawls), liberté (Hegel), protection contre les groupes (Durkheim), rationalisation administrative (Weber).
+- Arendt : le pouvoir est agir de concert ; la domination en est la forme dégradée, et le totalitarisme détruit le pouvoir au lieu de l'incarner.
+
+*Transition.* La domination demeure un fait massif : il reste à penser sa spécificité.
+
+**III. La vraie question : qu'est-ce qui rend la domination étatique spécifique ?**
+- Sa forme : monopole de la contrainte, territorialité, impersonnalité, prétention à la légitimité (Weber ; [[Auteurs/Bodin|Bodin]] : souveraineté ; Hobbes : personne artificielle).
+- Sa médiation juridique : le droit n'est pas que l'instrument du dominant, il est aussi la forme de la limitation (Kelsen ; Habermas : co-originarité des droits de l'homme et de la souveraineté populaire).
+- Sa criticabilité : parce que l'État **prétend** à la légitimité, il peut être contesté de l'intérieur (Rousseau ; Rawls : la justice, première vertu des institutions). Une domination purement factuelle ne serait pas même contestable.
+
+*Conclusion.* Non : il produit du droit et de la légitimité, et c'est par cette production qu'il domine.
+
+**Piège.** Réduire Marx à un instrumentalisme naïf, alors que Gramsci, Althusser et Poulantzas complexifient le rapport État/classes ; ou dissoudre la domination dans la légitimité, par idéalisme.
+
+### 10.4 « Y a-t-il un droit de résistance à l'État ? »
+
+**Présupposé.** Un droit peut être opposé à l'État — donc l'État n'est pas la source unique du droit — et la résistance est un acte juridique, non un fait de force.
+
+**Problématique reformulée.** Un droit de résistance peut-il être **reconnu par** l'ordre qu'il suspend sans le détruire ? S'il est extérieur, à quel titre oblige-t-il ? Et qui est juge — le résistant, le peuple, l'histoire ? Le problème est celui du titulaire et de l'instance.
+
+**I. Oui : le droit naturel et le contrat fondent un droit de résistance.**
+- Locke : le législatif n'est qu'un pouvoir fiduciaire (§ 149) ; la violation de la fin pour laquelle il fut institué dissout le gouvernement, et le peuple reprend sa liberté originaire (§§ 221-222).
+- [[Auteurs/Sieyès|Sieyès]] : « Avant elle, et au-dessus d'elle il n'y a que le droit naturel » ; la nation n'est liée par aucune forme constitutionnelle. Bodin lui-même tient le souverain pour lié au droit naturel et divin.
+- Thoreau (1849) ; Rawls : acte public, non violent, conscient, adressé au sens de justice de la majorité (§§ 55-59) ; King : la loi injuste n'est pas loi au sens moral.
+
+*Transition.* Un tel droit semble ruiner l'État : Hobbes y voit la réouverture de la guerre civile.
+
+**II. Non : il est incompatible avec la souveraineté, ou se détruit lui-même.**
+- Hobbes : le souverain n'est pas partie au pacte et son jugement ne peut être soumis à un juge supérieur ; la résistance rouvre la guerre de chacun contre chacun. Seul le droit à la vie reste inaliénable (XIV, XXI).
+- Rousseau : la volonté générale ne peut errer ; résister, c'est opposer sa volonté particulière à la générale. La reprise de liberté n'est admise que si le pacte est déjà dissous (III, 10-11).
+- Kelsen : un droit de résistance ne peut être une norme de l'ordre sans exiger une norme supérieure à la *Grundnorm* — c'est un fait, non un droit. [[Auteurs/Schmitt|Schmitt]] : la décision sur l'ennemi intérieur appartient au souverain.
+
+*Transition.* Cette objection présuppose une conception étroite du droit, réduite au droit positif.
+
+**III. Déplacement : c'est un droit politique, non positif — il relève de la légitimité et se juge après coup.**
+- Constant, Habermas : la légitimité est une exigence de justification, non une norme posée ; la résistance peut être légitime sans être légale ([[Repères/Légal - Légitime|Légal / Légitime]]).
+- Sieyès : le pouvoir constituant est toujours disponible ; Arendt : le droit de fonder est le droit de commencer (*Essai sur la révolution*, ch. VI).
+- Résistance légitime contre l'injustice grave, après épuisement des recours (Locke, Rawls) ; Hobbes rappelle le coût — la guerre civile ; [[Auteurs/Burke|Burke]] oppose la prescription et la réforme lente à la table rase.
+
+*Conclusion.* Droit-limite plutôt que droit **dans** l'État : le droit de refaire l'État. Titulaire : le peuple ; juge : l'histoire.
+
+**Piège.** Confondre résistance et révolte, ou droit de résistance (Locke, conservateur des droits) et droit de révolution (Sieyès, fondateur d'un ordre). Oublier que Hobbes admet une résistance légitime au danger de mort : la question n'est pas « l'État l'admet-il ? » mais « à quel titre ? ».
+
+### 10.5 « Peut-on concevoir une société sans État ? »
+
+**Présupposé.** « Concevoir » signifie imaginer une possibilité, et « société sans État » équivaut au désordre ; l'État serait la forme universelle du politique.
+
+**Problématique reformulée.** Trois questions se superposent : une telle société est-elle **observable**, **pensable** sans contradiction, **souhaitable** ? Et « sans État » doit être distingué de « sans pouvoir » : c'est cette confusion qui rend le problème insoluble.
+
+**I. Oui : on peut la concevoir, et l'on en observe des réalisations.**
+- [[Auteurs/Clastres|Clastres]] : *La Société contre l'État* (1974) — les sociétés amérindiennes conjurent activement l'État ; le chef n'a que prestige et parole. La définition wébérienne présuppose l'État comme forme achevée : elle est ethnocentrique.
+- Durkheim : solidarité mécanique et sociétés à segments ; [[Auteurs/Claude Lévi-Strauss|Lévi-Strauss]] : régulation par l'échange, sans appareil coercitif central.
+- [[Auteurs/Proudhon|Proudhon]] (fédéralisme), Bakounine, [[Auteurs/Pierre Kropotkine|Kropotkine]] (*L'Entraide*, 1902), [[Auteurs/Max Stirner|Stirner]], [[Auteurs/Castoriadis|Castoriadis]] (auto-institution).
+
+*Transition.* Ces sociétés sont-elles politiques au sens plein, et l'État n'est-il pas requis par la complexité ?
+
+**II. Non : une telle société serait impossible, instable, ou un État déguisé.**
+- Hobbes : sans puissance commune, pas de loi, pas de justice (XIII) ; la société complexe exige un appareil différencié.
+- L'État naît de la division du travail, de l'écriture, de la fiscalité et de la guerre (Weber : bureaucratie ; Marx : division en classes). L'objection de Clastres est accusée de romantisme.
+- Hegel : la société civile ne se suffit pas, l'État est la réalité de l'idée éthique ; Durkheim : l'État est « l'organe même de la pensée sociale » — une société sans État serait sans conscience de soi.
+
+*Transition.* « État ou chaos » est peut-être le vrai piège : la question est celle de la **forme** du pouvoir.
+
+**III. Déplacement : ce n'est pas l'État qu'il faut supprimer, mais la domination.**
+- Clastres : il y a du pouvoir sans État ; Arendt : le pouvoir est agir de concert et ne se confond pas avec l'appareil ; Foucault : le pouvoir est diffus, l'État n'en est qu'un site.
+- Fédérations de communes (Proudhon, Bakounine), autogestion (Castoriadis), démocratie radicale ; l'État minimal de [[Auteurs/Nozick|Nozick]] reste un État — il ne prouve rien contre l'État, seulement contre l'État étendu.
+- Marx veut prendre l'État pour le faire dépérir (Engels, *Anti-Dühring* : « il ne s'abolira pas, il s'éteindra ») ; Bakounine veut le détruire sans phase étatique — d'où la rupture de 1872.
+
+*Conclusion.* Concevable et réalisée, mais non comme un simple retrait : elle suppose des institutions non étatiques de régulation.
+
+**Piège.** Confondre société sans État et société sans pouvoir (Clastres : il y a du pouvoir, non coercitif) ; idéaliser les sociétés amérindiennes ; faire de Marx un anarchiste, alors que la rupture avec Bakounine porte sur l'État à conquérir.
+
+### 10.6 « La souveraineté est-elle indivisible ? »
+
+**Présupposé.** La souveraineté est une substance dont on peut ou non détacher des parts ; l'alternative est entre unité et division.
+
+**Problématique reformulée.** Trois acceptions se mêlent : le **titre** (qui a le dernier mot ?), la **puissance** (qui peut commander ?), les **compétences** (que peut-on faire ?). L'indivisibilité est vraie du titre, contestable pour la puissance, fausse pour les compétences.
+
+**I. Oui : elle est indivisible, par exigence logique et politique.**
+- Bodin : « puissance absolue et perpétuelle » ; partagée, elle cesse d'être souveraine. Les marques en sont incommunicables : donner et casser la loi ([[Œuvres/Les Six Livres de la République|République]], I, 8 et 10).
+- Hobbes : elle est une personne artificielle ; diviser le pouvoir, c'est diviser la volonté, donc dissoudre l'État (Léviathan, XVIII, « Des droits des souverains par institution »).
+- Rousseau : elle est la volonté générale ; elle « ne peut être représentée, par la même raison qu'elle ne peut être aliénée » (III, 15). La diviser, c'est la détruire.
+
+*Transition.* Cette thèse confond l'unité de la souveraineté et celle de son exercice.
+
+**II. Non : elle est divisible, ou du moins son exercice l'est.**
+- Montesquieu : la séparation des pouvoirs (XI, 3-4 et 6) ne partage pas la souveraineté, elle distribue ses fonctions pour que « le pouvoir arrête le pouvoir ». La liberté exige cette division.
+- Althusius et la tradition fédéraliste ; Figgis et Laski nient la personnalité de l'État ; Constant borne la souveraineté par les droits individuels, donc la fragmente en compétences limitées.
+- Cours constitutionnelles, droit international, Union européenne : la souveraineté s'exerce par délégations et partages. Habermas : la souveraineté populaire se procéduralise et se distribue.
+
+*Transition.* Mais si elle est divisible, qu'est-ce qui garantit l'unité de l'État ?
+
+**III. Déplacement : indivisible comme titre, divisible comme exercice.**
+- Bodin distingue formes d'État (qui détient la souveraineté) et formes de gouvernement (comment elle s'exerce) : la division des organes ne touche pas le titre.
+- Kelsen : l'unité de l'ordre juridique **est** celle de la souveraineté ; la séparation des pouvoirs est une répartition de compétences. Schmitt : l'unité se réfugie dans la décision, non dans la norme.
+- Arendt : la souveraineté est un concept théologique — un Dieu, un roi, une volonté —, or la politique est pluralité. Habermas : une souveraineté procédurale est compatible avec le partage.
+
+*Conclusion.* Oui comme principe d'unité, non comme substance impartageable : l'alternative est un faux dilemme entre titre et fonction.
+
+**Piège.** Confondre séparation des pouvoirs et division de la souveraineté (Montesquieu divise l'exercice, non le titre) ; confondre souveraineté et souverain ; citer Rousseau III, 15 sur la représentation sans voir qu'il y vise l'unité de la volonté générale.
+
+### 10.7 « L'État n'est-il qu'un ordre juridique ? »
+
+**Présupposé.** Le droit est un ensemble de normes, et l'État est soit cela, soit autre chose (force, société, idéologie).
+
+**Problématique reformulée.** Si l'État est l'ordre juridique, que deviennent la force, la société, la légitimité ? Et si la validité repose sur une norme fondamentale seulement **présupposée**, l'identité ne se referme-t-elle pas sur un dehors ?
+
+**I. Oui : l'État est l'ordre juridique, et la thèse a une force critique.**
+- Kelsen : l'État est la **personnification** de l'ordre juridique ; la doctrine de la *Verdoppelung* dénonce le double fantomatique de l'État-puissance ([[Auteurs/Kelsen|Kelsen]], *Théorie pure du droit*, § 41).
+- Parler d'un État derrière les normes, c'est hypostasier ; la force n'est « force de l'État » que par l'attribution normative qui l'autorise et fixe les compétences.
+- L'« État de droit » n'est pas une espèce du genre État mais la forme que prend l'ordre juridique en se centralisant ; il n'y a pas d'État avant le droit.
+
+*Transition.* Cette identité laisse échapper ce qui fait la spécificité de l'État.
+
+**II. Non : il n'est pas réductible à l'ordre juridique.**
+- Weber : l'État est monopole de la violence légitime, non un ordre de normes ; et Kelsen admet l'efficacité comme **condition** de validité, ce qui réintroduit le fait.
+- Marx : l'État est une superstructure, un rapport social ; Bourdieu : un champ et un capital symbolique ; Foucault : un dispositif parmi d'autres.
+- Schmitt : la décision sur l'exception échappe à la norme ; Habermas : la validité formelle ne suffit pas, il faut la justification ; la *Grundnorm* étant présupposée, l'ordre ne se fonde pas lui-même.
+
+*Transition.* « Norme ou force » est mal posé : le droit est lui-même un ordre de contrainte.
+
+**III. Déplacement : un ordre juridique n'est pas qu'un recueil de normes.**
+- Kelsen définit le droit comme *Zwangsordnung* : la norme **autorise** la force, elle ne l'exclut pas.
+- Habermas : droits de l'homme et souveraineté populaire sont co-originels ; l'État de droit est une conquête, jamais une essence.
+- Hegel : le droit est un moment de l'État, non son tout ; Durkheim : l'État est l'organe de la pensée sociale ; une norme ne tient que par des institutions et des croyances.
+
+*Conclusion.* Vraie comme réduction méthodologique, fausse comme ontologie : l'ordre juridique est la **forme** de l'État, non sa substance.
+
+**Piège.** Faire de Kelsen un positiviste qui ignorerait la légitimité (il distingue validité et légitimité) ; confondre « ordre juridique » et « État de droit » ; oublier que la *Grundnorm* est présupposée — donc que l'identité ne se referme jamais.
+
+### 10.8 « L'État peut-il être neutre ? »
+
+**Présupposé.** La neutralité est une position disponible (ni pour ni contre les conceptions du bien) et « neutre » signifie « sans valeurs » — alors que la neutralité est elle-même une valeur.
+
+**Problématique reformulée.** Distinguer neutralité **d'effet** (ne favoriser aucun groupe) et neutralité **de justification** (ne justifier aucun acte par une doctrine compréhensive). La première est probablement impossible ; la seconde est peut-être l'exigence même du libéralisme politique.
+
+**I. Oui : l'État doit et peut être neutre.**
+- Rawls : position originelle et [[Concepts/Voile d'ignorance|voile d'ignorance]] — les principes sont choisis indépendamment des conceptions du bien ; consensus par recoupement et raison publique font de la neutralité la condition de la coopération ([[Œuvres/Théorie de la justice|Théorie de la justice]] ; *Libéralisme politique*, 1993).
+- Locke (*Lettre sur la tolérance*, 1689) : l'État ne doit pas imposer la religion ; [[Auteurs/Mill|Mill]] : la contrainte n'est légitime que contre la nuisance (*De la liberté*, ch. I).
+- Kelsen : l'État est un ordre de normes, non une conception du bien ; la laïcité comme neutralité de l'État, non des citoyens ([[Concepts/Laïcité|Laïcité]]).
+
+*Transition.* Mais budgéter, scolariser, soigner, c'est trancher.
+
+**II. Non : il ne peut pas être neutre, et ne doit pas l'être.**
+- Toute décision engage des valeurs ; la neutralité affichée peut être une ruse : Marx — l'État « neutre » sert la classe dominante ; Bourdieu — l'« esprit d'État » inculque le bien commun comme évidence.
+- [[Auteurs/Michael Sandel|Sandel]] (1982) : le sujet rawlsien est désincarné ; [[Auteurs/Michael Walzer|Walzer]] (*Sphères de justice*, 1983) : la justice est plurielle et substantielle ; MacIntyre (1981) : la neutralité est une tradition parmi d'autres.
+- La neutralité peut être l'abdication devant l'injustice ; l'État doit promouvoir la dignité et l'égalité. Elle n'est pas l'absence de valeurs, mais une valeur parmi d'autres ([[Auteurs/Ronald Dworkin|Dworkin]] : l'égale considération).
+
+*Transition.* Il faut donc distinguer plusieurs sens de la neutralité avant de conclure.
+
+**III. Déplacement : la neutralité est une impartialité dans la justification.**
+- Rawls : l'État peut produire des effets inégaux, mais doit justifier ses décisions par des raisons publiques ; Habermas : la neutralité est procédurale, non substantielle ([[Concepts/Raison publique|Raison publique]]).
+- État de droit, laïcité, séparation des pouvoirs sont des institutions de neutralité, toujours menacées et toujours à refaire (Constant, Tocqueville : la liberté se perd par indifférence).
+- La neutralité s'arrête devant ses ennemis ([[Auteurs/Popper|Popper]], paradoxe de la tolérance) : l'État ne peut être neutre entre la démocratie et sa destruction. Elle est donc militante.
+
+*Conclusion.* Non à la neutralité comme absence de valeurs ; oui à l'impartialité de justification — exigence procédurale et conquête institutionnelle.
+
+**Piège.** Confondre neutralité et indifférence (l'État neutre n'est pas l'État qui ne fait rien) ; confondre neutralité de l'État et neutralité de la société (la laïcité ne demande pas aux citoyens d'être sans conviction) ; croire que Rawls décrit un État sans valeurs.
 
 ## 11. Utilisation à l'oral
 
-- **Distinctions à mobiliser** : État/gouvernement ; pouvoir/violence (Arendt) ; pouvoir/puissance (les deux traductions d'Arendt) ; légal/légitime ; en fait/en droit ; souveraineté indivisible/divisible ; État/société civile ; constituant/constitué ; nation/peuple ; État/ordre juridique (Kelsen).
-- **Références incontournables** : Aristote (animal politique), Hobbes (contrat, Léviathan), Locke (*trust*), Rousseau (volonté générale), Montesquieu (séparation des pouvoirs), Weber (monopole + 3 dominations), Arendt (agir de concert), Rawls/Nozick (justice vs État minimal).
-- **Références fines (pour se distinguer)** : Bodin (souveraineté), Schmitt (décision), Foucault (gouvernementalité), Clastres (sociétés contre l'État), Kelsen (État = ordre juridique), Sieyès (pouvoir constituant, nation), Burke (prescription, héritage), Constant (limites de la souveraineté), Habermas (légitimité procédurale).
-- **Arguments réutilisables** : l'État est un artifice (anti-naturalisme) ; la liberté civile n'est pas la liberté naturelle mais sa forme protégée ; la contrainte peut être le moyen de l'autonomie ([[Concepts/Autonomie|Autonomie]] vs [[Concepts/Hétéronomie|Hétéronomie]]) ; la légitimité ne se réduit pas à la légalité (Constant, Habermas) ; la constitution est un acte (Sieyès) ou un héritage (Burke).
-- **Pièges à éviter** : confondre État et nation ; réduire l'État à la violence (contresens arendtien) ; attribuer à Marx le « dépérissement » (Engels, *Anti-Dühring*) ; citer « le pouvoir arrête le pouvoir » en XI, 4 et non XI, 3 ; traduire *Gewalt* par « violence » sans signaler qu'il désigne aussi la puissance publique ; faire de Kelsen un simple « positiviste » indifférent à la légitimité (il la distingue de la validité, il ne l'ignore pas).
+### 11.1 Cinq distinctions à garder sous la main
+
+**État / gouvernement.** « L'État est la structure permanente ; le gouvernement n'en est que l'occupant provisoire — confondre les deux, c'est prendre le personnel pour l'institution et croire que l'État tombe à chaque remaniement. » [[Auteurs/Bodin|Bodin]] distingue déjà formes d'État et formes de gouvernement ([[Œuvres/Les Six Livres de la République|République]], I, 8).
+
+**Pouvoir / violence.** « Le pouvoir est ce qui apparaît quand des hommes agissent ensemble ; la violence est ce qui reste quand ils ont cessé de le faire — elle peut détruire le pouvoir, jamais le produire. » [[Auteurs/Hannah Arendt|Arendt]], *Du mensonge à la violence*, « Sur la violence », p. 144.
+
+**Légal / légitime.** « Une loi peut être parfaitement légale et parfaitement inique : la légalité dit qu'elle a été posée selon les formes, la légitimité demande au nom de quoi elle oblige. » Voir [[Repères/Légal - Légitime|Légal / Légitime]].
+
+**Souveraineté indivisible / divisible.** « La souveraineté est une comme titre et divisible comme exercice : Montesquieu ne partage pas la souveraineté, il en distribue les fonctions. »
+
+**État / ordre juridique.** « Dire que l'État est un ordre juridique, c'est dire qu'il n'y a pas de pouvoir d'État avant le droit qui l'institue — non que l'État se réduise à un recueil de normes. » [[Auteurs/Kelsen|Kelsen]], *Théorie pure du droit*, § 41.
+
+### 11.2 Quatre cartes conceptuelles
+
+**« L'État n'est pas un sujet mais un rapport. »**
+*Thèse.* Pas de volonté substantielle ni de « tête » de l'État : un ensemble de positions, de capitaux, de pratiques. *Auteur.* [[Auteurs/Bourdieu|Bourdieu]] (le champ bureaucratique), relayé par [[Auteurs/Foucault|Foucault]] et par Marx (l'État comme rapport social). *Objection.* Sans sujet, qui décide ? Schmitt : la souveraineté est décision ; les juristes : l'État est une personne morale. *Réponse.* Le rapport produit des **effets de sujet** : l'État est une fiction collective aux effets bien réels, et la décision est elle-même un effet de champ. On garde la décision sans restaurer la substance.
+
+**« La légitimité ne se réduit pas à la légalité. »**
+*Thèse.* La conformité à la norme ne suffit pas à justifier l'obéissance. *Auteur.* Weber (croyance), Habermas (justifiabilité), Constant (limite). *Objection.* Kelsen : la justice est un idéal irrationnel, la validité suffit à la science du droit ; tout pouvoir effectif finit par se croire légitime. *Réponse.* Distinguer validité, effectivité et justification : trois questions, non une. La légitimité est une **exigence**, non un fait constatable.
+
+**« Le monopole de la violence est un moyen, non une fin. »**
+*Thèse.* Weber définit l'État par son moyen spécifique, non par sa fin : la définition est descriptive et laisse ouverte la justification. *Auteur.* [[Auteurs/Weber|Weber]], « La politique comme vocation » (1919). *Objection.* Arendt : réduire l'État à la violence, c'est manquer le pouvoir ; Clastres : la définition présuppose l'État comme forme achevée. *Réponse.* Weber ne dit pas que l'État **est** violence, mais qu'il en revendique le monopole **légitime** — le mot rouvre la question de la fin (sécurité, justice, liberté).
+
+**« L'État de droit est une conquête, pas une essence. »**
+*Thèse.* La soumission du pouvoir à des normes contrôlables est historique, fragile, réversible. *Auteur.* Kant (la constitution républicaine comme exigence), Montesquieu (l'équilibre), Habermas (la justification). *Objection.* Kelsen : tout État est un ordre juridique, donc tout État serait État de droit. *Réponse.* Kelsen parle de forme ; la conquête concerne la **limitation effective** — juridictions, contrôle, droits opposables. Un ordre juridique peut parfaitement être un ordre de terreur.
+
+### 11.3 Cinq pièges d'oral
+
+- **Confondre État et nation.** L'un est juridico-politique, l'autre culturel-historique ; ils coïncident dans l'« État-nation » sans s'identifier. Un État peut contenir plusieurs nations, une nation peut être sans État.
+- **Réduire l'État à la violence.** Contresens arendtien : la violence est instrumentale et destructrice du pouvoir ; un État qui n'a plus que la violence a perdu le pouvoir.
+- **Attribuer à Marx le « dépérissement ».** La formule est d'Engels, *Anti-Dühring* (1878) : l'État « ne s'abolira pas, il s'éteindra ». Marx parle de conquête du pouvoir.
+- **Mal placer « le pouvoir arrête le pouvoir ».** C'est *De l'esprit des lois*, XI, **4** — non XI, 3, qui traite de la séparation de la puissance de juger.
+- **Traduire *Gewalt* par « violence » sans le signaler.** *Gewalt* désigne aussi la puissance publique (*Staatsgewalt*) ; « violence physique légitime » est un usage de traduction, non une équivalence.
+
+### 11.4 Trois questions probables du jury
+
+**« L'État a-t-il un fondement ? »**
+Séparer d'abord origine et fondement : l'origine est historique (guerre, appropriation, contrat), le fondement est normatif. Trois familles de réponses : la nature (Aristote, l'homme animal politique), la convention (Hobbes, Locke, Rousseau), la raison (Kant, le contrat originaire comme idée de la raison). Aucune ne « démontre » l'État : elles justifient une obligation conditionnelle. Kelsen ajoute que la chaîne des normes s'arrête à une norme fondamentale présupposée — le fondement se dérobe au moment où on le saisit. Synthèse : pas de fondement absolu, des justifications relatives et révisables.
+
+**« Peut-on être libre sans État ? »**
+Cela dépend de la liberté invoquée. Si c'est l'indépendance, oui — mais exposée à la force d'autrui : c'est l'état de nature de Hobbes, où la liberté de l'un menace l'autre. Si c'est l'autonomie, elle suppose des institutions qui la forment : sans école, sans droit, sans espace public, elle reste un mot. Les anarchistes répondent qu'on peut instituer la liberté sans État (Proudhon, Kropotkine), et Clastres montre des sociétés qui y parviennent — mais elles ne sont pas sans pouvoir, seulement sans pouvoir **coercitif séparé**. Réponse honnête : libre sans État, oui ; sans institutions, non.
+
+**« L'État est-il neutre ? »**
+Non, si la neutralité est absence de valeurs : toute décision engage une conception du bien, et Bourdieu montre que l'État inculque la croyance au bien commun. Oui, si c'est la neutralité de justification : l'État libéral doit motiver ses actes par des raisons publiques, sans invoquer une doctrine compréhensive (Rawls, Habermas). Cette neutralité n'est pas donnée : elle est une conquête institutionnelle (laïcité, contrôle de constitutionnalité, séparation des pouvoirs) et elle est militante — elle ne tolère pas ses ennemis (Popper). Neutre ne veut donc pas dire sans valeurs, mais impartial dans la justification.
+
+### 11.5 Méthode de commentaire en quatre temps : *Léviathan*, ch. XVII
+
+**1. Situer.** Le texte n'est pas isolé : le ch. XIII établit la guerre de chacun contre chacun, le ch. XIV la loi de nature et le transfert de droit, le ch. XVII la **génération** du Léviathan, le ch. XVIII les droits du souverain. Commenter le ch. XVII, c'est commenter un passage : la sortie de l'état de nature n'est pas un progrès moral, c'est une opération de construction.
+
+**2. Dégager la thèse et le mouvement.** Hobbes répond à une question précise : comment une **multitude** devient-elle **une** personne ? Par la représentation : les individus s'autorisent mutuellement à être représentés par un tiers, et cette unité d'autorisation fait l'unité politique. Le mouvement est celui d'une fabrication : de la pluralité à l'unité, du naturel à l'artificiel.
+
+**3. Analyser les concepts et le lexique.** *Personne* (acteur et auteur), *autorisation*, *covenant*, *commonwealth* : le vocabulaire est juridique et théâtral, non biologique. La métaphore du « dieu mortel » doit être commentée comme telle : elle dit à la fois la toute-puissance et la mortalité de l'institution — un dieu qui doit être entretenu par les hommes. Voir § 12.2 sur *commonwealth* / « République ».
+
+**4. Problématiser.** Deux lignes. L'**artifice** : si l'État est une œuvre humaine, il peut être défait ; d'où le droit inaliénable à la vie et la question de la résistance. La **représentation** : le souverain n'étant pas partie au pacte, qui juge de la trahison du mandat ? C'est le point où Locke (le *trust* révocable) et Schmitt (la décision sans juge) se séparent. On peut clore en montrant que la force du texte est aussi sa fragilité : la fiction doit être crue pour tenir.
+
+*Variante Arendt, ch. V.* Même méthode : situer le chapitre dans la triade travail/œuvre/action ; dégager la thèse (le pouvoir naît de la pluralité agissante) ; analyser le lexique (*power*, « puissance », *strength*, *force*, *violence* — quatre termes distincts) ; problématiser la fragilité essentielle du pouvoir, qui « retombe dès que les hommes se dispersent ».
 
 ## 12. Traductions divergentes
 

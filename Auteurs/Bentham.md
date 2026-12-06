@@ -13,7 +13,7 @@ Juriste, réformateur et philosophe britannique, fondateur de l'**utilitarisme**
 
 **Problème directeur** : comment fonder la morale et la législation sur un principe unique, clair, non métaphysique — le bonheur — au lieu des principes vagues (nature, raison, droit naturel) qui servent à justifier tout et son contraire ?
 
-*Cf. [[Notions/Bonheur|Bonheur]], [[Notions/Justice|Justice]], [[Notions/Devoir|Devoir]], [[Notions/Etat|État]], [[Mill]]*
+*Cf. [[Notions/Bonheur|Bonheur]], [[Notions/Justice|Justice]], [[Notions/Devoir|Devoir]], [[Notions/Etat|État]], [[Auteurs/Mill|Mill]]*
 
 ---
 
@@ -52,7 +52,7 @@ Le **calcul félicifique** (*felicific calculus*) : additionner les valeurs de p
 
 ### Ce que le calcul suppose
 
-- **Commensurabilité** : tous les plaisirs sont comparables sur une échelle unique — c'est le point que Mill attaquera (plaisirs supérieurs/inférieurs, *cf. [[Mill]]*).
+- **Commensurabilité** : tous les plaisirs sont comparables sur une échelle unique — c'est le point que Mill attaquera (plaisirs supérieurs/inférieurs, *cf. [[Auteurs/Mill|Mill]]*).
 - **Interchangeabilité des personnes** : le calcul additionne sans distinguer qui jouit et qui souffre — point que Rawls attaquera (*cf. § 5*).
 - **Publicité** : le calcul est un instrument de **législateur**, pas de conscience privée — Bentham pense la morale comme législation rationnelle, non comme vertu intérieure.
 
@@ -66,7 +66,7 @@ Toute motivation passe par plaisir/douleur, mais ceux-ci opèrent par quatre can
 
 ### Psychologie associationniste
 
-Bentham hérite de l'associationnisme (Hartley, Hume — *cf. [[Hume]]*) : les idées se lient par contiguïté et répétition ; l'éducation et la législation peuvent donc **former** les associations et ainsi former les désirs. D'où l'optimisme réformateur : rien n'est naturellement mauvais, tout est affaire de sanctions bien conçues.
+Bentham hérite de l'associationnisme (Hartley, Hume — *cf. [[Auteurs/Hume|Hume]]*) : les idées se lient par contiguïté et répétition ; l'éducation et la législation peuvent donc **former** les associations et ainsi former les désirs. D'où l'optimisme réformateur : rien n'est naturellement mauvais, tout est affaire de sanctions bien conçues.
 
 ---
 
@@ -89,7 +89,7 @@ La peine est un **mal** (elle inflige de la douleur) ; elle n'est justifiée que
 ## 5. Critiques et objections
 
 1. **Mesure impossible** : les sept circonstances ne sont pas mesurables en unités communes ; le calcul est une fiction méthodologique (objection constante depuis Mill).
-2. **Qualité des plaisirs** (Mill, 1861) : le calcul ignore la différence de valeur entre les plaisirs — « être Socrate mécontent » vaut mieux que « porc satisfait » (*cf. [[Mill]]*, § 1).
+2. **Qualité des plaisirs** (Mill, 1861) : le calcul ignore la différence de valeur entre les plaisirs — « être Socrate mécontent » vaut mieux que « porc satisfait » (*cf. [[Auteurs/Mill|Mill]]*, § 1).
 3. **Séparation des personnes** (Rawls, *A Theory of Justice*, 1971, § 5) : le total du bonheur peut sacrifier des individus — la société n'est pas une personne. *Cf. [[Concepts/Voile d'ignorance|Voile d'ignorance]]*.
 4. **Machine à expériences** (Nozick, 1974, § 3) : le plaisir n'est pas tout — nous refuserions une vie de plaisir simulé. *Cf. [[Notions/Bonheur|Bonheur]]*.
 5. **Droits** : le rejet des droits naturels rend difficile la protection de l'individu contre la majorité — si la loi crée les droits, la loi peut les retirer. Réponse benthamienne : la loi elle-même est jugée par l'utilité, qui protège mieux que des droits métaphysiques.
@@ -106,14 +106,14 @@ La peine est un **mal** (elle inflige de la douleur) ; elle n'est justifiée que
 | Morale | législation, sanctions | liberté, individualité |
 | Fondement | psychologie hédoniste | psychologie + témoignage des compétents |
 
-Mill est le disciple critique : il garde le principe, corrige la psychologie et ajoute la liberté comme condition du bonheur (et non comme simple variable). *Cf. [[Mill]]*.
+Mill est le disciple critique : il garde le principe, corrige la psychologie et ajoute la liberté comme condition du bonheur (et non comme simple variable). *Cf. [[Auteurs/Mill|Mill]]*.
 
 ---
 
 ## 7. Relations et usage en dissertation
 
-- **Influences** : Beccaria (formule du plus grand bonheur), Hume (utilité, associationnisme — *cf. [[Hume]]*), Helvétius et les philosophes français du XVIIIᵉ (sensisme, législation).
-- **Oppositions** : Kant (la morale du devoir contre la morale du bonheur — *cf. [[Kant]]*, [[Notions/Devoir|Devoir]]), Aristote (eudaimonia contre plaisir — *cf. [[Aristote]]*), Rousseau (volonté générale contre somme des intérêts — *cf. [[Rousseau]]*, [[Concepts/Volonté générale|Volonté générale]]), Rawls, Nozick, Foucault (Panopticon).
+- **Influences** : Beccaria (formule du plus grand bonheur), Hume (utilité, associationnisme — *cf. [[Auteurs/Hume|Hume]]*), Helvétius et les philosophes français du XVIIIᵉ (sensisme, législation).
+- **Oppositions** : Kant (la morale du devoir contre la morale du bonheur — *cf. [[Auteurs/Kant|Kant]]*, [[Notions/Devoir|Devoir]]), Aristote (eudaimonia contre plaisir — *cf. [[Auteurs/Aristote|Aristote]]*), Rousseau (volonté générale contre somme des intérêts — *cf. [[Auteurs/Rousseau|Rousseau]]*, [[Concepts/Volonté générale|Volonté générale]]), Rawls, Nozick, Foucault (Panopticon).
 - **Notions** : [[Notions/Bonheur|Bonheur]] (hédonisme quantitatif), [[Notions/Justice|Justice]] (législation), [[Notions/Devoir|Devoir]] (principe d'utilité contre devoir), [[Notions/Etat|État]] (code, réforme), [[Notions/Travail|Travail]] (paupérisme, réforme sociale).
 - **Concepts** : [[Concepts/Voile d'ignorance|Voile d'ignorance]] (critique rawlsienne), [[Concepts/Eudaimonia|Eudaimonia]] (contraste aristotélicien).
-- **Auteurs** : [[Mill]], [[Kant]], [[Hume]], [[Aristote]], [[Rousseau]], [[Hobbes]] (psychologie des motivations).
+- **Auteurs** : [[Auteurs/Mill|Mill]], [[Auteurs/Kant|Kant]], [[Auteurs/Hume|Hume]], [[Auteurs/Aristote|Aristote]], [[Auteurs/Rousseau|Rousseau]], [[Auteurs/Hobbes|Hobbes]] (psychologie des motivations).

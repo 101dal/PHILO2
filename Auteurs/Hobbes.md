@@ -70,7 +70,7 @@ Le frontispice de l'édition de 1651 (gravé par Abraham Bosse d'après un dessi
 
 ## 7. Rapport à Descartes
 
-Hobbes est l'auteur des **troisièmes Objections** aux *Méditations métaphysiques* de [[Descartes]] (1641, publiées avec les premières réponses). Trois lignes de critique :
+Hobbes est l'auteur des **troisièmes Objections** aux *Méditations métaphysiques* de [[Auteurs/Descartes|Descartes]] (1641, publiées avec les premières réponses). Trois lignes de critique :
 1. **Contre le cogito** : Hobbes objecte que « je pense, donc je suis » ne prouve pas que je suis une **chose pensante** (*res cogitans*) — on peut conclure seulement qu'il y a de la pensée, non que le penseur est une substance immatérielle. La distinction âme/corps est une abstraction grammaticale : « je marche, donc je suis » prouverait aussi que je suis une chose qui marche.
 2. **Contre l'idée de Dieu** : l'idée d'infini n'est pas une idée positive mais la négation de la finitude (nous ne connaissons l'infini que par l'absence de limites) — donc elle ne peut pas être une idée innée placée en nous par Dieu.
 3. **Contre la distinction substance/accident** : Hobbes refuse la métaphysique des substances ; il n'y a que des **corps** et leurs modifications. La définition scolastique de la substance est inintelligible.
@@ -84,7 +84,7 @@ L'état de nature hobbesien est repris et **transformé** par la tradition contr
 - **[[Auteurs/Rousseau|Rousseau]]** (*Discours sur l'origine de l'inégalité*, 1755) : l'état de nature hobbesien est une **projection** de l'homme socialisé dans l'homme naturel. Rousseau décrit un état de nature où l'homme est **bon**, paisible, sans langage ni propriété — la guerre et la méfiance sont des produits de la sociabilité, non de la nature. Le contrat rousseauiste ne transfère pas la volonté à un souverain : il la **totalise** (volonté générale), et le souverain est le peuple lui-même.
 - **[[Auteurs/Spinoza|Spinoza]]** (contemporain, *Traité théologico-politique*, 1670) : reprise de l'état de nature comme état de droit naturel (le droit coïncide avec la puissance), mais refus de l'absolutisme : la souveraineté est plus sûre entre plusieurs mains, et la fin de l'État est la liberté (de penser et d'exprimer).
 - **[[Auteurs/Hume|Hume]]** : critique du contrat comme fiction historique, mais reprise de l'analyse des conventions comme solutions à des problèmes de coordination.
-- **[[Kant]]** : reprise de l'état de nature comme état de guerre (même entre États), et de l'impératif de sortie (*Qu'est-ce que les Lumières ?*, *Vers la paix perpétuelle*) — mais fondée sur le droit, non sur la peur.
+- **[[Auteurs/Kant|Kant]]** : reprise de l'état de nature comme état de guerre (même entre États), et de l'impératif de sortie (*Qu'est-ce que les Lumières ?*, *Vers la paix perpétuelle*) — mais fondée sur le droit, non sur la peur.
 
 L'héritage le plus profond : Hobbes invente la **théorie de l'État moderne comme artifice** — l'État n'est pas naturel, il est institué ; il n'a pas de fin métaphysique, il a une fonction (sécurité) ; il n'est pas limité par une loi naturelle accessible à tous, il est limité par sa propre rationalité. Tout le libéralisme moderne (droits naturels, limitation du pouvoir) se construit **contre** Hobbes en reprenant son cadre (état de nature, contrat, artifice).
 

@@ -36,5 +36,5 @@ Influence majeure sur l'**École de Francfort** (via Adorno), sur Arendt, sur **
 ## 8. Réseau
 
 - **Auteurs** : [[Auteurs/Adorno|Adorno]], [[Auteurs/Marx|Marx]], [[Auteurs/Hannah Arendt|Arendt]], [[Auteurs/Heidegger|Heidegger]] (contemporain). À créer : Baudelaire, Kafka, Scholem, Brecht.
-- **Notions** : [[Notions/Art|Art]], [[Notions/Temps|Temps]], [[Notions/Technique|Technique]], [[Notions/Etat|État]], [[Notions/Histoire|Histoire]].
+- **Notions** : [[Notions/Art|Art]], [[Notions/Temps|Temps]], [[Notions/Technique|Technique]], [[Notions/Etat|État]], Histoire.
 - **Exemples** : [[Exemples/Les Demoiselles d'Avignon|Les Demoiselles d'Avignon]], [[Exemples/Blow-Up (Antonioni)|Blow-Up]] (l'image et la vérité).

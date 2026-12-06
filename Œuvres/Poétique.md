@@ -47,7 +47,7 @@ La *Poétique* est un traité de l'école du Lycée, rédigé vraisemblablement 
 ## 5. Pourquoi cette œuvre compte
 
 1. **Elle fonde l'esthétique comme discipline** : premier traité qui traite l'art par sa *fonction propre* (produire un plaisir spécifique par des moyens spécifiques), non comme copie ou comme morale déguisée. Toute l'esthétique moderne (de Batteux à Danto) en dérive, même en la corrigeant.
-2. **Elle légitime la fiction** : « plus philosophique que l'histoire » — le possible intelligible vaut le réel documenté. Fondement de toutes les théories modernes de la fiction, du roman au cinéma (cf. [[Notions/Art|Art]], [[Notions/Réel|Réel]]).
+2. **Elle légitime la fiction** : « plus philosophique que l'histoire » — le possible intelligible vaut le réel documenté. Fondement de toutes les théories modernes de la fiction, du roman au cinéma (cf. [[Notions/Art|Art]], Réel).
 3. **Elle inverse le platonisme esthétique** : là où Platon voit dégradation et excitation des passions, Aristote voit organisation intelligible et traitement des passions. La querelle de la mimésis (cf. [[Concepts/Mimésis|Mimésis]]) traverse toute l'histoire de l'art : de la *Poetica* de la Renaissance aux théories du réalisme.
 4. **Elle théorise la structure narrative** : unité d'action, péripétie, reconnaissance, *hamartia* — concepts devenus des outils universels de l'analyse dramatique et cinématographique.
 
@@ -64,5 +64,5 @@ La *Poétique* est un traité de l'école du Lycée, rédigé vraisemblablement 
 - **En amont** : [[Auteurs/Platon|Platon]] (*République* X, 595a-608b : la condamnation de la mimésis que la *Poétique* retourne ; *Ion* sur l'inspiration poétique).
 - **En aval** : Horace (*Art poétique*), la poétique néo-classique (Dacier, Boileau), Lessing (*Dramaturgie de Hambourg*, 1767 — réinterprétation de la catharsis), Nietzsche (*La Naissance de la tragédie*, 1872 — contre l'« esthétique socratique » d'Aristote), Freud (Œdipe comme exemple canonique de la reconnaissance), la narratologie moderne (Aristoteles et la théorie du récit).
 - **Œuvres liées** : [[Œuvres/Éthique à Nicomaque|Éthique à Nicomaque]] (la *praxis* comme objet de la tragédie — la tragédie imite des actions, non des productions).
-- **Notions** : [[Notions/Art|Art]], [[Notions/Vérité|Vérité]] (le possible vs le réel), [[Notions/Réel|Réel]] (fiction), [[Notions/Langage|Langage]] (métaphore, chap. 22).
-- **Concepts** : [[Concepts/Mimésis|Mimésis]], fiches à venir : [[Catharsis]], [[Hamartia]], [[Péripétie]], [[Anagnôrisis]], [[Vraisemblance]].
+- **Notions** : [[Notions/Art|Art]], [[Notions/Vérité|Vérité]] (le possible vs le réel), Réel (fiction), [[Notions/Langage|Langage]] (métaphore, chap. 22).
+- **Concepts** : [[Concepts/Mimésis|Mimésis]], fiches à venir : [[Concepts/Catharsis|Catharsis]], Hamartia, Péripétie, Anagnôrisis, Vraisemblance.

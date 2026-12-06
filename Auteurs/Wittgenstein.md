@@ -84,8 +84,8 @@ Notes des dix-huit derniers mois, éditées par Anscombe et von Wright. Point de
 
 - **Auteurs** : [[Auteurs/Frege|Frege]] — héritage et rupture ; Russell (à créer) ; [[Auteurs/Austin|Austin]] et [[Auteurs/Searle|Searle]] — actes de langage et règles ; Kripke (à créer) — lecture sceptique ; [[Auteurs/Descartes|Descartes]] (scepticisme de *De la certitude*) ; [[Auteurs/Saint Augustin|saint Augustin]] (§ 1) ; [[Auteurs/Schopenhauer|Schopenhauer]] (influence sur le *Tractatus*) ; contraste avec [[Auteurs/Heidegger|Heidegger]] — langage comme demeure de l'être *vs* pratiques et outils.
 - **Notions** : [[Notions/Langage|Langage]] (jeux de langage, usage, formes de vie) · [[Notions/Vérité|Vérité]] · [[Notions/Science|Science]] · [[Notions/Raison|Raison]] · [[Notions/Conscience|Conscience]] et [[Notions/Inconscient|Inconscient]] · [[Notions/Religion|Religion]] (mysticisme, croyance religieuse).
-- **Concepts (à créer)** : [[Concepts/Jeu de langage|Jeu de langage]] · [[Concepts/Forme de vie|Forme de vie]] · [[Concepts/Air de famille|Air de famille]].
-- **Œuvres (à créer)** : [[Œuvres/Tractatus logico-philosophicus|Tractatus logico-philosophicus]] · [[Œuvres/Recherches philosophiques|Recherches philosophiques]] · [[Œuvres/De la certitude|De la certitude]].
+- **Concepts (à créer)** : Jeu de langage · [[Concepts/Forme de vie|Forme de vie]] · Air de famille.
+- **Œuvres (à créer)** : [[Œuvres/Tractatus logico-philosophicus|Tractatus logico-philosophicus]] · [[Œuvres/Recherches philosophiques|Recherches philosophiques]] · De la certitude.
 - **Repères** : [[Repères/Théorie - Pratique|Théorie / Pratique]] · [[Repères/Croire - Savoir|Croire / Savoir]] · [[Repères/Origine - Fondement|Origine / Fondement]] · [[Repères/Absolu - Relatif|Absolu / Relatif]].
 
 ## 10. Sources

@@ -61,4 +61,4 @@ Dans le *Système des Beaux-Arts* (1920), [[Auteurs/Alain|Alain]] critique l'id�
 
 ## Réseau
 
-[[Notions/Art|Art]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Auteurs/Alain|Alain]] · [[Auteurs/Schiller|Schiller]] · [[Auteurs/Platon|Platon]] · [[Concepts/Goût|Goût]] · [[Concepts/Mimésis|Mimésis]] · [[Concepts/Catharsis|Catharsis]] · [[Notions/Imagination|Imagination]] (à créer — faculté productrice chez Kant, décisive dans l'idée esthétique du §49).
+[[Notions/Art|Art]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Auteurs/Alain|Alain]] · [[Auteurs/Schiller|Schiller]] · [[Auteurs/Platon|Platon]] · [[Concepts/Goût|Goût]] · [[Concepts/Mimésis|Mimésis]] · [[Concepts/Catharsis|Catharsis]] · Imagination (à créer — faculté productrice chez Kant, décisive dans l'idée esthétique du §49).

@@ -23,7 +23,7 @@ Le problème auquel le concept répond : le pacte social crée, à partir d'homm
 
 ### Influence : Kant et la Révolution
 
-Kant transpose la structure : la volonté morale légifère universellement pour tous les êtres raisonnables (voir [[Impératif catégorique]], formule de l'autonomie, 4:431) — l'autonomie kantienne est la version rationnelle de la co-législation rousseauiste, débarrassée du corps politique et de la coercition. La Révolution française s'est revendiquée de Rousseau : le *Contrat social* est parmi les textes les plus cités des débats révolutionnaires, et Robespierre invoque la volonté générale ⚠️ à appuyer sur des citations précises — le fait historique (influence rousseauiste du jacobinisme) est solide, son évaluation est une question d'interprétation.
+Kant transpose la structure : la volonté morale légifère universellement pour tous les êtres raisonnables (voir [[Concepts/Impératif catégorique|Impératif catégorique]], formule de l'autonomie, 4:431) — l'autonomie kantienne est la version rationnelle de la co-législation rousseauiste, débarrassée du corps politique et de la coercition. La Révolution française s'est revendiquée de Rousseau : le *Contrat social* est parmi les textes les plus cités des débats révolutionnaires, et Robespierre invoque la volonté générale ⚠️ à appuyer sur des citations précises — le fait historique (influence rousseauiste du jacobinisme) est solide, son évaluation est une question d'interprétation.
 
 ## Distinctions
 
@@ -47,7 +47,7 @@ Kant transpose la structure : la volonté morale légifère universellement pour
 
 ## Réseau
 
-[[Notions/Etat|État]] · [[Notions/Justice]] · [[Notions/Liberté]] · [[Notions/Devoir]] · [[Autonomie]] (l'auto-prescription collective) · [[Impératif catégorique]] (la législation universelle comme transposition morale) · [[Aliénation]] (aliéner sa liberté : ce qu'interdit I, 4) · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · [[Talmon]] · [[Isaiah Berlin]] · [[Tocqueville]] · [[Rawls]]
+[[Notions/Etat|État]] · [[Notions/Justice]] · [[Notions/Liberté]] · [[Notions/Devoir]] · [[Concepts/Autonomie|Autonomie]] (l'auto-prescription collective) · [[Concepts/Impératif catégorique|Impératif catégorique]] (la législation universelle comme transposition morale) · [[Concepts/Aliénation|Aliénation]] (aliéner sa liberté : ce qu'interdit I, 4) · [[Auteurs/Rousseau|Rousseau]] · [[Auteurs/Kant|Kant]] · Talmon · [[Auteurs/Isaiah Berlin|Isaiah Berlin]] · [[Auteurs/Tocqueville|Tocqueville]] · [[Auteurs/Rawls|Rawls]]
 
 ## Utilisation à l'oral
 

@@ -33,7 +33,7 @@ Comment concilier le **déterminisme intégral** (tout suit nécessairement de l
 
 1. **Il n'y a qu'une substance** (I, prop. 14-15) : ni Dieu et le monde comme deux ordres, ni pensée et étendue comme deux substances (contre [[Auteurs/Descartes|Descartes]]). D'où *Deus sive Natura*, formule de la préface de IV.
 2. **Le parallélisme** (II, prop. 7) : l'âme et le corps ne s'actionnent pas l'un l'autre, ils expriment la même chose sous deux attributs.
-3. **Le conatus comme essence** (III, prop. 6-7) : le désir est l'essence actuelle de l'homme, non un manque (voir [[Notions/Désir|Désir]]).
+3. **Le conatus comme essence** (III, prop. 6-7) : le désir est l'essence actuelle de l'homme, non un manque (voir [[Concepts/Désir|Désir]]).
 4. **Critique du libre arbitre** (II, prop. 35, scolie ; *Lettre 58*) : les hommes se croient libres parce qu'ils sont conscients de leurs désirs et ignorants des causes.
 5. **Les trois genres de connaissance** (II, prop. 40, scolie 2) et la béatitude par le troisième genre (V, prop. 33).
 6. **Amour intellectuel de Dieu** (V, prop. 32-36) : éternité partielle de l'esprit dans la connaissance adéquate.
@@ -54,5 +54,5 @@ I, déf. 3-6 ; I, prop. 11, 14, 15, 17 (scolie), 29 (scolie) ; **I, Appendice** 
 
 - Autres œuvres de Spinoza : *Traité théologico-politique* (1670), *Traité politique* (1677), *Traité de la réforme de l'entendement* (inachevé), *Lettres*.
 - [[Auteurs/Descartes|Descartes]] (cible : dualisme, libre arbitre, *Passions de l'âme*), [[Auteurs/Leibniz|Leibniz]], [[Auteurs/Hegel|Hegel]], [[Auteurs/Nietzsche|Nietzsche]], [[Auteurs/Deleuze|Deleuze]] (*Spinoza et le problème de l'expression*, 1968).
-- Notions : [[Notions/Liberté|Liberté]], [[Notions/Nature|Nature]], [[Notions/Bonheur|Bonheur]], [[Notions/Religion|Religion]], [[Notions/Conscience|Conscience]], [[Notions/Vérité|Vérité]], [[Notions/Désir|Désir]].
+- Notions : [[Notions/Liberté|Liberté]], [[Notions/Nature|Nature]], [[Notions/Bonheur|Bonheur]], [[Notions/Religion|Religion]], [[Notions/Conscience|Conscience]], [[Notions/Vérité|Vérité]], [[Concepts/Désir|Désir]].
 - Concepts : [[Concepts/Conatus|Conatus]], [[Concepts/Substance|Substance]].

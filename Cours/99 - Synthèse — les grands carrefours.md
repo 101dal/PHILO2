@@ -1,11 +1,11 @@
 ---
 type: cours
-tags: [cours, synthèse, carrefours, méthode]
+tags: [cours, synthèse, méthode]
 ---
 
 # Synthèse — les grands carrefours
 
-*Cours 99 — la carte des notions, des tensions et des conditions*
+*Cours 99 — la carte des notions et la pratique des problèmes*
 
 ## Table des matières
 
@@ -13,11 +13,11 @@ tags: [cours, synthèse, carrefours, méthode]
 2. Définitions et distinctions
 3. Moments décisifs
 4. Thèses, arguments, objections
-5. Relations : les six carrefours
+5. Relations entre les notions — les cinq grands carrefours
 6. Exemples
 7. Synthèse
 8. Questions d'oral
-9. Transition — la sortie
+9. Clôture — ce qui reste ouvert
 - Annexe A — Lexique
 - Annexe B — Repères chronologiques
 
@@ -25,561 +25,771 @@ tags: [cours, synthèse, carrefours, méthode]
 
 ## 1. Ouverture et problème
 
-### 1.1 La caverne
+### 1.1 La carte du Tendre
 
-Dans le livre VII de la *République*, Platon décrit des hommes enchaînés depuis l'enfance au fond d'une caverne. Ils ont les jambes et le cou pris dans des liens, et ils ne peuvent regarder que devant eux, vers la paroi. Derrière eux brûle un feu ; entre le feu et les prisonniers passe un chemin surélevé, le long duquel des porteurs font défiler des objets, des statues, des figures d'animaux. Les prisonniers ne voient que les ombres projetées sur la paroi, et ils entendent les échos des voix. Pour eux, ces ombres sont le réel : ils n'ont jamais vu autre chose, et ils n'ont aucune raison de douter.
+En 1654, Madeleine de Scudéry publie le premier volume de *Clélie, histoire romaine*. Au milieu du récit, une gravure représente le « pays du Tendre ». Ce n'est pas une carte géographique : aucun voyageur ne s'y est rendu, aucune frontière ne la borne. On y trouve pourtant des fleuves — l'Inclination, l'Estime, la Reconnaissance —, des villages — Billets doux, Petits Soins, Assiduité —, et une mer d'Inimitié qui menace les rivages. La carte ne décrit pas un territoire ; elle construit un espace pour s'orienter dans une passion. Elle indique par où l'on peut passer, où l'on se perd, et ce que coûte chaque détour.
 
-Un prisonnier est délivré. Il se retourne, il est ébloui par le feu, il découvre les objets, puis le chemin, puis la sortie. Dehors, il voit les choses mêmes, les arbres, les astres, et enfin le soleil. Il comprend que ce qu'il prenait pour le réel n'était que des ombres. Mais il doit redescendre dans la caverne. Ses yeux, habitués à la lumière, ne distinguent plus les ombres ; les autres se moquent de lui, disent qu'il est revenu aveugle, et s'il tente de les délier, ils sont prêts à le tuer.
+Une synthèse philosophique ressemble à cette carte. Elle ne recopie pas les cours qu'elle rassemble ; elle construit un espace où les problèmes se situent les uns par rapport aux autres. Elle a la même ambition et le même risque. L'ambition : rendre visible ce que la succession des cours dispersait, les passages, les impasses, les proximités trompeuses. Le risque : faire croire que tout communique, que les distances sont courtes et que les noms suffisent. Une carte qui efface les reliefs n'oriente plus ; elle égare avec assurance.
 
-L'allégorie est célèbre, et sa célébrité risque de la rendre inoffensive. Elle est pourtant le dispositif le plus complet de toute l'histoire de la philosophie. Elle contient à la fois une théorie de la connaissance (les degrés de l'être et du savoir), une théorie du sujet (l'éducation comme conversion du regard), une théorie de l'image (l'ombre, le reflet, la copie), une théorie du réel (ce qui résiste à l'ombre), une théorie de la cité (le retour du philosophe, le conflit avec les prisonniers), une théorie du langage (l'écho, la parole qui nomme), une théorie du désir (les chaînes, l'attachement aux ombres) et une théorie du temps (la sortie, le chemin, le retour).
-
-La caverne est donc le carrefour des carrefours. Elle montre que les notions ne sont pas des objets séparés, posés côte à côte comme des livres sur une étagère. Elles sont des moments d'une même expérience : celle d'un être qui voit mal, qui apprend à voir, et qui doit revenir parmi ceux qui voient mal. La philosophie n'est pas une collection de réponses ; elle est une manière de se situer dans la caverne, de distinguer les ombres, de tester la lumière, et de revenir.
+La carte du Tendre a un mérite décisif : elle distingue les chemins et les impasses. Elle a un défaut : elle donne à la passion une géographie trop lisible, comme si l'amour se parcourait par étapes numérotées. Une bonne carte philosophique doit tenir les deux exigences à la fois : indiquer des passages réels, et préserver l'opacité de ce qui ne se laisse pas parcourir si vite. C'est pourquoi la synthèse ne sera pas un résumé. Un résumé reproduit ce qui a été dit ; une carte montre où cela se dit, et ce que cela permet de dire ailleurs.
 
 ### 1.2 Le problème central
 
-Ce cours est le dernier de la série. Il vient après dix-sept notions et cinq notions transversales. Chacune a été traitée pour elle-même, avec ses définitions, ses moments, ses thèses, ses objections, ses exemples. Le risque, à ce point, est double.
+Les dix-sept notions du programme et les cinq notions transversales ont été traitées dans des cours distincts. Chacune a été définie, distinguée, confrontée à ses thèses et à ses objections. La question qui organise ce dernier cours est la suivante : **ces vingt-deux notions forment-elles un système, ou seulement une constellation de problèmes ?**
 
-Le premier risque est celui du **système**. On pourrait vouloir tout ordonner sous un principe unique, déduire les notions les unes des autres, montrer que tout se tient dans une architecture. Ce rêve a une longue histoire : il est celui de Platon dans la *République*, d'Aristote dans la *Métaphysique*, de Kant dans l'architectonique, de Hegel dans la *Phénoménologie de l'esprit*. Il a une grandeur : il rappelle qu'aucune notion n'est isolée. Mais il a aussi une violence : il absorbe les différences, il domestique le négatif, il transforme le réel en moment d'un discours. Les critiques du système — Kierkegaard, Nietzsche, Wittgenstein, Adorno — ont montré que le tout peut être une prison, et que la synthèse peut être une manière de ne plus écouter ce qui résiste.
+Trois réponses structurent le champ.
 
-Le deuxième risque est celui de la **somme**. On pourrait juxtaposer les cours, récapituler chaque notion, ajouter des tableaux, et appeler cela une synthèse. Ce serait une encyclopédie, non une pensée. Une somme ne pense pas les relations ; elle les aligne. Elle rassure par l'ordre, mais elle ne fait pas avancer la question. Le risque est d'autant plus grand que la série est longue : plus il y a de matière, plus il est tentant de la classer au lieu de la travailler.
+La première répond **oui, elles forment un système**. Il existerait une notion première, dont les autres dériveraient ou dépendraient : la conscience, le langage, la raison, le désir, le pouvoir, la reconnaissance. Chacune de ces candidatures a été essayée dans l'histoire de la philosophie, et chacune a sa force. La conscience semble le point de départ de toute expérience ; le langage, la condition de toute pensée propositionnelle ; la raison, la faculté qui ordonne les autres ; le désir, le moteur de l'action et de l'histoire ; le pouvoir, la trame de toute institution. Un système commence par choisir un centre, puis dispose les notions selon leur distance à ce centre.
 
-Ce cours refuse les deux risques. Il ne propose ni un système ni une somme, mais une **cartographie**. Une carte n'est pas le territoire ; elle n'en donne pas une copie exhaustive. Elle sélectionne, elle relie, elle oriente. Elle a une échelle, une légende, des lignes de force et des blancs. Elle est révisable, et elle vaut par ce qu'elle permet de voir et de parcourir.
+La deuxième répond **non, elles ne forment qu'une dispersion**. Le programme serait une liste administrative, héritée de l'enseignement secondaire, sans unité conceptuelle. Les notions seraient des étiquettes commodes pour ranger des problèmes séparés, et la philosophie serait un ensemble d'enquêtes locales, sans plan d'ensemble. Cette réponse a pour elle l'honnêteté : elle refuse les synthèses factices, les analogies décoratives et les grands récits. Elle a pour difficulté de rendre arbitraire la série elle-même : si rien ne relie les notions, pourquoi les avoir traitées ensemble ?
 
-La thèse directrice est la suivante : **les notions philosophiques ne s'opposent pas terme à terme ; elles se conditionnent réciproquement. La synthèse n'est donc pas la résolution des tensions, mais la carte de leurs conditions.** Chaque cours de notions a commencé par une alternative — la conscience ou l'inconscient, la vérité ou la fiction, la liberté ou le déterminisme, le pouvoir ou la norme, la nature ou la technique, la forme ou le temps — et il a fini par transformer l'alternative en question de conditions : à quelles conditions le sujet est-il un, la vérité est-elle légitime, l'action est-elle libre et juste, la contrainte est-elle légitime, la transformation du monde est-elle une habitation, l'œuvre dure-t-elle ?
+La troisième répond que la question est mal posée, parce qu'elle présuppose que l'unité d'une philosophie est nécessairement une unité de fondation ou une absence d'unité. Elle propose un troisième modèle : **une topologie de carrefours**. Les notions ne s'ordonnent pas autour d'un centre, et elles ne sont pas non plus juxtaposées : elles se nouent en des points où plusieurs problèmes se rencontrent, où une thèse prise dans un cours modifie le sens d'une thèse prise dans un autre. L'unité n'est ni un sommet ni une mosaïque ; elle est une circulation réglée.
 
-La synthèse généralise ce geste. Elle ne demande plus « lequel des deux termes a raison ? », mais « quelles conditions permettent de tenir les deux sans les confondre ? ». Elle ne supprime pas les tensions : elle les inscrit dans une carte, elle montre où elles se nouent, et elle indique les chemins qui les traversent.
+Ce cours défendra la troisième réponse. **L'unité de la philosophie est une unité de circulation, non de fondation.** Aucune notion n'est première ; aucune n'est isolable. Ce qui les relie n'est pas un principe unique, mais un ensemble de transferts : la liberté passe de la métaphysique à la politique, la vérité de la science à l'art, l'individu de la psychologie à l'histoire, la nature de la cosmologie à l'éthique, le temps de la physique au récit. Ces transferts ne sont pas des métaphores : ils ont des règles, des critères et des erreurs typiques. La synthèse est la cartographie de ces règles.
 
-Cette thèse se déploie en trois propositions.
+### 1.3 Pivot, thèse et plan
 
-Premièrement, **chaque notion est un carrefour**. Une notion n'est pas un objet simple, définissable une fois pour toutes. Elle est le point où plusieurs problèmes se rencontrent : la conscience est le carrefour de l'inconscient et du langage ; la liberté est le carrefour du devoir et du bonheur ; la technique est le carrefour de la nature et du travail ; l'œuvre est le carrefour de la forme et du temps. Définir une notion, c'est décrire les tensions qui la traversent.
+La notion pivot de ce cours n'est pas une notion : c'est la **relation**. Le carrefour est ici l'objet principal, non parce qu'il serait une notion supplémentaire, mais parce qu'il est le lieu où les notions se révèlent dépendantes les unes des autres. Les cinq carrefours retenus — liberté et déterminisme, vérité et fiction, individu et collectif, nature et technique, temps et éternité — ne sont pas les seuls possibles. Ils sont ceux qui portent le plus grand nombre de problèmes et qui traversent le plus de cours.
 
-Deuxièmement, **chaque tension peut être convertie en question de conditions**. L'alternative « liberté ou déterminisme ? » se transforme en « à quelles conditions une action est-elle imputable ? ». L'alternative « vérité ou fiction ? » se transforme en « à quelles conditions une image est-elle vraie ? ». Cette conversion n'est pas une fuite : c'est le travail propre de la philosophie. Elle ne dissout pas le problème ; elle le rend pensable.
+La thèse directrice peut être formulée ainsi : **les vingt-deux notions ne s'ordonnent pas autour d'un centre, mais se nouent en cinq carrefours ; penser, c'est apprendre à passer de l'un à l'autre sans confondre les plans.** Cette thèse a une conséquence méthodologique : la synthèse ne consiste pas à répéter les cours, mais à produire des problèmes qui ne figuraient dans aucun d'eux. Elle a une conséquence critique : elle permet de diagnostiquer les fausses synthèses, les analogies décoratives et les réductions déguisées.
 
-Troisièmement, **la synthèse est une décision**. Une carte n'est pas neutre : elle choisit des échelles, des reliefs, des itinéraires. La synthèse engage une conception de ce qui compte, de ce qui est central et de ce qui est périphérique. Elle doit donc être justifiée, exposée, contestable. Elle n'est pas la vue de nulle part ; elle est une prise de position située, qui doit rendre compte d'elle-même.
-
-### 1.3 Plan
-
-Le plan suit le mouvement de la carte.
-
-La section 2 fixe les définitions : notion, problème, carrefour, tension, condition, système, somme, cartographie, traduction, décision. La section 3 expose six moments qui ont pensé la synthèse — de Platon à Ricœur — et qui ont hésité entre le système et sa critique. La section 4 reconstruit cinq thèses sur la synthèse, avec leurs arguments et leurs objections. La section 5 déploie les six carrefours de notions et les cinq transversales, et propose un tableau des dix-sept notions. La section 6 examine huit cas, chacun lu à travers plusieurs carrefours. Les sections 7 à 9 proposent la synthèse finale, les questions d'oral et la sortie.
+Le plan suit ce mouvement. La section 2 fixe les définitions et les distinctions, car « notion », « concept », « carrefour », « système » et « réseau » se confondent souvent. La section 3 expose six moments qui ont transformé l'idée d'une unité de la philosophie. La section 4 reconstruit six thèses avec leurs arguments et leurs objections. La section 5 traite les cinq carrefours, un par un. La section 6 examine huit cas qui traversent plusieurs carrefours. Les sections 7 à 9 proposent la synthèse, les questions d'oral et la clôture.
 
 ---
 
 ## 2. Définitions et distinctions
 
-### 2.1 Notion, problème, carrefour
+### 2.1 Notion, concept, problème
 
-Une **notion** n'est pas un mot, ni une chose, ni une essence. C'est un nœud de problèmes : un ensemble de questions, de distinctions et de réponses qui se tiennent ensemble et qui se contestent. La notion de liberté, par exemple, ne se réduit pas au mot « liberté » ; elle implique les questions de l'imputabilité, de la contrainte, de la responsabilité, de la loi, du désir, du déterminisme. Une notion se reconnaît à ce qu'elle ne peut pas être définie sans faire entrer en jeu d'autres notions.
+Trois mots, trois niveaux, et une confusion fréquente.
 
-Un **problème** est une tension entre des exigences qui ne peuvent pas être satisfaites en même temps sans une distinction. « La conscience est-elle le tout du mental ? » est un problème parce que l'exigence de transparence et l'exigence d'objectivité se heurtent : je sais que je pense, mais je découvre des pensées qui ne sont pas les miennes. Un problème n'est pas une question dont la réponse serait déjà connue ; c'est une question qui oblige à transformer les termes qui la posent.
+Une **notion** est un site de problèmes. Le mot vient du latin *notio*, formé sur *noscere*, « connaître » : une notion est ce par quoi quelque chose est connu, mais elle n'est pas elle-même un objet simple. Dans le programme, « liberté », « nature » ou « vérité » ne désignent pas des essences dont on pourrait donner la définition une fois pour toutes. Elles désignent des problèmes historiquement constitués, dont l'ambiguïté est elle-même l'enjeu. Une notion se reconnaît à trois traits : elle a plusieurs sens concurrents, elle est traversée d'une histoire, et elle est indispensable à plusieurs autres problèmes.
 
-Un **carrefour** est le point où plusieurs notions deviennent inséparables parce qu'elles répondent à la même question de manières différentes. Le carrefour n'est pas une simple comparaison. Comparer la liberté et le déterminisme, c'est mettre deux doctrines face à face ; penser leur carrefour, c'est montrer que la définition de l'une engage la définition de l'autre, et que l'action humaine se situe précisément à leur intersection. Le carrefour est donc à la fois un lieu de conflit et un lieu de conditionnement réciproque.
+Un **concept** est un opérateur déterminé à l'intérieur d'une théorie. Le *cogito* cartésien, le *conatus* spinoziste, la *volonté générale* rousseauiste, le *schème* kantien sont des concepts : ils ont une définition, une fonction et une place dans un système. On peut les accepter ou les rejeter, mais on ne les confond pas avec les notions du programme. Une notion est interrogée ; un concept est construit. La différence n'est pas de dignité : elle est de régime. Un cours de philosophie travaille avec des concepts pour éclairer des notions.
 
-### 2.2 Alternative, condition, tension
+Un **problème** est une structure de question dont les termes supportent au moins deux déterminations argumentables. Une question simple attend une information ; un problème exige une décision entre des réponses qui ont chacune des raisons. Le problème n'est donc pas le doute subjectif : c'est une configuration objective de raisons concurrentes. Une notion est un nœud de problèmes parce qu'elle rassemble plusieurs questions de ce type, et parce que ses différents sens ouvrent des réponses incompatibles.
 
-Trois notions commandent la méthode.
+Cette distinction a une conséquence pour la synthèse. On ne peut pas « définir » les vingt-deux notions comme on définit des concepts : on peut seulement cartographier leurs sens, leurs distinctions et leurs relations. Une synthèse qui prétendrait donner la définition dernière de chaque notion serait un dictionnaire, non une philosophie.
 
-L'**alternative** est la forme spontanée du problème : « ou bien A, ou bien B ». Ou bien la conscience est transparente, ou bien elle est illusion ; ou bien la science atteint le réel, ou bien elle le construit ; ou bien l'homme est libre, ou bien il est déterminé. L'alternative a l'avantage de la clarté ; elle a le défaut de forcer le choix avant d'avoir compris ce que chaque terme exige.
+### 2.2 Qu'est-ce qu'un carrefour ?
 
-La **condition** est la forme réfléchie du problème : « à quelles conditions A est-il possible, et à quelles conditions B est-il possible ? ». La condition ne choisit pas entre les termes ; elle cherche ce qui les rend possibles, ce qui les limite, ce qui les articule. Elle transforme l'alternative en enquête. Elle demande des distinctions, des procédures, des institutions, des pratiques.
+Le mot vient de l'ancien français *carrefour*, formé sur le bas latin *quadrifurcus*, « à quatre fourches ». Un carrefour est d'abord un lieu où des chemins se croisent. En philosophie, le mot prend un sens plus fort : un carrefour est une relation d'**exigence réciproque** et de **transfert** entre au moins deux notions, telle qu'une thèse sur l'une modifie le sens d'une thèse sur l'autre.
 
-La **tension** est la relation entre deux exigences qui ne peuvent pas être supprimées l'une par l'autre. La tension n'est pas une contradiction logique, qu'il faudrait éliminer ; elle est une polarité, qu'il faut tenir. La tension entre la liberté et la nécessité n'est pas résolue par la suppression de l'un des termes : elle est tenue par une distinction entre les niveaux — le niveau des causes, le niveau des raisons, le niveau des institutions.
+Trois propriétés définissent un carrefour authentique.
 
-| Attitude | Forme | Ce qu'elle fait | Risque |
+La **réciprocité** : la relation va dans les deux sens. La liberté éclaire le devoir, et le devoir éclaire la liberté. Si la relation n'allait que dans un sens, elle serait une dépendance, non un carrefour.
+
+Le **transfert** : un problème formulé dans un registre se déplace dans un autre, et ce déplacement change sa forme. La question « le libre arbitre est-il compatible avec le déterminisme ? » ne se transforme pas en « qui est responsable devant le tribunal ? » sans perte ni gain. Le transfert doit être réglé : il faut dire ce qui est conservé et ce qui est transformé.
+
+La **productivité** : le carrefour produit des problèmes nouveaux, qui ne figuraient dans aucun des cours particuliers. Si la rencontre de deux notions ne fait que répéter ce que chacun disait déjà, ce n'est pas un carrefour, c'est une juxtaposition.
+
+Il faut distinguer le carrefour de quatre figures voisines. L'**intersection** est une simple co-occurrence : deux notions apparaissent dans la même phrase, sans que l'une modifie l'autre. L'**analogie** est une ressemblance de relations : elle peut être féconde, mais elle n'est pas encore un carrefour, parce qu'elle ne dit pas ce qui se transfère. La **réduction** est l'absorption d'une notion par une autre : elle supprime le carrefour au lieu de l'articuler. La **synthèse** est la production d'un tout nouveau : elle risque d'effacer la différence des termes. Le carrefour, lui, maintient la différence et organise le passage.
+
+Un faux carrefour, par exemple, serait « liberté et mathématiques ». Les deux mots peuvent coexister dans une phrase — la liberté du mathématicien de choisir ses axiomes —, mais il n'y a ni exigence réciproque ni transfert structurant. À l'inverse, « liberté et déterminisme » est un carrefour parce que la définition de la liberté dépend de ce que l'on entend par déterminisme, et réciproquement.
+
+### 2.3 Système, encyclopédie, réseau
+
+Trois idéaux de totalisation doivent être distingués, parce qu'ils commandent trois manières de concevoir une synthèse.
+
+Le **système** ordonne les connaissances selon une hiérarchie et les dérive d'un principe. Descartes en donne l'image de l'arbre : les racines sont la métaphysique, le tronc la physique, les branches les autres sciences. Hegel en donne la figure du cercle de cercles : chaque moment est à la fois vrai et dépassé dans le tout. Le système a pour force la nécessité : chaque partie est à sa place, et la place explique la partie. Il a pour risque le dogmatisme : ce qui ne rentre pas dans l'ordre est déclaré irréel ou inférieur.
+
+L'**encyclopédie** juxtapose les connaissances selon un ordre alphabétique ou thématique, et les relie par des renvois. Diderot et d'Alembert en font, au milieu du XVIII<sup>e</sup> siècle, le modèle d'un savoir public et perfectible. L'encyclopédie a pour force l'ouverture : elle accueille ce qui ne rentre pas dans un système, et elle laisse au lecteur le soin de circuler. Elle a pour risque la dispersion : les renvois peuvent devenir un jeu de pistes, et l'unité du savoir se réduire à celle d'un livre.
+
+Le **réseau** est un ensemble de nœuds et d'arêtes, sans centre et sans clôture. Chaque notion est un nœud ; chaque carrefour est une arête ; la valeur d'une arête se mesure à ce qu'elle permet de comprendre, non à sa position dans une hiérarchie. Le réseau a pour force la flexibilité : il peut accueillir des relations multiples et des zones d'ombre. Il a pour risque l'arbitraire : si toutes les arêtes se valent, le réseau n'oriente plus.
+
+| Idéal | Principe | Modèle | Force | Risque |
+|---|---|---|---|---|
+| Système | Hiérarchie et fondation | L'arbre de Descartes, le cercle de Hegel | Nécessité | Dogmatisme |
+| Encyclopédie | Juxtaposition et renvoi | Le *système figuré* de d'Alembert | Ouverture | Dispersion |
+| Réseau | Nœuds et arêtes sans centre | La carte des carrefours | Flexibilité | Arbitraire |
+
+La synthèse proposée ici emprunte aux trois. Du système, elle garde l'exigence d'ordre : toutes les relations ne se valent pas. De l'encyclopédie, elle garde le renvoi : chaque notion se comprend par ses voisines. Du réseau, elle garde l'absence de centre : aucune notion n'est première. Mais elle ajoute un critère que les trois idéaux ne fournissent pas seuls : la justification des transferts. C'est ce critère qui distingue un réseau philosophique d'une simple toile d'associations.
+
+### 2.4 Les cinq opérateurs de liaison
+
+Toute relation entre deux notions s'établit par l'un des cinq opérateurs suivants. Les confondre est la source de la plupart des fausses synthèses.
+
+| Opérateur | Définition | Exemple | Erreur typique |
 |---|---|---|---|
-| Dogmatisme | « A est vrai, B est faux » | Choisit un terme | Ignore ce que l'autre terme révèle |
-| Scepticisme | « Ni A ni B » | Suspend le jugement | Perd la possibilité d'agir |
-| Syncrétisme | « A et B, un peu des deux » | Mélange les termes | Confond les niveaux |
-| Pensée des conditions | « À quelles conditions A et B ? » | Articule les exigences | Peut devenir une fuite dans la complexité |
+| **Présupposition** | A présuppose B si A ne peut être défini ou pratiqué sans B | L'obligation présuppose la liberté | Circularité |
+| **Opposition** | A et B se définissent l'un contre l'autre | Nature et technique ; individu et collectif | Fausse symétrie |
+| **Transfert** | Un problème formulé en A se déplace en B et change de forme | La liberté passe de la métaphysique à la politique | Métaphore non justifiée |
+| **Analogie** | Une ressemblance de relations entre deux domaines | La cité comme âme (Platon) | Fausse homologie |
+| **Réduction** | Un terme prétend expliquer l'autre | Le biologisme, le psychologisme, le sociologisme | Réductionnisme |
 
-La dernière attitude est celle de ce cours. Elle n'est pas un compromis : elle exige de distinguer les plans, de nommer les conditions, et de reconnaître ce qui reste irréductible.
+La **présupposition** est la relation la plus courante. Elle peut être logique — un terme en implique un autre — ou pratique — une activité en requiert une autre. Elle devient circulaire lorsqu'on l'utilise pour fonder un terme qui est déjà présupposé par le premier. Dire que la liberté présuppose la conscience et que la conscience présuppose la liberté n'est pas une preuve : c'est un cercle. Le cercle n'est vicieux que si l'on prétend sortir de la relation ; il peut être fécond si l'on décrit une structure.
 
-### 2.3 Synthèse, système, somme, éclectisme
+L'**opposition** est la relation la plus visible, et la plus trompeuse. Deux termes opposés ne sont pas nécessairement symétriques : la nature et la technique ne se définissent pas l'un par l'autre de la même manière, car la technique est un produit humain et la nature un opérateur de partage. L'opposition devient une fausse symétrie lorsqu'on traite les deux termes comme deux substances égales.
 
-Quatre mots voisins, quatre dangers.
+Le **transfert** est le propre du carrefour. Il ne consiste pas à appliquer une notion à un autre domaine, mais à déplacer un problème en montrant ce qui change dans sa formulation. Le transfert devient une métaphore lorsqu'on ne dit pas ce qui est conservé et ce qui est transformé.
 
-Le **système** est une totalité ordonnée par un principe : tout doit pouvoir s'y déduire ou s'y rapporter. Le système a une exigence de cohérence ; il a aussi une tentation de clôture. Hegel en donne la figure la plus ambitieuse : le savoir absolu comme unité du sujet et de l'objet. Adorno en donne la critique la plus radicale : le système est une forme de domination, parce qu'il réduit le non-identique au concept.
+L'**analogie** est une ressemblance de rapports : A est à B ce que C est à D. Elle est féconde en heuristique, mais elle ne prouve rien. Elle devient une fausse homologie lorsqu'on prend la ressemblance des relations pour une identité de nature. Comparer la cité à une âme peut éclairer la structure de la justice ; cela ne prouve pas que la cité ait une âme.
 
-La **somme** est une juxtaposition : les cours s'ajoutent les uns aux autres, sans relation interne. La somme a l'avantage de l'exhaustivité ; elle a le défaut de la dispersion. Elle ne pense pas les passages ; elle les aligne.
+La **réduction** est l'opération qui explique un niveau par un autre. Elle n'est pas toujours fausse : expliquer un phénomène mental par des processus neuronaux peut être légitime. Elle devient réductionnisme lorsqu'elle prétend que le niveau réduit n'existe pas, ou qu'il n'a aucune autonomie. La réduction est une thèse explicative ; le réductionnisme est une thèse ontologique.
 
-L'**éclectisme** est une harmonisation : on prend ce qu'il y a de bon dans chaque doctrine, on atténue les contradictions, on cherche un consensus. L'éclectisme a l'avantage de la générosité ; il a le défaut de la complaisance. Il efface les différences au lieu de les penser.
+### 2.5 Cinq distinctions pour la synthèse
 
-La **synthèse** est une cartographie des tensions et des conditions. Elle ne prétend pas être un système ; elle ne se contente pas d'être une somme ; elle refuse l'éclectisme. Elle conserve les différences, elle montre les relations, elle expose ses propres choix. Son critère n'est pas l'exhaustivité, mais la fécondité : une bonne synthèse fait voir des relations qui n'étaient pas visibles, et ouvre des questions qui n'étaient pas posées.
+Cinq distinctions commandent tout le cours. Elles ne définissent pas des choses ; elles séparent des usages.
 
-### 2.4 Cartographie, traduction, décision
+**Fondation / condition.** Une fondation est un principe dont tout dérive ; une condition est ce sans quoi quelque chose ne peut être, sans que tout en dérive. Le langage est une condition du sujet, non sa fondation : il rend possible l'énonciation, il ne la produit pas de bout en bout. La liberté est une condition de l'obligation, non sa fondation : elle rend l'obligation possible, elle ne la justifie pas à elle seule. Confondre les deux produit l'illusion du système.
 
-Trois métaphores complètent la définition.
+**Hiérarchie / dépendance.** La hiérarchie est normative : elle dit ce qui est premier en dignité ou en valeur. La dépendance est structurelle : elle dit ce sans quoi une chose ne peut fonctionner. Une dépendance n'implique pas une hiérarchie. Le droit dépend de la politique pour son application, mais il ne s'ensuit pas que la politique soit supérieure au droit.
 
-La **cartographie** est une représentation de relations. Une carte n'est pas une copie du territoire : elle choisit une échelle, un point de vue, des légendes. Elle peut être politique, physique, économique ; elle peut superposer des couches. La carte philosophique fait de même : elle superpose les notions, les tensions, les conditions, et elle indique des itinéraires. Elle a des blancs, et ces blancs sont significatifs : ils indiquent ce que la carte ne sait pas encore.
+**Unité / uniformité.** L'unité admet des différences ; l'uniformité les abolit. Une philosophie peut être une sans que toutes ses parties se ressemblent. La synthèse cherche l'unité, non l'uniformité.
 
-La **traduction** est le passage d'un vocabulaire à un autre. Traduire la liberté dans le langage du déterminisme, ce n'est pas la réduire ; c'est chercher ce qui, dans l'une, peut être dit dans l'autre, et ce qui résiste. Ricœur a montré que la traduction est à la fois une perte et un gain : elle perd l'idiome, elle gagne l'intelligibilité. La synthèse est une traduction entre notions : elle cherche des équivalences sans effacer les différences.
+**Réseau / mosaïque.** Un réseau a des arêtes ; une mosaïque n'a que des juxtapositions. La différence est décisive : dans un réseau, on peut passer d'un nœud à l'autre par un chemin identifiable ; dans une mosaïque, on ne peut que sauter.
 
-La **décision** est le moment où la carte engage un choix. Choisir de placer la liberté au centre, ou la justice, ou le réel, ce n'est pas un acte neutre. C'est une décision sur ce qui compte. Cette décision n'est pas arbitraire si elle est justifiée par des raisons, exposée à la critique, et confrontée aux conséquences. La synthèse est donc à la fois théorique et pratique : elle décrit des relations, et elle propose une orientation.
+**Synthèse / résumé.** Un résumé reproduit le contenu ; une synthèse le transforme en espace de problèmes. Le critère n'est pas l'exhaustivité, mais la fécondité : une synthèse réussie fait voir des relations qui n'étaient pas visibles, et produit des questions qui n'étaient pas posées.
 
-### 2.5 Quatre distinctions opératoires
+### 2.6 Le critère d'un bon carrefour
 
-| Distinction | Ce qu'elle sépare | Enjeu | Piège |
-|---|---|---|---|
-| Système / cartographie | Totalisation / relation | Penser le tout sans le fermer | Confondre la carte avec le territoire |
-| Alternative / condition | Exclusion / articulation | Transformer le dilemme en enquête | Fuir le conflit dans la complexité |
-| Différence / confusion | Distinction des plans / mélange | Tenir les tensions | Réduire l'un des termes à l'autre |
-| Synthèse / somme | Construction / juxtaposition | Produire du sens par les relations | Confondre l'ordre avec la pensée |
+Un carrefour est bon lorsqu'il satisfait quatre conditions : la réciprocité, le transfert, la productivité et la résistance à la réduction. Ces conditions ne sont pas des définitions ; ce sont des tests.
 
-Une cinquième distinction traverse les quatre autres : **unité / pluralité**. La synthèse cherche une unité, mais elle doit reconnaître la pluralité des notions, des méthodes et des temps. L'unité n'est pas l'uniformité ; elle est la cohérence d'une carte qui accepte plusieurs échelles.
+Le test de **réciprocité** : la relation modifie-t-elle les deux termes ? Si elle ne modifie qu'un seul, c'est une dépendance, non un carrefour.
 
-### 2.6 Les critères d'une bonne synthèse
+Le test de **transfert** : le problème change-t-il de forme en passant d'un registre à l'autre ? Si la formulation reste identique, c'est une application, non un transfert.
 
-Quatre critères permettent d'évaluer une synthèse.
+Le test de **productivité** : le carrefour fait-il apparaître une question nouvelle ? Si oui, il est fécond ; si non, il est décoratif.
 
-Premièrement, la **conservation des différences** : la synthèse ne doit pas dissoudre les notions les unes dans les autres. Elle doit montrer ce qui les distingue, même quand elle montre ce qui les relie.
+Le test de **résistance à la réduction** : le carrefour maintient-il la différence des termes, ou l'un absorbe-t-il l'autre ? S'il y a absorption, ce n'est plus un carrefour, c'est une réduction.
 
-Deuxièmement, l'**explicitation des relations** : la synthèse doit dire par quel lien les notions communiquent — condition, opposition, présupposition, traduction, tension. Une relation non nommée est une relation subie.
-
-Troisièmement, la **contestabilité** : la synthèse doit exposer ses choix, ses hiérarchies, ses angles morts. Une carte qui se présente comme neutre est une carte qui cache son pouvoir.
-
-Quatrièmement, la **fécondité** : une bonne synthèse ouvre des questions. Elle ne clôt pas le travail ; elle le relance. C'est pourquoi la dernière section de ce cours n'est pas une conclusion, mais une sortie.
+Un carrefour est donc un opérateur critique. Il ne sert pas seulement à relier ; il sert à diagnostiquer les fausses liaisons. Avant d'appliquer ces tests, il faut comprendre comment l'idée d'une unité de la philosophie a été pensée et déplacée : c'est l'objet des moments décisifs.
 
 ---
 
 ## 3. Moments décisifs
 
-### 3.1 Platon : la caverne et le regard synoptique
+### 3.1 Aristote : l'unité par analogie
 
-Platon est le premier à penser la synthèse comme vision d'ensemble. Dans la *République*, l'éducation du philosophe est un itinéraire : les mathématiques, la dialectique, la contemplation du Bien. Le dialecticien est celui qui « voit ensemble » — *synoptikos* —, qui saisit les rapports entre les Idées et ne se contente pas de suivre des opinions particulières. La synthèse est ici une ascension : elle arrache l'âme aux images pour la conduire à l'intelligible.
+Le premier moment est celui où la philosophie découvre qu'elle peut être une sans être une science unique. Aristote hérite du problème platonicien : comment les choses multiples participent-elles à l'Idée une ? Sa réponse déplace la question. Dans la *Métaphysique*, il soutient que l'être se dit en plusieurs sens — substance, qualité, quantité, relation, lieu, temps, action, passion — et que ces sens ne sont pas homogènes. Il n'y a pas de genre commun de l'être, parce que l'être n'est pas un genre : si l'être était un genre, il faudrait encore expliquer ce qui distingue ses espèces, et cette différence serait elle-même de l'être.
 
-Mais la caverne ajoute une dimension politique. Le philosophe ne reste pas dans la lumière : il redescend. La synthèse n'est pas un privilège contemplatif ; elle est une responsabilité. Celui qui a vu le tout doit revenir à ceux qui ne voient que des ombres, et les aider à se retourner. Le retour est dangereux : les prisonniers se moquent de lui, et ils peuvent le tuer. La synthèse platonicienne est donc inséparable d'un conflit : le conflit entre la vérité et la cité, entre le regard synoptique et l'opinion.
+La solution est l'analogie d'attribution, que les commentateurs désignent par l'expression *pros hen*, « en rapport à un terme premier ». Tous les sens de l'être se disent en référence à la substance : la qualité est qualité *de* quelque chose, la relation est relation *entre* des choses, le temps est temps *de* ce qui change. L'unité n'est donc pas celle d'un genre qui contiendrait ses espèces ; elle est celle d'une orientation commune vers un terme premier. Les choses sont unes par analogie, non par participation à une essence unique.
 
-Platon donne ainsi le premier modèle de la synthèse, et le premier avertissement. Le modèle : la pensée est une vision d'ensemble, qui relie les parties à un principe. L'avertissement : cette vision ne supprime pas le conflit ; elle l'aggrave, parce qu'elle oblige à dire que les ombres ne sont pas le réel. Toute synthèse qui oublie le retour dans la caverne devient une philosophie de salon ; toute synthèse qui oublie la lumière devient une sophistique.
+Ce que ce moment change est décisif pour notre problème. L'unité n'exige plus un principe unique qui contiendrait tout : elle peut être une structure de renvois. La différence n'est plus un défaut d'unité ; elle est la condition d'une unité relationnelle. C'est la matrice lointaine du carrefour : plusieurs notions peuvent être liées sans être dérivées d'une même notion mère.
 
-### 3.2 Aristote : la science de l'être et la division des sciences
+Ce que ce moment rend possible : la division des sciences selon leur genre propre, et la métaphysique comme science de l'être en tant qu'être, c'est-à-dire comme science des relations entre les sens de l'être. Ce qu'il laisse en suspens : la relation reste orientée vers un terme premier, la substance. L'analogie est une étoile autour d'un centre, non encore un réseau. Le modèle du carrefour conservera la relation sans le centre.
 
-Aristote donne à la synthèse une forme architectonique. La *Métaphysique* pose une question : qu'est-ce que l'être ? Et elle répond : il y a une science de l'être en tant qu'être, distincte des sciences particulières qui étudient tel genre d'être. Cette science ne traite pas d'un objet à côté des autres ; elle traite de ce que toutes les sciences présupposent.
+### 3.2 Descartes : l'arbre et le fondement
 
-Mais l'être ne se dit pas d'une seule manière. Aristote distingue les catégories, et il montre que les sens de l'être se rapportent à une unité — la substance — selon une analogie, le *pros hen*. La synthèse n'est donc pas une déduction à partir d'un principe unique ; elle est une organisation de sens multiples autour d'un foyer. C'est une leçon décisive : l'unité de la philosophie n'est pas l'univocité ; elle est l'analogie.
+Le deuxième moment est celui de la fondation. Descartes veut reconstruire le savoir sur un point de certitude. Le *Discours de la méthode* (1637) expose le projet : rejeter tout ce qui peut être douteux, trouver une vérité qui résiste au doute, et reconstruire à partir d'elle. Le cogito est ce point : même si tout est douteux, il reste que je pense, et que je suis en train de penser. La philosophie devient un système déductif dont le premier principe est le sujet pensant.
 
-Aristote divise ensuite les sciences : théorétiques (métaphysique, physique, mathématiques), pratiques (éthique, politique), poïétiques (technique, art). Cette division n'est pas une juxtaposition : elle répond à des différences d'objets et de méthodes. La synthèse aristotélicienne est une architecture qui respecte la pluralité des savoirs. Elle prépare la question moderne de l'unité et de la pluralité de la raison.
+L'image qui résume ce projet est celle de l'arbre, dans la préface des *Principes de la philosophie* : les racines sont la métaphysique, le tronc est la physique, les branches sont la médecine, la mécanique et la morale. L'unité n'est plus une analogie entre genres ; elle est une dérivation à partir d'une racine. La métaphore est verticale, et elle dit deux choses : le savoir a un fondement, et il a des fruits. On ne connaît pas pour contempler ; on connaît pour agir, pour soulager la condition humaine, pour nous rendre « comme maîtres et possesseurs de la nature ».
 
-### 3.3 Kant : l'architectonique et les antinomies
+Ce que ce moment change : la philosophie devient un système au sens fort, avec un principe, un ordre et une fin pratique. Ce que ce moment rend possible : l'idée d'une science universelle, la mathématisation de la nature, l'encyclopédie, l'idée de progrès. Ce qu'il laisse en suspens : le fondement est un point de certitude, non une totalité. Les branches ne se déduisent pas de la racine seule ; elles exigent l'expérience, l'observation, le calcul. L'arbre est une image, non une preuve. Et le cogito lui-même est une certitude ponctuelle, non un principe dont tout le reste sortirait par déduction.
 
-Kant reprend le projet architectonique, mais il le soumet à la critique. Dans la *Critique de la raison pure*, l'architectonique est « l'art des systèmes » : elle ordonne la connaissance selon des fins et des principes. Mais Kant sait que la raison, lorsqu'elle dépasse les limites de l'expérience, produit des antinomies : le monde est fini ou infini, tout est nécessaire ou il y a de la liberté, etc. La synthèse n'est donc pas la construction d'un système du monde ; elle est la critique des prétentions de la raison.
+Le modèle du carrefour retiendra l'exigence d'ordre, mais refusera la fondation unique. Il dira : il y a des dépendances réglées, non une racine dont tout dérive.
 
-La solution kantienne est une solution de limite. Les antinomies ne sont pas résolues par un choix entre les deux thèses ; elles sont dissoutes par la distinction entre le phénomène et la chose en soi, entre le point de vue théorique et le point de vue pratique. La synthèse est l'articulation de ces points de vue : la même raison est théorique dans la connaissance, pratique dans la morale, réflexive dans le jugement. L'unité de la raison n'est pas l'unité d'un objet ; elle est l'unité d'une législation.
+### 3.3 Kant : l'architectonique et les trois questions
 
-Kant donne ainsi le modèle d'une synthèse critique : elle ne totalise pas, elle limite ; elle ne déduit pas le réel, elle en pose les conditions. C'est ce modèle qui inspire la thèse de ce cours : la synthèse est une cartographie des conditions, non un système du monde.
+Le troisième moment est celui de l'architectonique. Kant ne cherche plus un principe unique dont tout dériverait ; il cherche la forme d'un système que la raison se donne à elle-même. Dans la *Critique de la raison pure* (1781, 2<sup>e</sup> éd. 1787), il nomme architectonique la manière dont la raison organise ses connaissances selon une idée directrice. Un système n'est pas un amas de connaissances : c'est une totalité ordonnée par une fin.
 
-### 3.4 Hegel : la dialectique et le tout
+Cette unité se concentre dans trois questions, formulées dans la *Critique de la raison pure* : **Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ?** La première relève de la connaissance théorique ; la deuxième de la morale ; la troisième de la religion et de l'histoire. Les trois questions ne se réduisent pas l'une à l'autre, et pourtant elles appartiennent à une même raison. La *Critique de la raison pratique* (1788) et la *Critique de la faculté de juger* (1790) déploient les deux autres registres.
 
-Hegel est le penseur le plus ambitieux de la synthèse. Dans la *Phénoménologie de l'esprit* (1807), il décrit le chemin de la conscience vers le savoir absolu : chaque figure de la conscience se heurte à sa propre contradiction, et elle est dépassée dans une figure supérieure. La *Science de la logique* (1812-1816) donne à ce mouvement sa forme conceptuelle : la logique est le déploiement de l'Idée, qui se pose, se nie et se reprend.
+Ce que ce moment change : l'unité n'est plus une substance ni une déduction ; elle est un ensemble de fonctions du sujet. La raison se distingue en usages — théorique, pratique, esthétique — et c'est cette distinction qui rend possible une synthèse non réductrice. On ne peut pas traiter la liberté comme un objet de connaissance, ni la beauté comme une vérité scientifique. Les registres sont séparés, et c'est leur séparation qui permet de les articuler sans les confondre.
 
-Le concept clé est l'*Aufhebung*, que l'on traduit par « sublation » ou « dépassement » : elle supprime, elle conserve et elle élève. La synthèse hégélienne n'est donc pas une addition ; elle est une reprise qui transforme. Le tout n'est pas la somme des parties : il est le résultat du mouvement qui les produit. La formule « le vrai est le tout » exprime cette idée : la vérité d'un moment n'apparaît qu'à la fin, dans le système des moments.
+Ce que ce moment rend possible : la distinction des plans que l'analyse du sujet avait déjà rencontrée — transcendantal, psychique, linguistique, social —, et la possibilité d'une critique de la raison instrumentale. Ce qu'il laisse en suspens : l'unité est transcendantale, non empirique. Elle ne dit pas comment les sciences particulières se relient entre elles ; elle dit seulement quelle forme la raison doit donner à leur ensemble. La chose en soi reste une limite, et le système est une architecture de la raison, non un réseau des savoirs réels.
 
-Hegel donne à la synthèse sa forme la plus puissante, et il en révèle le danger. Si le tout est la vérité, alors le singulier n'est vrai que comme moment du tout ; le négatif est domestiqué ; l'autre est absorbé. Kierkegaard, Adorno et Levinas y verront une violence. La synthèse hégélienne est une leçon : elle montre que les notions ne sont pas séparées ; elle est aussi un avertissement : le système peut devenir une machine à justifier ce qui est.
+### 3.4 Hegel : le cercle systématique
 
-### 3.5 Kierkegaard, Nietzsche, Wittgenstein : la critique du système
+Le quatrième moment est celui du système achevé. Hegel veut penser le tout, et il veut le penser sans reste. La *Phénoménologie de l'esprit* (1807) montre comment la conscience s'élève, par ses figures successives, jusqu'au savoir absolu. L'*Encyclopédie des sciences philosophiques* (1817) organise le système en trois parties : la logique, la philosophie de la nature, la philosophie de l'esprit. Le système est un cercle de cercles : chaque partie renvoie aux autres, et le tout se justifie par son développement.
 
-Kierkegaard oppose au système l'existence. Un penseur existant ne peut pas être un système : il est en devenir, il est intéressé, il est singulier. Le système est une maison où nul n'habite ; il décrit le monde du point de vue de la nécessité, mais l'existence se vit du point de vue de la liberté. La vérité n'est pas le tout ; elle est la subjectivité, l'appropriation, la passion.
+Ce que ce moment change : les relations deviennent internes. Une notion n'a de sens que par sa place dans le tout ; elle est ce qu'elle est par ses médiations, non par une essence isolable. La contradiction n'est plus un défaut de la pensée : elle est le moteur du développement. Le système inclut sa propre histoire, et la philosophie devient la conscience de ce mouvement.
 
-Nietzsche critique la volonté de système. « La volonté de système est un manque de probité », écrit-il dans le *Crépuscule des idoles*. Le système est une forme de paresse : il range le monde dans des cases et il oublie que le monde est chaos, devenir, interprétation. La pensée doit être aphoristique, expérimentale, pluraliste. La vérité elle-même est une métaphore usée, une construction dont nous avons oublié l'origine.
+Ce que ce moment rend possible : la critique de toute définition abstraite, et l'idée qu'une notion se comprend par ses relations. C'est un apport majeur pour le modèle du carrefour. Ce qu'il laisse en suspens : le système se ferme. Le futur est absorbé dans le savoir absolu ; l'individu n'est qu'un moment ; l'histoire risque d'être déjà jouée dans la logique. C'est cette clôture que Kierkegaard et Nietzsche attaqueront : un système qui explique tout ne laisse plus rien à vivre.
 
-Wittgenstein déplace la critique vers le langage. Les problèmes philosophiques ne sont pas des énigmes à résoudre, mais des confusions grammaticales à dissoudre. La philosophie n'a pas de méthode unique ; elle a des thérapies. Le *Tractatus* termine sur l'image de l'échelle qu'il faut jeter après avoir grimpé : la synthèse est une proposition qui doit être dépassée. Les *Recherches philosophiques* remplacent le système par la description des jeux de langage.
+Le modèle du carrefour gardera la relation interne, mais refusera la clôture. Il dira : les notions se déterminent réciproquement, sans que le réseau forme un tout achevé.
 
-Ces trois critiques ont une force commune : elles rappellent que la synthèse peut être une violence, et que le réel, le singulier, l'existence résistent au concept. Elles ont une faiblesse commune : sans synthèse, on ne sait plus orienter la critique. La dispersion des fragments peut devenir une nouvelle dogmatique — celle qui interdit toute vue d'ensemble.
+### 3.5 L'Encyclopédie : l'unité éditoriale
 
-### 3.6 Adorno, Deleuze, Ricœur : dialectique négative, rhizome, traduction
+Le cinquième moment déplace l'unité du système vers le livre. Entre 1751 et 1772, Diderot et d'Alembert publient l'*Encyclopédie*, ou *Dictionnaire raisonné des sciences, des arts et des métiers*. Le frontispice et l'« Explication détaillée du système des connaissances humaines » proposent un *système figuré* : un arbre des connaissances, dérivé de Bacon, qui distingue la mémoire, la raison et l'imagination. Mais l'ouvrage est alphabétique, et il est traversé de **renvois** : un article en appelle un autre, le corrige, le complète, parfois le contredit.
 
-Adorno radicalise la critique de Hegel. Dans la *Dialectique négative* (1966), il soutient que le négatif n'est pas un moment destiné à être relevé : il y a un non-identique qui résiste au concept. La synthèse ne doit pas absorber la différence ; elle doit la laisser être ce qu'elle est. La dialectique devient négative : elle ne produit pas une totalité, elle maintient l'ouverture.
+Ce que ce moment change : l'ordre des raisons cède la place à l'ordre des entrées. Le savoir n'est plus un système déductif ; il est un travail collectif, public, perfectible. Les renvois sont une technique de carrefour : ils obligent le lecteur à circuler, et ils peuvent servir à critiquer l'autorité — Diderot le dit à propos des renvois qui permettent de saper une opinion sans la combattre frontalement. L'unité est éditoriale, non métaphysique.
 
-Deleuze propose une autre image de la pensée : le rhizome. Contre l'arbre, qui hiérarchise et centralise, le rhizome se ramifie sans centre, se connecte latéralement, prolifère. La synthèse n'est pas une racine unique ; elle est une multiplicité de connexions. Dans *Différence et répétition* (1968), Deleuze pense la répétition comme production de différence, et non comme reproduction du même.
+Ce que ce moment rend possible : l'idée d'un réseau de connaissances, la sphère publique, la critique par le déplacement. Ce qu'il laisse en suspens : la juxtaposition ne résout rien. L'encyclopédie accueille les contradictions, mais elle ne les pense pas ; elle les met côte à côte. L'unité est celle d'une collection, non d'une philosophie. Le modèle du carrefour retiendra le renvoi, mais il exigera la justification du lien.
 
-Ricœur propose la traduction. Les interprétations sont en conflit ; il n'y a pas de langage neutre qui permettrait de les arbitrer définitivement. Mais on peut traduire : chercher des équivalences, construire un langage commun, accepter la perte. La synthèse est un travail de traduction entre traditions, entre notions, entre époques. Elle ne supprime pas le conflit ; elle le rend habitable.
+### 3.6 Nietzsche, Wittgenstein, Deleuze : la pensée sans système
 
-Ces trois pensées donnent à la synthèse ses métaphores les plus fécondes : la dialectique négative (tenir l'ouvert), le rhizome (penser les connexions), la traduction (chercher l'équivalent sans effacer la différence). Elles convergent vers une idée : la synthèse n'est pas un système, elle est une cartographie.
+Le sixième moment est celui de la rupture avec le système. Trois penseurs, trois manières de refuser la clôture, et trois manières de chercher une rigueur sans édifice.
+
+**Nietzsche** fait de l'aphorisme une forme de pensée. Dans *Le Gai Savoir* (1882) et dans *Crépuscule des idoles* (1888), il oppose la pensée par fragments à la volonté de système. La formule est célèbre : « Je me méfie de tous les systématiques et je les évite. La volonté de système est un manque de probité. » Ce n'est pas une apologie du désordre : c'est l'idée que le système trahit la multiplicité du réel et la pluralité des perspectives. La pensée est une interprétation, et l'interprétation n'a pas de centre.
+
+**Wittgenstein** fait de la philosophie une thérapie. Le *Tractatus logico-philosophicus* (1921) se termine par l'image de l'échelle : il faut la jeter après y être monté. Les *Investigations philosophiques* (1953) se présentent comme un album de croquis de paysages, non comme un traité. La philosophie ne construit pas de doctrine ; elle dissout les confusions qui naissent du langage. L'unité n'est pas celle d'un système, mais celle d'une pratique : la clarification.
+
+**Deleuze** fait de la philosophie la création de concepts. Dans *Qu'est-ce que la philosophie ?* (1991), écrit avec Guattari, il définit la philosophie comme « l'art de former, d'inventer, de fabriquer des concepts ». Le concept n'est pas une essence générale : il est une multiplicité, un agencement de composantes, inscrit sur un plan d'immanence. La pensée ne contemple pas un ordre donné ; elle construit des problèmes.
+
+Ce que ce moment change : l'unité n'est plus donnée par un système, mais produite par un style, une thérapie ou une création. Ce qu'il rend possible : une pensée rigoureuse sans totalité, attentive au singulier, au local, à l'événement. Ce qu'il laisse en suspens : sans principe de relation, le réseau devient arbitraire. La critique du système ne fournit pas encore une cartographie ; elle fournit une exigence de liberté, non une méthode de liaison.
+
+Le modèle du carrefour hérite de ces six moments. D'Aristote, il retient la relation sans genre commun. De Descartes, l'exigence d'ordre et de justification. De Kant, la distinction des registres. De Hegel, la relation interne. De l'*Encyclopédie*, le renvoi et la circulation. De Nietzsche, de Wittgenstein et de Deleuze, la méfiance envers la clôture. Il combine ces héritages en une topologie : des notions sans centre, des relations justifiées, des registres distincts, et une ouverture qui n'est pas un abandon au hasard. Ces héritages ne donnent pas encore une thèse ; ils donnent une exigence. Il reste à savoir quelle thèse on peut soutenir sur l'unité de la philosophie. C'est l'objet de la section suivante.
 
 ---
 
 ## 4. Thèses, arguments, objections
 
-### 4.1 L'anatomie d'une thèse sur la synthèse
+### 4.1 L'anatomie d'une thèse de synthèse
 
-Une thèse sur la synthèse répond à trois questions. Premièrement, quel est le rapport entre le tout et les parties ? Le tout est-il premier, ou les parties sont-elles premières, ou faut-il penser une relation sans primat ? Deuxièmement, quel est le statut de la différence et du négatif ? La synthèse les absorbe-t-elle, les conserve-t-elle, les laisse-t-elle hors d'elle ? Troisièmement, quel est le critère d'une bonne synthèse ? La cohérence, la fidélité, la fécondité, la justice ?
+Une thèse de synthèse n'est pas un résumé. Elle a la forme suivante : **étant donné deux ou plusieurs notions et l'opérateur qui les lie, quelle conséquence en découle pour leur définition, et quelle objection cette conséquence doit-elle affronter ?** Une thèse qui se contenterait de dire « les notions sont liées » ne serait pas une thèse, mais un constat.
 
-### 4.2 Thèse I — la synthèse est un système
+Trois niveaux de discours doivent être distingués, comme dans toute analyse philosophique. Ce que dit un auteur ; ce que dit son commentateur ; ce que la reconstruction ajoute. Une synthèse est presque toujours au troisième niveau : elle relie des thèses qui n'ont pas été formulées ensemble par leurs auteurs. Cela ne dispense pas de l'exactitude, mais cela interdit de faire passer une reconstruction pour une citation.
 
-**Thèse.** La vérité est le tout. Les notions ne sont pas des îlots : elles sont des moments d'un même mouvement. La synthèse est le système qui les ordonne et qui les comprend.
+Les six thèses qui suivent ne sont pas six doctrines indépendantes. Elles forment une progression : la première établit l'absence de fondation ; la deuxième définit ce qu'est une notion ; la troisième définit le carrefour ; la quatrième propose une typologie des liens ; la cinquième montre que la synthèse est productive ; la sixième tire la conséquence pratique de l'ensemble.
 
-**Argument.** Hegel : chaque figure de la conscience se dépasse dans une figure supérieure ; le savoir absolu est l'unité du sujet et de l'objet. Le système n'est pas une construction arbitraire : il est le déploiement nécessaire du concept. La synthèse est donc la forme achevée de la philosophie.
+### 4.2 Thèse I — aucune notion n'est première
 
-**Objection.** Le système absorbe le singulier, le négatif, l'autre. Adorno : le non-identique résiste au concept ; la totalité est une violence. Levinas : l'autre n'est pas un moment du tout ; il est l'infini qui déborde le système. Kierkegaard : l'existence ne se laisse pas systématiser. Le système peut justifier l'ordre établi, parce qu'il présente le réel comme rationnel.
+**Problème.** Existe-t-il, parmi les vingt-deux notions, une notion qui puisse servir de fondement à toutes les autres ?
 
-**Réponse.** Le système est un idéal régulateur, non une possession. Il rappelle qu'aucune notion n'est isolée, et que la pensée doit rendre compte de ses relations. Mais il ne doit pas être confondu avec le réel : le système est une carte, non le territoire. La critique du système ne le supprime pas ; elle le maintient comme exigence de cohérence, en lui retirant sa prétention à la clôture.
+**Prémisses.** Une fondation doit être présupposée par toutes les autres notions et n'en présupposer aucune. Or chaque candidat sérieux présuppose au moins une autre notion. Donc aucun candidat ne satisfait la condition.
 
-### 4.3 Thèse II — la synthèse est impossible
+**Argument par cas.** La conscience présuppose le langage, sans quoi elle ne pourrait se dire « je », et elle présuppose une opacité — celle de l'inconscient — sans quoi elle serait transparente à elle-même, ce que l'expérience dément. Le langage présuppose une communauté de locuteurs et un monde à propos duquel on parle ; il présuppose aussi un sujet qui parle, même si ce sujet est un effet de la structure. La raison présuppose une histoire et des institutions : ses critères ne tombent pas du ciel, ils se forment dans des pratiques de preuve. Le désir présuppose l'autre et le langage : le désir humain est médiatisé par la reconnaissance. Le pouvoir présuppose des sujets et des institutions : il n'est pas une substance, mais une relation. La technique présuppose une nature qui résiste et une société qui transmet des savoir-faire. Le travail présuppose un corps, un langage et des rapports sociaux. L'art présuppose une tradition, un public, une institution. Le temps présuppose un sujet qui le mesure ou le vit, et un monde qui change.
 
-**Thèse.** Il n'y a pas de synthèse : il y a des problèmes singuliers, des expériences irréductibles, des jeux de langage pluriels. La synthèse est une fiction, ou une violence.
+**Conclusion.** Aucune notion n'est première. L'unité de la philosophie n'est pas une pyramide dont une notion occuperait le sommet.
 
-**Argument.** Kierkegaard : l'existence est singulière et intéressée ; le système est une abstraction. Nietzsche : la volonté de système est un manque de probité ; le monde est interprétation. Wittgenstein : les problèmes philosophiques sont des confusions à dissoudre ; il n'y a pas de méthode unique. Adorno : la totalité est fausse ; le non-identique résiste.
+**Conséquence.** La philosophie doit être une topologie, non une hiérarchie. Elle doit décrire des relations, non déduire des dépendances à partir d'un principe.
 
-**Objection.** Sans synthèse, il n'y a plus d'orientation. La critique elle-même suppose une vue d'ensemble : pour dénoncer une injustice, il faut relier des faits, des normes, des institutions. La dispersion des fragments peut devenir une nouvelle dogmatique, celle qui interdit toute vue d'ensemble et qui laisse le pouvoir aux récits dominants.
+**Objection.** C'est une circularité. Si chaque notion présuppose une autre, aucune n'est fondée, et l'ensemble repose sur rien. Un fondationnaliste peut répondre que le cercle est vicieux, ou qu'il faut chercher un principe hors du cercle — l'expérience, la pratique, Dieu, la nature.
 
-**Réponse.** La critique de la synthèse ne doit pas être confondue avec la critique de toute relation. On peut refuser le système et pratiquer une cartographie : une vue d'ensemble provisoire, révisable, qui ne prétend pas épuiser le réel. La synthèse impossible est un avertissement, non une interdiction.
+**Réponse.** Il faut distinguer deux cercles. Le cercle vicieux est celui où A explique B par A, en prétendant sortir de la relation. Le cercle herméneutique est celui où A et B se déterminent réciproquement, sans qu'aucun ne soit un principe. Le second n'est pas une fondation, mais une structure. La thèse I ne prouve pas qu'aucune fondation n'existe ; elle prouve que les candidats connus échouent, et que leur échec n'est pas accidentel : il tient à la nature relationnelle des notions.
 
-### 4.4 Thèse III — la synthèse est une cartographie
+**Limite résiduelle.** La tentation d'une « dernière instance » — l'économie, le langage, le pouvoir, le désir — reste vive. La thèse est négative : elle interdit de déclarer une notion première, elle ne prouve pas que la philosophie puisse se passer de toute orientation.
 
-**Thèse.** La synthèse n'est ni un système ni une dispersion : elle est une carte des relations. Elle montre les connexions, les tensions, les chemins, sans prétendre épuiser le territoire.
+### 4.3 Thèse II — les notions sont des nœuds de problèmes
 
-**Argument.** Deleuze : le rhizome est une multiplicité de connexions sans centre. Wittgenstein : la philosophie décrit les jeux de langage et leurs ressemblances de famille ; elle n'a pas à construire une essence. Une carte est plurielle, révisable, non hiérarchique. Elle vaut par ce qu'elle permet de voir et de parcourir.
+**Problème.** Si aucune notion n'est une essence première, qu'est-ce qu'une notion ?
 
-**Objection.** La carte peut devenir un nouveau système : elle a ses échelles, ses légendes, ses hiérarchies. La neutralité de la carte est illusoire : le cartographe choisit. Une carte qui ne dit pas ses choix est une carte qui cache son pouvoir.
+**Prémisses.** Le sens d'une notion varie avec les problèmes qu'elle sert. Une définition fixe manquerait cette variation. Or l'histoire de la philosophie est en grande partie une histoire de disputes sur le sens des notions. Donc une notion n'est pas une essence, mais un nœud de problèmes.
 
-**Réponse.** La carte doit inclure sa propre légende et ses propres angles morts. Elle doit être exposée, contestable, révisable. La cartographie n'est pas une fuite hors de la politique ; elle est une manière de rendre visibles les choix et les relations de pouvoir. Une bonne carte n'est pas neutre : elle est honnête sur son point de vue.
+**Argument.** La liberté a sept sens — physique, civile, politique, libre arbitre, autonomie, puissance, émancipation — et ces sens ne sont pas des variantes d'une même essence : ils répondent à des questions différentes. La nature est tantôt un donné cosmologique, tantôt une norme, tantôt une origine, tantôt un milieu à protéger. La vérité est tantôt correspondance, tantôt cohérence, tantôt consensus, tantôt efficacité. Dans chaque cas, le sens dépend du problème, et le problème dépend du sens. Une notion se définit donc par quatre éléments : ses ambiguïtés, ses distinctions, ses problèmes typiques et ses relations.
 
-### 4.5 Thèse IV — la synthèse est une traduction
+**Conclusion.** Une notion est un nœud de problèmes, non une essence. La définir, c'est cartographier ses usages, non fixer une substance.
 
-**Thèse.** La synthèse est le travail par lequel une notion est traduite dans le langage d'une autre, sans être réduite à elle. Elle produit de l'intelligibilité au prix d'une perte, et elle révèle l'untraduisible.
+**Conséquence.** La synthèse doit cartographier les nœuds, non les définir une fois pour toutes. Elle doit montrer comment un même mot change de sens quand il change de carrefour.
 
-**Argument.** Ricœur : les interprétations sont en conflit ; il n'y a pas de métalangage neutre. La traduction est un modèle de la compréhension : elle cherche l'équivalent, elle accepte la perte, elle construit un langage commun. Traduire la liberté dans le langage du déterminisme, c'est montrer ce qui, dans l'une, peut être dit dans l'autre, et ce qui résiste.
+**Objection.** Sans essence, tout se vaut : la notion devient une étiquette commode, et l'on peut lui faire dire n'importe quoi. La philosophie perd sa norme.
 
-**Objection.** La traduction peut trahir. L'untraduisible n'est pas un accident : il est le cœur de l'expérience. Le langage commun peut être le langage du pouvoir, qui impose ses équivalences. La synthèse-traduction risque de dissoudre les différences dans un vocabulaire moyen.
+**Réponse.** Le nœud a une structure : des distinctions acquises, une histoire documentée, des problèmes typiques, des objections récurrentes. Il n'est pas arbitraire. Le critère n'est pas une définition unique, mais la capacité de distinguer les sens et de justifier les relations. Une notion mal utilisée n'est pas une notion sans essence ; c'est une notion dont on a confondu les sens.
 
-**Réponse.** L'untraduisible est le test de la traduction : il montre ce qui résiste, et il oblige à inventer. La bonne traduction ne supprime pas la différence ; elle la rend visible en la déplaçant. La synthèse est donc un travail infini : il n'y a pas de traduction définitive, seulement des traductions meilleures et plus justes.
+**Limite résiduelle.** La question normative du « vrai » sens d'une notion reste ouverte. L'histoire de la philosophie n'est pas seulement une histoire de problèmes : c'est aussi une histoire de disputes sur ce que les mots veulent dire. La thèse II décrit cette histoire ; elle ne la tranche pas.
 
-### 4.6 Thèse V — la synthèse est une décision
+### 4.4 Thèse III — un carrefour est un transfert réglé
 
-**Thèse.** La synthèse n'est pas un constat : elle est un choix. Choisir une carte, une échelle, un centre, c'est choisir une manière de voir le monde et d'y agir. La synthèse engage une éthique et une politique.
+**Problème.** Qu'est-ce qui distingue un carrefour d'une simple intersection ou d'une analogie ?
 
-**Argument.** Kant : la raison est législatrice ; elle ne se contente pas de décrire, elle pose des fins. Castoriadis : la société se donne des significations imaginaires ; elle décide de son institution. La synthèse est une décision sur ce qui compte : la liberté, la justice, la vérité, la beauté, le réel. Cette décision n'est pas arbitraire si elle est justifiée et contestable.
+**Prémisses.** Un carrefour doit faire communiquer des notions sans effacer leur différence. Une simple intersection ne modifie rien ; une analogie suppose une ressemblance non démontrée. Donc le carrefour doit être un transfert réglé, qui dit ce qui est conservé et ce qui est transformé.
 
-**Objection.** La décision sans critère est arbitraire. La volonté de synthèse peut être une volonté de puissance : celui qui impose sa carte impose sa vision. La décision peut devenir dogmatisme.
+**Argument.** Les cinq carrefours étudiés en section 5 ont tous la même structure. La liberté passe de la question métaphysique — la volonté est-elle libre ? — à la question politique — qui est libre, et à quelles conditions ? Ce transfert conserve l'idée d'autodétermination, mais transforme la nature de l'obstacle : la cause métaphysique devient la coercition sociale. La vérité passe de la science à l'art : elle conserve l'exigence de validité, mais transforme le critère : l'adéquation au fait devient la tenue de l'image. L'individu passe de la psychologie à la politique : il conserve la singularité, mais transforme le mode de constitution : l'introspection devient la médiation institutionnelle. La nature passe de la cosmologie à l'éthique : elle conserve la résistance, mais transforme la norme : le fait devient une limite, non une valeur. Le temps passe de la physique à l'histoire : il conserve l'ordre, mais transforme l'unité : la mesure devient le récit.
 
-**Réponse.** La décision n'est pas arbitraire si elle est exposée à trois épreuves : l'épreuve du réel (la carte résiste-t-elle aux faits ?), l'épreuve de la critique (les raisons sont-elles publiques ?), l'épreuve de l'autre (la carte laisse-t-elle une place à ceux qu'elle décrit ?). Ces trois épreuves définissent la « tenue » d'une synthèse : elle tient si elle ne supprime ni le réel, ni la critique, ni l'autre.
+**Conclusion.** Un carrefour est un transfert réglé, non une métaphore. Sa valeur se mesure à la précision de ce qu'il conserve et de ce qu'il transforme.
 
-### 4.7 Cinq figures de la synthèse
+**Conséquence.** La synthèse est une typologie des transferts. Elle a une force critique : elle permet de distinguer les transferts légitimes des analogies décoratives et des réductions déguisées.
 
-| Figure | Auteurs | Ce qu'est la synthèse | Critère | Risque |
+**Objection.** C'est une taxonomie, non une philosophie. Classer des relations ne dit rien de leur vérité ; la typologie est neutre, et une typologie neutre ne fonde aucune thèse.
+
+**Réponse.** La typologie n'est pas neutre : elle est normative. Elle dit quels transferts sont justifiés et lesquels ne le sont pas. Elle ne se contente pas de classer ; elle juge. C'est pourquoi elle a une force critique, et c'est pourquoi elle doit être exposée à des objections.
+
+**Limite résiduelle.** Les critères d'un bon transfert sont eux-mêmes contestés. Il n'y a pas de métalangage neutre qui permettrait de comparer tous les transferts sans présupposer une conception de la vérité et de la justification. La typologie est un instrument, non un tribunal.
+
+### 4.5 Thèse IV — cinq opérateurs, cinq erreurs
+
+**Problème.** Comment distinguer les types de relation entre notions, et comment éviter de les confondre ?
+
+**Prémisses.** Les cinq opérateurs — présupposition, opposition, transfert, analogie, réduction — ne sont pas réductibles l'un à l'autre. Chacun a une fonction et une erreur typique. Donc une typologie des opérateurs est nécessaire pour diagnostiquer les fausses synthèses.
+
+**Argument.** La plupart des désaccords philosophiques ne portent pas sur les termes, mais sur l'opérateur. Le débat sur le libre arbitre oppose souvent un transfert pratique — la responsabilité — à une présupposition métaphysique — la causalité. Le débat sur la nature oppose souvent une analogie — la nature comme norme — à une opposition — la nature comme non-artifice. Le débat sur l'individu et le collectif oppose souvent une réduction individualiste à une réduction holiste. Dans chaque cas, le désaccord est en partie un désaccord sur ce que l'on est en train de faire en reliant les notions.
+
+**Conclusion.** Cinq opérateurs, cinq erreurs : la circularité, la fausse symétrie, la métaphore, la fausse homologie, le réductionnisme. La typologie est un instrument de diagnostic.
+
+**Conséquence.** Avant de comparer deux notions, il faut demander quel opérateur est à l'œuvre. Cette question est plus fondamentale que la comparaison elle-même.
+
+**Objection.** Les arguments réels mélangent les opérateurs ; la typologie est trop nette. Un même raisonnement peut présupposer, opposer et transférer à la fois.
+
+**Réponse.** La typologie est une grille de diagnostic, non une classification des arguments. Les cas mixtes sont les plus intéressants : ils obligent à dire quel opérateur domine, et pourquoi. La grille ne simplifie pas le réel ; elle le rend lisible.
+
+**Limite résiduelle.** La liste des cinq opérateurs est provisoire. On pourrait en ajouter un sixième — l'institution, la reconnaissance, l'événement —, et chaque ajout modifierait la typologie. La thèse IV est un instrument perfectible, non un tableau définitif.
+
+### 4.6 Thèse V — la synthèse produit des problèmes nouveaux
+
+**Problème.** Une synthèse est-elle seulement un résumé des cours, ou peut-elle produire des problèmes qui ne figuraient dans aucun d'eux ?
+
+**Prémisses.** Un résumé reproduit un contenu ; une synthèse réorganise un espace de problèmes. Une réorganisation peut faire apparaître des questions qu'aucun cours particulier ne pouvait poser. Donc une synthèse est productive, non reproductive.
+
+**Argument par cinq exemples.**
+
+Premier exemple : **le sujet de l'histoire**. Quand on dit « l'Occident a colonisé », « la classe ouvrière a lutté », « la France a signé », qui agit ? L'analyse du sujet a montré que le sujet n'est pas une substance transparente ; l'analyse de l'histoire a montré que le récit configure le passé ; l'analyse de la cité a montré que l'État est une personne juridique. La synthèse produit une question nouvelle : qu'est-ce qu'un agent collectif, et comment imputer une action à un « nous » ?
+
+Deuxième exemple : **la vérité de la fiction**. Une proposition fausse peut-elle être vraie ? L'analyse de la vérité a distingué la nature et le critère ; l'analyse de l'art a montré que l'œuvre est une forme ; l'analyse du réel a montré que le réel résiste ; l'analyse de l'imagination a montré que l'image est une relation. La synthèse produit une question nouvelle : y a-t-il une vérité propre à la fiction, et quels en sont les critères ?
+
+Troisième exemple : **la démocratie technique**. Qui décide des fins de la technique ? L'analyse du monde a montré que la technique n'est pas neutre ; l'analyse de la cité a montré que la légitimité exige un espace public. La synthèse produit une question nouvelle : à quelles conditions une décision technique peut-elle être démocratique ?
+
+Quatrième exemple : **la justice intergénérationnelle**. Que devons-nous à ceux qui ne sont pas encore nés ? L'analyse de la cité a défini la justice comme ce qui est dû à chacun ; l'analyse du temps a montré que la durée est une relation ; l'analyse de l'histoire a montré que la responsabilité est limitée par les conditions. La synthèse produit une question nouvelle : peut-on être responsable envers des personnes qui n'existent pas encore ?
+
+Cinquième exemple : **la réalité de l'institution**. Une institution est-elle réelle ? L'analyse d'autrui a montré que la relation est médiatisée ; l'analyse du réel a montré que le réel est ce qui résiste ; l'analyse de la cité a montré que l'État est une institution. La synthèse produit une question nouvelle : une institution résiste-t-elle comme une chose, ou comme une norme ?
+
+**Conclusion.** Une synthèse est productive. Sa valeur se mesure aux problèmes qu'elle rend possibles, non à l'exhaustivité de son résumé.
+
+**Conséquence.** La synthèse n'est pas la fin de la série ; elle est un nouveau commencement. Elle transforme les cours en un espace de recherche.
+
+**Objection.** Ces questions sont des applications, non des problèmes nouveaux. Appliquer une notion à un domaine, ce n'est pas produire un problème.
+
+**Réponse.** Ce ne sont pas des applications, parce qu'elles obligent à modifier les définitions. Pour penser l'agent collectif, il faut étendre la notion de sujet au-delà de l'individu ; pour penser la vérité de la fiction, il faut étendre la notion de vérité au-delà de l'adéquation ; pour penser la justice intergénérationnelle, il faut étendre la notion de personne au-delà des vivants. Une application conserve les définitions ; une synthèse les déplace.
+
+**Limite résiduelle.** Le risque est de produire des problèmes pour le plaisir de la nouveauté. Le critère n'est pas la nouveauté, mais la fécondité : un problème nouveau doit éclairer des cas, résister aux objections et ouvrir des recherches.
+
+### 4.7 Thèse VI — l'unité qui reste est pratique
+
+**Problème.** S'il n'y a ni fondation ni système achevé, qu'est-ce qui unifie encore la philosophie ?
+
+**Prémisses.** L'unité ne peut être ni une substance, ni une déduction, ni une totalité close. Elle peut être une compétence : la capacité de s'orienter dans les problèmes, de passer d'un registre à l'autre, de justifier les transferts. Une compétence est normative si elle inclut l'obligation de rendre raison.
+
+**Argument.** La démarche a commencé par une méthode : distinguer les problèmes, diagnostiquer leur type, choisir un geste — résoudre, déplacer, dissoudre, trancher. Elle se termine par une pratique : reconnaître un carrefour, identifier l'opérateur, justifier le transfert, exposer la thèse à l'objection. Le fil qui relie les cours n'est donc pas une doctrine, mais une compétence. Cette compétence n'est pas un savoir-faire technique : elle inclut le jugement, l'attention aux différences et le sens de la preuve.
+
+**Conclusion.** L'unité qui reste est pratique. La philosophie est un exercice, non un édifice.
+
+**Conséquence.** La transmission de la philosophie est une éducation, non une indoctrination. Elle apprend à circuler, non à réciter.
+
+**Objection.** C'est un relativisme des compétences. Si l'unité est une capacité, n'importe quelle capacité peut se dire philosophique ; la vérité disparaît au profit de l'habileté.
+
+**Réponse.** La compétence est normative : elle inclut l'obligation de justifier les transferts et de les exposer à la critique. Elle n'est pas une technique de persuasion ; elle est une pratique de raison. Le critère n'est pas « savoir circuler », mais « savoir pourquoi l'on circule, et ce que l'on perd en circulant ».
+
+**Limite résiduelle.** Les conditions institutionnelles de cette compétence — l'éducation, l'espace public, le temps de la lecture — ne sont pas garanties. Une philosophie pratique peut être empêchée par les institutions qui devraient la rendre possible.
+
+### 4.8 Tableau des thèses
+
+| Thèse | Problème | Opérateur dominant | Objection principale | Réponse |
 |---|---|---|---|---|
-| Système | Hegel | Totalité dialectique | Cohérence | Violence du concept |
-| Impossible | Kierkegaard, Nietzsche, Wittgenstein | Dispersion des problèmes | Singularité | Perte d'orientation |
-| Cartographie | Deleuze, Wittgenstein | Carte des relations | Fécondité | Illusion de neutralité |
-| Traduction | Ricœur | Équivalence entre langages | Fidélité et perte | Trahison |
-| Décision | Kant, Castoriadis | Choix orienté | Justification et contestabilité | Arbitraire |
+| I. Aucune notion n'est première | Y a-t-il un fondement ? | Présupposition | Circularité | Cercle herméneutique, non vicieux |
+| II. Les notions sont des nœuds | Qu'est-ce qu'une notion ? | Opposition et distinction | Absence de norme | Structure du nœud |
+| III. Le carrefour est un transfert réglé | Qu'est-ce qu'un carrefour ? | Transfert | Taxonomie sans thèse | Typologie normative |
+| IV. Cinq opérateurs, cinq erreurs | Comment relier ? | Les cinq | Mélange des opérateurs | Grille de diagnostic |
+| V. La synthèse produit des problèmes | Résumé ou production ? | Transfert et analogie | Simple application | Déplacement des définitions |
+| VI. L'unité est pratique | Qu'est-ce qui unifie ? | Présupposition réciproque | Relativisme | Compétence normative |
 
-Ces cinq figures ne s'excluent pas. Une bonne synthèse est à la fois systémique dans son exigence de cohérence, cartographique dans sa forme, traduisante dans son travail, et décisionnelle dans son orientation. Elle refuse seulement de se réduire à l'une de ces figures.
+Ces six thèses sont des instruments. Il faut maintenant les éprouver sur les cinq carrefours, où les notions se rencontrent deux à deux.
 
 ---
 
-## 5. Relations : les six carrefours
+## 5. Relations entre les notions — les cinq grands carrefours
 
-### 5.1 Conscience, inconscient, langage
+### 5.1 Liberté et déterminisme
 
-Le premier carrefour est celui du sujet. L'alternative initiale est claire : ou bien la conscience est transparente à elle-même, ou bien elle est traversée par un inconscient, ou bien elle est constituée par le langage. Descartes donne la première réponse : le cogito est le fondement, la conscience est coextensive au mental. Freud donne la deuxième : l'inconscient dynamique est une organisation de représentations refoulées, qui produit des effets de sens. Benveniste et Wittgenstein donnent la troisième : le sujet est une fonction du langage, et la conscience de soi est une pratique linguistique et sociale.
+**La question.** Une action causée est-elle encore une action ? Le juge qui condamne, le neurobiologiste qui prédit, le psychanalyste qui interprète et le sociologue qui explique ne parlent pas du même déterminisme. Le carrefour ne consiste pas à demander si « tout est déterminé », mais à demander quel type de détermination est compatible avec quelle forme de liberté.
 
-Aucune de ces réponses ne suffit seule. Si la conscience est tout, comment expliquer les lapsus, les rêves, les symptômes, les actes manqués ? Si l'inconscient est tout, comment expliquer la réflexivité, la responsabilité, la capacité de dire « je » ? Si le langage est tout, comment expliquer le corps, l'affect, l'expérience muette ? Le carrefour oblige à penser plusieurs plans : le plan transcendantal (les conditions de toute expérience), le plan psychique (les formations de l'inconscient), le plan linguistique (les structures de la langue), le plan social (les rôles, les institutions, la reconnaissance).
+**Les notions engagées.** La liberté, l'inconscient, le désir, la conscience, le temps, l'histoire, la technique, le travail, l'État, la religion, la science, la nature. Ce carrefour est le plus vaste, parce que toute la série y passe : le sujet divisé, l'action obligée, la cité qui juge, le monde qui produit, l'histoire qui conditionne.
 
-La condition du sujet est alors triple : il faut un corps, un langage et des autres. Le sujet n'est pas une substance ; il est le lieu où ces dimensions se nouent. Son unité n'est pas donnée : elle est un travail, celui par lequel un vivant devient capable de dire « je », de répondre de ses actes, et de se reconnaître dans un récit qu'il n'a pas entièrement choisi. Le carrefour du sujet débouche ainsi sur l'action (l'imputabilité), sur autrui (la reconnaissance), et sur la cité (la responsabilité).
+**Les positions.** La première est celle du **libre arbitre** : la volonté peut se déterminer elle-même indépendamment de toute cause antérieure. Kant en donne la version transcendantale : la liberté est la capacité de commencer une série causale, et elle est pensable comme une causalité par liberté, non comme un fait connaissable. Sartre en donne la version phénoménologique : la liberté est le néant qui sépare la conscience de ses motifs, et nous sommes condamnés à être libres. Cette position a pour elle l'expérience de la délibération et la pratique de l'imputation. Elle a pour difficulté de rendre intelligible un acte sans cause : si l'acte libre n'a aucune raison, il est arbitraire ; s'il a une raison, il est déterminé.
 
-### 5.2 Vérité, science, raison
+La deuxième est le **déterminisme strict** : tout événement a une cause, et la volonté n'échappe pas à la règle. Spinoza en donne la version métaphysique : la liberté est une illusion née de l'ignorance des causes ; seul celui qui comprend la nécessité agit selon sa nature. Freud en donne la version psychique : les actes manqués, les rêves et les symptômes ont un sens causal, et la conscience n'est pas maîtresse chez elle. Marx en donne la version sociale : les hommes font leur histoire, mais dans des conditions qu'ils ne choisissent pas. Les neurosciences en donnent une version expérimentale : certaines décisions semblent se préparer avant que le sujet n'en ait conscience. Cette position a pour elle la cohérence explicative. Elle a pour difficulté de rendre raison de la responsabilité : si tout est causé, comment punir, comment blâmer, comment admirer ?
 
-Le deuxième carrefour est celui de la connaissance. L'alternative initiale oppose le réalisme et le relativisme, la correspondance et la cohérence, la science comme méthode et la science comme histoire, l'unité et la pluralité de la raison.
+La troisième est le **compatibilisme** : la liberté n'est pas l'absence de causes, mais l'absence de contraintes extérieures et la capacité d'agir selon ses désirs. Hobbes et Hume en donnent la version classique : est libre celui qui n'est pas empêché de faire ce qu'il veut. Frankfurt en donne une version plus fine : la liberté consiste à vouloir ses propres désirs, à les endosser par un désir de second ordre. Cette position a pour elle de sauver la responsabilité sans nier le déterminisme. Elle a pour difficulté de déplacer la question : elle ne dit pas si le libre arbitre métaphysique existe, elle dit ce que nous appelons « libre » dans nos pratiques.
 
-Le réalisme dit : la vérité est l'adéquation de la pensée et de la chose. Le relativisme répond : il n'y a pas de point de vue absolu ; toute vérité est située. La théorie de la cohérence ajoute : une proposition est vraie si elle s'intègre à un système cohérent. Le pragmatisme ajoute : une croyance est vraie si elle réussit, si elle permet d'agir. Chaque théorie capture un aspect de la vérité, et chacune échoue à rendre compte des autres.
+**Le transfert.** Le carrefour opère un déplacement décisif : de la question « la volonté est-elle libre ? » à la question « quel type de contrôle fonde l'imputation ? ». Ce transfert ne supprime pas la métaphysique ; il la met à sa place. Il distingue quatre niveaux de détermination : **physique** — le corps, les gènes, les lésions ; **psychique** — l'inconscient, les affects, l'histoire du désir ; **social** — les institutions, les classes, les normes ; **technique** — les systèmes, les algorithmes, les dispositifs. Chaque niveau a sa modalité propre : la cause physique n'est pas la contrainte sociale, et la contrainte sociale n'est pas l'aliénation technique.
 
-La sortie de l'alternative est une distinction. Il faut distinguer la nature de la vérité (ce qu'elle est), son critère (comment on la reconnaît), sa portée (à quoi elle s'applique) et sa valeur (ce qu'elle vaut). La vérité n'est pas une chose que l'on possède ; elle est une norme que l'on institue. Une prétention à la vérité est légitime lorsqu'elle est formée dans un cadre conceptuel déterminé, testée par des procédures appropriées à son objet, justifiée par des raisons publiques, et exposée à la critique.
+**Le résultat.** La liberté n'est pas l'absence de détermination ; elle est un **régime de détermination**. Un agent est libre lorsqu'il détermine son action selon des raisons qu'il peut reconnaître, dans des conditions qu'il n'a pas choisies, et lorsqu'il peut endosser ou rejeter les désirs qui le meuvent. Cette définition est graduelle : elle admet des degrés, des contextes et des institutions. Elle n'est ni le libre arbitre absolu, ni l'illusion pure.
 
-La science est le régime de discours qui prétend se soumettre à cette norme ; la raison est la faculté qui produit les normes et les critiques. Mais ni la science ni la raison ne sont des garanties : elles ont une histoire, des institutions, des angles morts. La rationalité instrumentale peut produire une science efficace et légitimer la domination. C'est pourquoi le carrefour de la connaissance débouche sur la politique : la vérité a besoin d'institutions pour exister publiquement.
+**Objections et réponses.** La première objection est celle de l'**illusion** : le sentiment de liberté serait un effet de l'ignorance des causes. La réponse consiste à distinguer le sentiment et la pratique : le sentiment n'est pas une preuve, mais il est un phénomène à expliquer. La pratique de l'imputation ne repose pas sur le sentiment ; elle repose sur des critères publics — la capacité de représenter les alternatives, l'absence de coercition, la possibilité de répondre de ses actes.
 
-### 5.3 Liberté, devoir, bonheur
+La deuxième objection est celle de l'**injustice sociale** : si le criminel est déterminé par sa classe, sa famille, son cerveau, le punir est injuste. La réponse consiste à distinguer l'explication et la justification. Expliquer un acte n'est pas l'excuser ; mais l'explication peut modifier la responsabilité, en la distribuant entre l'agent, les institutions et les circonstances. La responsabilité n'est pas un fait métaphysique simple ; c'est une pratique qui peut être graduée, partagée et réformée.
 
-Le troisième carrefour est celui de l'action. L'alternative initiale : ou bien l'homme est libre, ou bien il est déterminé ; ou bien la morale est l'obligation, ou bien elle est le bonheur ; ou bien la liberté est autonomie, ou bien elle est absence de contrainte.
+La troisième objection est celle du **changement de sujet** : le compatibilisme ne répond pas à la question posée ; il parle d'autre chose. La réponse consiste à admettre que le compatibilisme ne prouve pas la liberté métaphysique ; il montre seulement que la responsabilité n'en a pas besoin. Le résidu est réel : la question métaphysique reste ouverte, et elle ne se dissout pas par une définition de la pratique.
 
-Le déterminisme dit : tout événement a une cause antérieure suffisante ; l'action humaine n'échappe pas à la nécessité. Le partisan du libre arbitre répond : l'agent est une cause première, il aurait pu agir autrement. Le compatibilisme propose : la liberté n'est pas l'absence de cause, mais l'absence de contrainte ; une action est libre lorsqu'elle procède de la volonté de l'agent, même si cette volonté est causée.
+**Ce qui reste ouvert.** Le problème du sentiment de liberté — pourquoi l'expérience de la délibération est-elle si persuasive si elle est un effet ? — et la question politique de savoir qui est tenu pour responsable. Une société peut distribuer la responsabilité de manière à masquer les déterminismes sociaux ; la critique de la responsabilité est donc inséparable d'une critique des institutions.
 
-Le carrefour ne se résout pas par un choix abstrait. Il se transforme en trois questions. Une action est **imputable** lorsqu'elle procède d'un agent capable de se déterminer et de répondre de ce qu'il fait. Elle est **justifiée** lorsqu'elle peut être exposée à autrui et reconnue par une loi ou une fin qui vaut. Elle est **accomplie** lorsqu'elle exerce les capacités de l'agent et ne le détruit pas.
+### 5.2 Vérité et fiction
 
-Ces trois conditions peuvent être réunies, mais jamais garanties : elles dépendent d'institutions, d'éducations, de circonstances, de la fortune. Le devoir n'est pas l'ennemi du bonheur ; il est la forme d'une action qui respecte les personnes et qui vise une vie bonne. Le bonheur n'est pas la somme des plaisirs ; il est l'accomplissement d'une vie qui exerce ses capacités. La convergence est une tâche, non une donnée. Le carrefour de l'action débouche ainsi sur la cité : les conditions de la liberté, de l'obligation et du bonheur ne sont pas seulement intérieures.
+**La question.** Le roman ment-il ? Un récit qui ne rapporte aucun fait peut-il dire quelque chose de vrai ? Le carrefour ne consiste pas à demander si la fiction est agréable ou utile, mais à demander quel genre de vérité elle peut revendiquer, et à quelles conditions.
 
-### 5.4 État, justice, religion
+**Les notions engagées.** La vérité, le réel, l'art, l'imagination, le langage, l'histoire, la science, la religion, la technique, autrui, l'État, la justice. La fiction n'est pas seulement une catégorie esthétique : elle est aussi une catégorie politique — le récit national, la propagande, le complot — et une catégorie technique — le deepfake, la simulation.
 
-Le quatrième carrefour est celui de la cité. L'alternative initiale : ou bien le pouvoir est la source de la loi, ou bien la justice est la source du pouvoir ; ou bien la religion fonde l'État, ou bien elle le menace ; ou bien l'obéissance est la vertu, ou bien la contestation est un devoir.
+**Les positions.** La première est celle de la **fiction comme mensonge**. Platon critique l'image parce qu'elle est une copie affaiblie, et le poète parce qu'il nourrit la partie irrationnelle de l'âme. Le positivisme oppose les faits aux fictions : la science décrit ce qui est, la littérature invente ce qui n'est pas. Cette position a pour elle la rigueur de la distinction entre le vrai et le faux. Elle a pour difficulté de méconnaître la fonction cognitive de la fiction : un roman peut apprendre quelque chose sur le monde, et un mensonge peut être factuellement vrai.
 
-L'État prétend au monopole de la contrainte légitime. La justice lui fournit une norme ou le juge. La religion lui fournit tantôt un fondement, tantôt un rival. Les trois se nouent dans la question de la légitimité : qu'est-ce qui rend une contrainte juste ?
+La deuxième est celle de la **fiction comme vérité symbolique**. Aristote soutient que la poésie est plus philosophique que l'histoire, parce qu'elle parle du possible et de l'universel, tandis que l'histoire parle du singulier. La tradition romantique fait de l'art une révélation : l'œuvre ouvre un monde, elle ne copie pas un donné. Cette position a pour elle l'expérience esthétique : une œuvre nous fait voir ce que nous ne voyions pas. Elle a pour difficulté de justifier ses critères : si toute fiction est vraie, le mot « vrai » ne distingue plus rien.
 
-La réponse théologique — le pouvoir vient de Dieu — a été remplacée par des réponses contractuelles, puis procédurales. Mais le sacré ne disparaît pas avec la sécularisation : il se déplace vers la nation, les droits de l'homme, la laïcité comme valeur. Le carrefour est celui du fondement et de la limite : la justice limite l'État, la religion a longtemps fondé l'État, et l'État moderne se définit en partie par le refus de fonder sa légitimité sur une religion.
+La troisième est celle de la **fiction comme régime de vérité**. La vérité de la fiction n'est pas l'adéquation au fait ; elle est une vérité de relation. Une fiction est vraie lorsqu'elle tient : lorsqu'elle est cohérente, lorsqu'elle est féconde, lorsqu'elle résiste au réel et lorsqu'elle maintient ensemble la présence et l'absence. Ces quatre critères ne sont pas arbitraires ; ils sont les conditions d'une expérience partageable.
 
-La condition de la cité juste est double. Une contrainte est justifiée lorsqu'elle peut être rapportée à une norme qui excède celui qui l'exerce ; elle est contestable lorsqu'il existe un espace public où cette norme peut être discutée, interprétée, révisée. Ces deux conditions ne sont jamais garanties : elles dépendent d'institutions, de traditions, de rapports de forces. La cité juste n'est pas un état, mais un travail : celui par lequel une société tient sa contrainte ouverte à la question de sa justice.
+**Le transfert.** Le carrefour déplace la question : de « est-ce vrai ? » à « que rend-il vrai ? ». La fiction ne dit pas ce qui est arrivé ; elle rend visible une possibilité, une structure, un affect. Elle ne remplace pas la vérité factuelle ; elle l'éclaire autrement. Le transfert conserve l'exigence de validité — une fiction doit pouvoir être contestée — et transforme le critère : l'adéquation devient la tenue.
 
-### 5.5 Nature, technique, travail
+**Le résultat.** La fiction n'est pas le contraire de la vérité ; elle est un régime de vérité sans adéquation factuelle. Mais toutes les fictions ne se valent pas. Une fiction tient lorsqu'elle est cohérente, féconde, résistante et tenue. Une fiction ne tient plus lorsqu'elle est un stéréotype — elle abolit l'absence — ou une fuite — elle abolit la présence.
 
-Le cinquième carrefour est celui du monde. L'alternative initiale : ou bien la nature est une norme, ou bien elle est une ressource ; ou bien la technique libère, ou bien elle asservit ; ou bien le travail humanise, ou bien il aliène.
+**Objections et réponses.** La première objection est le **relativisme** : si la fiction a sa vérité, tout se vaut, et l'on ne peut plus condamner un récit faux. La réponse consiste à distinguer les régimes : la vérité factuelle est la base ; la vérité fictionnelle est une vérité de relation, non une dispense de preuve. Un récit qui prétend dire ce qui est arrivé est soumis à la vérification factuelle ; un roman qui ne le prétend pas est soumis à d'autres critères.
 
-La technique transforme la nature ; le travail est l'activité par laquelle cette transformation s'accomplit et devient humaine. Mais les trois termes s'inversent : la technique peut dénaturer, le travail peut aliéner, et la nature peut être invoquée comme norme contre les deux. Le carrefour est celui du milieu : l'homme ne vit pas dans la nature immédiate, mais dans un milieu construit par le travail et la technique. La question est de savoir si ce milieu est une seconde nature, stable et transmise, ou un artifice qui doit sans cesse être justifié.
+La deuxième objection est la **trahison des clercs** : la fiction peut servir la propagande, et le roman national peut être un mensonge efficace. La réponse consiste à distinguer la fiction et le mythe idéologique. Une fiction vraie ouvre un espace de contestation ; un mythe idéologique le ferme. Le critère est politique autant qu'esthétique : la fiction tient lorsqu'elle rend le monde plus intelligible et plus contestable, non lorsqu'elle le rend plus confortable.
 
-La condition d'une habitation est triple. Premièrement, la **maîtrise des moyens** : la technique doit être comprise, appropriée, contrôlée, et non subie comme un destin. Deuxièmement, la **propriété des fins** : les décisions techniques doivent être soumises à une délibération politique, et non laissées aux seuls experts ou aux seuls intérêts. Troisièmement, la **reconnaissance de ce qui résiste** : la nature, le corps, les autres, les générations futures.
+La troisième objection est celle du **deepfake** : les images synthétiques rendent la distinction entre le vrai et le faux impossible. La réponse consiste à distinguer la fiction et le faux. Le deepfake n'est pas une fiction : il prétend être un document, et il exploite la confiance dans la vérité factuelle. Le problème n'est pas que la fiction soit partout ; il est que le faux se présente comme un fait.
 
-Ces conditions ne sont jamais acquises : elles sont l'objet d'un conflit. La question du monde est donc inséparable de la question politique, et l'écologie est autant une question de justice qu'une question de technique.
+**Ce qui reste ouvert.** La politique de la fiction : qui contrôle les récits, et selon quelles règles ? La distinction entre fiction et mensonge : une fiction qui se présente comme vraie est un mensonge, mais une fiction qui ne se présente pas comme vraie peut-elle être moralement condamnable ? Et la question de l'**irreprésentable** : certains événements — la Shoah, la catastrophe — résistent à la fiction, non parce qu'ils seraient indicibles, mais parce que certaines images les trahissent.
 
-### 5.6 Art, temps
+### 5.3 Individu et collectif
 
-Le sixième carrefour est celui de l'œuvre. L'alternative initiale : ou bien l'œuvre dure par sa forme éternelle, ou bien elle est l'expression d'un moment historique ; ou bien l'art est autonome, ou bien il est engagé ; ou bien l'œuvre est un monument, ou bien elle est un événement.
+**La question.** Qui agit quand on dit « la France a signé », « le marché a décidé », « la classe ouvrière a lutté » ? Le carrefour ne consiste pas à demander si la société existe — elle existe évidemment —, mais à demander quel type d'être elle a, et comment elle se rapporte aux individus qui la composent.
 
-L'œuvre dure : elle survit à son auteur, elle est conservée, interprétée, reprise. Mais elle est aussi l'expression d'un temps — d'une époque, d'un moment de l'histoire des formes. Le carrefour est celui de la mémoire et de la forme : une œuvre qui ne dure pas n'accède pas au statut d'œuvre, et une œuvre qui ne dit rien de son temps n'est qu'un ornement.
+**Les notions engagées.** Autrui, l'État, la justice, la conscience, le langage, le travail, le désir, l'histoire, la religion, la liberté, le bonheur, la technique, la nature, l'art, le temps, le réel, l'imagination. Le carrefour traverse presque toute la série, parce que la question du collectif est aussi celle de la reconnaissance, de l'institution et de la responsabilité.
 
-La condition de la durée est double. Une œuvre dure lorsqu'elle institue un temps propre — celui de l'expérience qu'elle rend possible — et lorsqu'elle reste ouverte à des temps nouveaux, sans que cette ouverture soit arbitraire : la forme contraint les lectures, même si elle ne les détermine pas. Durer, pour une œuvre, c'est donc changer de sens sans se dissoudre.
+**Les positions.** La première est l'**individualisme** : seuls les individus existent ; les collectifs sont des sommes ou des fictions utiles. Hobbes en donne la version politique : la multitude devient un peuple par le pacte, et l'État est une personne artificielle. Popper en donne la version méthodologique : il faut expliquer les phénomènes sociaux par les actions individuelles, non par des entités collectives. Cette position a pour elle la clarté ontologique et la responsabilité individuelle. Elle a pour difficulté de rendre compte des effets de structure : un individu peut être contraint par une institution qu'il n'a pas voulue.
 
-Cette formule vaut peut-être pour les institutions, les œuvres et les personnes : ce qui dure n'est pas ce qui reste identique, c'est ce qui reste reconnaissable dans le changement. Le carrefour de l'œuvre débouche ainsi sur l'histoire, sur la politique et sur le temps vécu.
+La deuxième est le **holisme** : le collectif est une totalité qui précède les individus et les constitue. Hegel en donne la version spirituelle : l'esprit objectif — la famille, la société civile, l'État — est une substance éthique. Marx en donne la version matérialiste : l'essence humaine est l'ensemble des rapports sociaux, et les classes sont des réalités historiques. Durkheim en donne la version sociologique : les faits sociaux sont extérieurs aux consciences individuelles et exercent sur elles une contrainte. Cette position a pour elle la réalité des structures. Elle a pour difficulté de dissoudre la responsabilité : si le collectif est tout, qui répond ?
 
-### 5.7 Les cinq notions transversales
+La troisième est le **relationnalisme** : les individus sont constitués par des médiations — langage, reconnaissance, institutions, travail —, et les collectifs sont des ensembles de relations et d'institutions, non des substances. Cette position n'est ni individualiste ni holiste : elle refuse de choisir entre l'atome et le tout. Son opérateur est l'**institution** : une institution est une règle stable, incarnée dans des pratiques, qui produit des sujets et des attentes.
 
-Les cinq notions transversales ne sont pas des chapitres supplémentaires. Ce sont des opérateurs qui traversent les six carrefours et qui en révèlent les enjeux.
+**Le transfert.** Le carrefour déplace la question : de « lequel est premier ? » à « par quelles médiations un individu est-il constitué comme sujet, et un collectif comme agent ? ». Ce transfert transforme la notion d'agent : un agent collectif n'est pas une conscience collective, mais un ensemble de pratiques coordonnées par des règles.
 
-L'**histoire** traverse la vérité, la liberté et la justice. Elle traverse la vérité, parce que le récit historique prétend à l'objectivité alors qu'il sélectionne et ordonne ; la liberté, parce que l'action humaine n'est intelligible dans une histoire que si elle n'est pas purement mécanique ; la justice, parce que juger le passé engage nos catégories présentes. L'anachronisme est le point où l'histoire rencontre la justice : condamner une époque au nom de la nôtre n'est pas la comprendre, et ne pas la condamner n'est pas non plus l'excuser.
+**Le résultat.** Ni l'individu ni le collectif ne sont des substances. L'individu est un nœud de médiations ; le collectif est un ensemble d'institutions et de pratiques. Le « nous » est réel, mais il n'est pas une personne : il est une forme d'action conjointe, qui peut être imputée à des individus et à des institutions selon des règles.
 
-Le **désir** traverse la conscience, le bonheur, autrui et la technique. Il traverse la conscience, parce que le désir peut être inconscient ; le bonheur, parce que la satisfaction est son horizon problématique ; autrui, parce que le désir de reconnaissance ne se satisfait d'aucun objet ; la technique, parce que les objets techniques déplacent le manque au lieu de l'abolir.
+**Objections et réponses.** La première objection est celle de l'**intentionnalité collective** : quand deux personnes se promènent ensemble, elles ont une intention qui n'est réductible à aucune intention individuelle. Searle et Gilbert ont raison de le souligner. La réponse consiste à admettre la réalité de l'intentionnalité collective, sans en faire une conscience collective : elle repose sur des engagements partagés et des institutions.
 
-**Autrui** traverse le langage, la conscience, la justice et la religion. Il traverse le langage, parce qu'autrui est d'abord celui à qui l'on s'adresse ; la conscience, parce que la conscience de soi se forme dans le regard d'un autre ; la justice, parce qu'autrui est celui à qui quelque chose est dû ; la religion, parce que le prochain y devient l'objet d'un commandement.
+La deuxième objection est celle de la **responsabilité** : si l'individu est constitué par des structures, il n'est plus responsable. La réponse consiste à distinguer la responsabilité individuelle et la responsabilité collective. Une structure peut être responsable sans être une personne : elle peut être réformée, jugée, sanctionnée. La responsabilité est distribuée, non abolie.
 
-Le **réel** traverse la vérité, l'art et la technique. Il traverse la vérité, parce qu'il en est le critère ; l'art, parce que la fiction est un réel d'un autre ordre ; la technique, parce que le virtuel déplace la frontière entre le réel et le possible.
+La troisième objection est celle du **compromis** : le relationnalisme ne choisit pas, il reste entre deux positions. La réponse consiste à montrer qu'il s'agit d'une ontologie distincte : les relations ne sont pas des intermédiaires entre des substances ; elles sont constitutives. Un individu sans langage, sans reconnaissance, sans institution n'est pas un individu caché ; c'est une abstraction.
 
-L'**imagination** traverse l'art, la science, la politique et le désir. Elle traverse l'art, dont elle est la puissance ; la science, où elle fournit des hypothèses ; la politique, où elle produit des utopies et des peurs collectives ; le désir, dont elle est le fantasme.
+**Ce qui reste ouvert.** La question de la **culpabilité collective** : un peuple peut-il être coupable ? La question du **peuple** : quand un « nous » politique est-il légitime, et quand est-il une fiction populiste ? Et la question des **générations futures** : peuvent-elles être des membres du collectif, alors qu'elles n'existent pas encore ?
 
-### 5.8 Tableau des dix-sept notions
+### 5.4 Nature et technique
 
-| Notion | Carrefour | Tension | Question directrice |
-|---|---|---|---|
-| Conscience | Sujet | Transparence / opacité | Que puis-je savoir de moi ? |
-| Inconscient | Sujet | Transparence / opacité | Qu'est-ce qui pense en moi ? |
-| Langage | Sujet | Constitution / instrument | Le langage me précède-t-il ? |
-| Vérité | Connaissance | Correspondance / cohérence | Qu'est-ce qui rend une croyance légitime ? |
-| Science | Connaissance | Méthode / histoire | Qu'est-ce qui distingue la science de la croyance ? |
-| Raison | Connaissance | Unité / pluralité | La raison est-elle une ou plurielle ? |
-| Liberté | Action | Liberté / nécessité | Suis-je l'auteur de mes actes ? |
-| Devoir | Action | Obligation / bonheur | Que dois-je faire ? |
-| Bonheur | Action | Plaisir / vie bonne | Qu'est-ce qu'une vie réussie ? |
-| État | Cité | Pouvoir / norme | Qu'est-ce qui rend une contrainte légitime ? |
-| Justice | Cité | Égalité / équité | Qu'est-ce qui est dû à chacun ? |
-| Religion | Cité | Sacré / séculier | Quel rapport entre la foi et la cité ? |
-| Nature | Monde | Norme / ressource | La nature a-t-elle une norme ? |
-| Technique | Monde | Moyen / fin | La technique est-elle neutre ? |
-| Travail | Monde | Humanisation / aliénation | Le travail m'accomplit-il ou m'asservit-il ? |
-| Art | Œuvre | Forme / temps | Qu'est-ce qui fait qu'une œuvre dure ? |
-| Temps | Œuvre | Durée / instant | Qu'est-ce que le temps vécu ? |
+**La question.** La nature est-elle encore une norme ? La technique est-elle un moyen neutre, un système autonome, ou un mode d'existence ? Le carrefour ne consiste pas à demander si la technique est bonne ou mauvaise, mais à demander à quelles conditions la transformation du monde peut être une habitation.
 
-### 5.9 Ce qui reste ouvert
+**Les notions engagées.** La nature, la technique, le travail, le réel, la science, l'art, l'État, la justice, le temps, la liberté, le bonheur, le désir, la conscience, le langage, autrui, l'histoire, l'imagination, la religion. Le carrefour est au centre de la série : il relie la connaissance, l'action, la cité et l'art.
 
-Trois questions restent ouvertes.
+**Les positions.** La première est le **naturalisme** : la nature est une norme ; ce qui est naturel est bon, ce qui est artificiel est suspect. Les stoïciens font de la vie conforme à la nature la règle morale ; Rousseau oppose la nature à la corruption sociale ; certaines écologies politiques font de la nature un sujet de droit. Cette position a pour elle l'intuition que tout n'est pas permis. Elle a pour difficulté de déduire une norme d'un fait : la nature ne dit pas ce qu'il faut faire.
 
-Premièrement, la question de l'**unité de la philosophie**. Les notions sont-elles les parties d'un tout, ou des perspectives irréductibles ? La carte proposée ici est une réponse provisoire : elle montre des relations, mais elle ne prouve pas que le tout soit un. L'unité de la philosophie est peut-être une unité de problème, non une unité de doctrine.
+La deuxième est le **technicisme** : la technique est un moyen neutre, ou une puissance émancipatrice. Bacon en donne le programme : savoir et pouvoir coïncident ; Descartes promet de nous rendre « comme maîtres et possesseurs de la nature » ; Marx voit dans le développement des forces productives la condition de la liberté. Cette position a pour elle les réussites de la technique. Elle a pour difficulté de méconnaître les effets systémiques : la technique transforme les fins, pas seulement les moyens.
 
-Deuxièmement, la question de l'**histoire**. Les carrefours que nous avons décrits sont-ils des structures intemporelles, ou des configurations historiques ? Les notions de liberté, de vérité, de sujet ont une histoire ; elles ne signifient pas la même chose à l'époque de Platon, de Kant ou de nous. La carte doit donc être datée, et elle doit rendre compte de sa propre historicité.
+La troisième est le **constructivisme** : la nature est une construction sociale et historique ; la distinction entre nature et culture est une catégorie propre aux Modernes. Descola montre que d'autres ontologies — l'animisme, le totémisme, l'analogisme — découpent autrement les êtres. Latour soutient que nous n'avons jamais été modernes, parce que les hybrides de nature et de culture prolifèrent. Cette position a pour elle la critique de l'ethnocentrisme. Elle a pour difficulté de dissoudre la résistance du réel : si tout est construit, la crise écologique devient une construction parmi d'autres.
 
-Troisièmement, la question de la **décision**. Toute synthèse engage un choix. Qui décide de la carte ? Au nom de quoi ? La réponse ne peut pas être purement théorique : elle renvoie à une éthique et à une politique de la pensée. C'est pourquoi la synthèse est inséparable d'une réflexion sur le pouvoir, sur la reconnaissance et sur la justice.
+La quatrième est celle de l'**habitation** : la nature est un opérateur de partage — elle trace la ligne entre ce qui se fait de soi-même et ce qui est fait —, et la technique est un mode d'existence, non un simple moyen. La norme n'est ni la nature ni la technique, mais la relation : habiter, c'est transformer sans détruire, produire sans déposséder, reconnaître ce qui résiste.
+
+**Le transfert.** Le carrefour déplace la question : de « la technique est-elle bonne ou mauvaise ? » à « à quelles conditions la transformation du monde est-elle une habitation ? ». Ce transfert conserve l'exigence de maîtrise et transforme la nature de la norme : la norme n'est plus dans la nature, elle est dans la relation.
+
+**Le résultat.** Trois conditions définissent l'habitation. La première est la **maîtrise des moyens** : la technique doit être comprise, appropriée, contrôlée, et non subie comme un destin. La deuxième est la **propriété des fins** : les décisions techniques doivent être soumises à une délibération politique, et non laissées aux seuls experts ou aux seuls intérêts. La troisième est la **reconnaissance de ce qui résiste** : la nature, le corps, les autres, les générations futures.
+
+**Objections et réponses.** La première objection est que l'habitation est un idéal esthétique, non politique. La réponse consiste à montrer que les trois conditions sont politiques : elles supposent des institutions, des droits, des procédures de décision.
+
+La deuxième objection est que la crise écologique exige une décision, non une relation. La réponse consiste à dire que la décision fait partie de la relation : habiter, c'est décider dans un monde qui résiste, non contempler une harmonie.
+
+La troisième objection est que la « résistance de la nature » est un mythe romantique. La réponse consiste à rappeler qu'elle est empirique : les seuils, les boucles de rétroaction, les corps, les écosystèmes opposent des limites mesurables. La nature n'est pas une personne, mais elle n'est pas une pâte molle.
+
+**Ce qui reste ouvert.** L'**Anthropocène** comme problème d'histoire et de nature : si l'homme est une force géologique, la distinction nature/culture devient un problème politique. La question de la **nature en médecine** : ce qui est naturel dans le corps, et ce qui est construit par la technique. Et la question de la **justice écologique** : qui supporte les coûts de la transformation, et qui en profite ?
+
+### 5.5 Temps et éternité
+
+**La question.** Le temps passe-t-il ? Le présent est-il, ou n'est-il qu'un instant insaisissable entre un passé qui n'est plus et un avenir qui n'est pas encore ? Et que signifie l'éternité : une durée sans fin, un présent immobile, ou une limite de la pensée ?
+
+**Les notions engagées.** Le temps, l'art, l'histoire, la religion, la conscience, le réel, l'imagination, le travail, la technique, la nature, la liberté, le bonheur, autrui, la justice, le langage, l'État, le désir. Le carrefour est le plus intime et le plus cosmologique : il touche à la mort, à la mémoire, à l'œuvre et à l'histoire.
+
+**Les positions.** La première est le **temps comme mesure** : Aristote le définit comme le nombre du mouvement selon l'avant et l'après. Le temps est relatif au changement ; il n'y a pas de temps sans mouvement. La physique en donne une version mathématisée, et McTaggart en tire un argument célèbre : la série A, celle qui distingue passé, présent et avenir, est contradictoire, donc le temps est irréel. Cette position a pour elle la précision. Elle a pour difficulté de rendre compte du temps vécu : la mesure ne dit pas pourquoi une heure peut durer une vie.
+
+La deuxième est le **temps comme vécu** : Augustin montre que le temps est une distension de l'âme — le passé est mémoire, le présent attention, l'avenir attente. Bergson distingue le temps homogène de la science et la durée hétérogène de la conscience. Husserl décrit la rétention et la protention qui constituent le présent vivant. Cette position a pour elle l'expérience. Elle a pour difficulté de fonder l'objectivité du temps : si tout est vécu, comment deux sujets peuvent-ils partager le même temps ?
+
+La troisième est le **temps comme histoire** : Hegel fait du temps le développement de l'esprit ; l'histoire a une direction, même si elle est conflictuelle. Cette position a pour elle l'intelligibilité des processus. Elle a pour difficulté la téléologie : elle risque de lire le passé comme la préparation du présent.
+
+La quatrième est l'**éternité comme limite** : l'éternité n'est pas un temps sans fin, mais un rapport au tout. Platon définit le temps comme l'image mobile de l'éternité ; Spinoza en fait la connaissance sous l'espèce de l'éternité, qui saisit les choses dans leur nécessité ; Kant donne à la raison l'idée d'une totalité inconditionnée, qui est régulatrice et non objet de connaissance. Cette position a pour elle de préserver la transcendance sans en faire un lieu. Elle a pour difficulté de penser le rapport entre le temps et ce qui l'excède.
+
+**Le transfert.** Le carrefour déplace la question : de « qu'est-ce que le temps ? » à « qu'est-ce qui fait qu'une durée est humaine ? ». Ce transfert conserve la pluralité des temps — physique, vécu, historique, narratif — et transforme la question de l'unité : il n'y a pas un temps, mais des régimes de temporalité.
+
+**Le résultat.** Le temps est pluriel. L'éternité n'est pas un temps sans fin ; elle est une limite, une idée ou une expérience. La durée d'une œuvre est un rapport entre une forme et des temps ; la durée d'une histoire est un travail de mémoire et de récit ; la durée d'une vie est une tension entre le projet et la finitude.
+
+**Objections et réponses.** La première objection est l'**incohérence du pluralisme** : si le temps est pluriel, comment ces temps peuvent-ils coexister ? La réponse consiste à distinguer les niveaux : le temps physique est la condition des processus ; le temps vécu est la manière dont un sujet les éprouve ; le temps historique est la manière dont une société les raconte. Les niveaux ne se contredisent pas ; ils se superposent.
+
+La deuxième objection est que l'**éternité** est un résidu théologique. La réponse consiste à la repenser : elle peut être une idée régulatrice, une expérience de la nécessité, ou une limite de la représentation. On n'a pas besoin d'un Dieu pour penser l'éternité comme limite.
+
+La troisième objection est que la **relation** est une métaphore : dire qu'une œuvre dure « dans » un rapport n'explique rien. La réponse consiste à analyser les termes du rapport : la forme, la réception, l'institution, la transmission. La durée n'est pas une chose, mais elle n'est pas une pure illusion.
+
+**Ce qui reste ouvert.** La **mort** : le temps vécu a une fin, et cette fin donne à la durée une valeur qu'aucune éternité ne remplace. L'**instant** : y a-t-il un présent pur, ou le présent est-il toujours déjà habité par le passé et l'avenir ? Et la **fin du temps** : les eschatologies religieuses et politiques promettent une sortie du temps ; que valent ces promesses ?
+
+### 5.6 La carte des carrefours
+
+Les cinq carrefours ne sont pas cinq blocs juxtaposés. Ils se répondent, et leurs recoupements sont aussi importants que leurs différences.
+
+| Carrefour | Question | Transfert | Résultat | Reste ouvert |
+|---|---|---|---|---|
+| Liberté / déterminisme | Une action causée est-elle imputable ? | De la volonté au contrôle | La liberté comme régime de détermination | Le sentiment de liberté ; la distribution de la responsabilité |
+| Vérité / fiction | Une fiction peut-elle être vraie ? | De l'adéquation à la tenue | La fiction comme régime de vérité | La politique des récits ; l'irreprésentable |
+| Individu / collectif | Qui agit quand on dit « nous » ? | De la priorité à la médiation | L'individu et le collectif comme institutions | La culpabilité collective ; les générations futures |
+| Nature / technique | La nature est-elle une norme ? | De l'objet à l'habitation | L'habitation comme norme relationnelle | L'Anthropocène ; la justice écologique |
+| Temps / éternité | Le temps passe-t-il ? | De la mesure à la durée | Le temps comme pluralité de régimes | La mort ; l'instant ; la fin du temps |
+
+Le premier carrefour et le troisième se recoupent sur la **responsabilité** : être libre, c'est pouvoir répondre ; mais répondre, c'est toujours répondre devant un collectif. Le deuxième et le cinquième se recoupent sur la **mémoire** : la fiction et l'histoire configurent le passé ; le temps vécu le retient. Le troisième et le quatrième se recoupent sur l'**institution** : les collectifs sont des institutions, et la technique est une institution matérielle. Le quatrième et le cinquième se recoupent sur la **transmission** : habiter le monde, c'est le transmettre à ceux qui viennent.
+
+Ces recoupements ne forment pas un système. Ils forment un cycle : la liberté s'exerce dans un monde (nature et technique), par des sujets constitués dans un collectif (individu et collectif), qui cherchent à dire ce qui est vrai (vérité et fiction), dans un temps qui les excède (temps et éternité). Chaque carrefour renvoie aux autres, sans qu'aucun ne les contienne tous. Les cas qui suivent ne sont pas des illustrations de ces thèses ; ils sont des épreuves. Chacun oblige à voir comment un carrefour fonctionne lorsqu'il est pris dans une œuvre ou un événement.
 
 ---
 
 ## 6. Exemples
 
-### 6.1 La caverne (Platon)
+Les cas qui suivent ne sont pas des illustrations décoratives. Chacun met en jeu au moins deux carrefours, et chacun oblige à modifier une thèse formulée dans un cours particulier. C'est le signe qu'un cas est philosophique : il ne confirme pas seulement ce que l'on savait, il déplace ce que l'on croyait savoir.
 
-La caverne est l'exemple matriciel. Les prisonniers voient des ombres et les prennent pour le réel. Le prisonnier délivré découvre les objets, puis le soleil, puis il redescend. L'allégorie permet de lire tous les carrefours à la fois.
+### 6.1 Le Vasa (1628)
 
-Le carrefour du **sujet** : l'éducation n'est pas un remplissage, c'est une conversion du regard. Le carrefour de la **connaissance** : les degrés de l'être correspondent à des degrés de savoir. Le carrefour de la **cité** : le philosophe doit revenir, et son retour est conflictuel. Le carrefour de l'**image** : l'ombre est une image, et l'image peut être un voile ou un chemin. Le carrefour du **réel** : ce qui résiste, c'est la lumière qui aveugle et qui oblige à changer de vie.
+**Contexte.** En 1628, la Suède est engagée dans la guerre de Trente Ans. Le roi Gustave II Adolphe commande un navire de guerre qui doit incarner la puissance du royaume : le *Vasa*. Le chantier est confié au maître charpentier Henrik Hybertsson ; des centaines d'artisans — charpentiers, calfats, forgerons, voiliers — travaillent pendant deux ans. Le navire est l'un des plus armés de son temps : soixante-quatre canons, deux ponts de batterie, une silhouette conçue pour impressionner.
 
-La caverne montre aussi la limite de toute synthèse. On ne sort pas de la caverne une fois pour toutes : le prisonnier doit redescendre, et ses yeux doivent s'habituer à l'obscurité. La philosophie n'est pas une évasion ; elle est un aller-retour. La carte des carrefours est une carte de la caverne et de ses issues, non un plan de l'extérieur.
+**La scène.** Le 10 août 1628, le *Vasa* quitte le port de Stockholm pour sa première sortie. Il n'a parcouru qu'un peu plus d'un kilomètre lorsqu'une rafale le couche sur le flanc. L'eau s'engouffre par les sabords ouverts ; le navire coule en quelques minutes. Une trentaine de personnes meurent. L'enquête qui suit ne désigne aucun coupable unique. Les experts relèvent plusieurs causes : le navire est trop haut sur l'eau, la cargaison de canons est trop lourde, le lest est insuffisant, les sabords sont restés ouverts. Aucune de ces causes ne suffit seule ; leur combinaison produit la catastrophe.
 
-### 6.2 Le canard-lapin (Jastrow)
+**Ce que le cas montre.** Le *Vasa* est un carrefour de nature, de technique, de travail et d'État. La **nature** n'est pas un décor : la flottabilité, la stabilité, la résistance du bois sont des contraintes réelles, que l'on peut calculer mais non négocier. La **technique** n'est pas un moyen neutre : le navire est un système de décisions hétérogènes — dimensions, armement, lest, gréement — dont aucune n'est indépendante des autres. Le **travail** n'est pas une activité solitaire : c'est une chaîne de métiers, de compétences et de responsabilités, où l'erreur de l'un peut être aggravée par la décision de l'autre. L'**État** n'est pas un spectateur : il commande, il finance, il impose des délais et des symboles, et il crée les conditions de l'échec.
 
-Le canard-lapin est un dessin qui peut être vu de deux manières : un canard tourné vers la gauche, ou un lapin tourné vers la droite. Rien ne change dans l'image ; seule change l'organisation du visible. Wittgenstein parle d'un changement d'aspect, d'un « voir-comme ».
+**Pourquoi il compte.** Le cas teste la thèse selon laquelle la technique serait un simple instrument. Si le *Vasa* était un instrument neutre, il suffirait d'incriminer un mauvais charpentier ou un roi imprudent. Or l'échec est systémique : il vient de l'articulation des décisions, non d'une faute isolée. Il teste aussi la thèse selon laquelle le travail humanise : les artisans sont compétents, fiers de leur métier, et pourtant le produit de leur travail tue. Le travail n'est donc ni bon ni mauvais en soi ; il dépend des conditions dans lesquelles il s'exerce. Enfin, le cas montre que le réel résiste : la mer ne négocie pas avec le prestige royal.
 
-L'exemple permet de penser le carrefour de la **connaissance** et du **sujet**. Il montre que la perception est structurée, qu'elle n'est pas un donné brut. Il montre aussi que l'interprétation n'est pas arbitraire : je ne peux pas voir n'importe quoi dans le dessin ; l'ambiguïté est bornée par l'image. Le canard-lapin est donc une leçon de synthèse : deux descriptions incompatibles peuvent être vraies du même objet, à condition de distinguer l'objet et l'aspect.
+### 6.2 *Shoah* (Claude Lanzmann, 1985)
 
-Il permet enfin de critiquer le relativisme. Si tout était interprétation, le canard-lapin ne serait pas un cas remarquable : il serait la règle. Or le cas est remarquable parce qu'il est limité : l'image résiste, et c'est cette résistance qui distingue une pluralité de descriptions d'une invention arbitraire.
+**Contexte.** *Shoah* est un film de neuf heures et demie, réalisé par Claude Lanzmann et sorti en 1985. Il ne contient aucune image d'archive. Lanzmann a filmé les lieux contemporains — les villages polonais, les forêts, les voies de chemin de fer — et a recueilli les témoignages de survivants, de témoins et, parfois en secret, de bourreaux. Le film ne raconte pas l'histoire de l'extermination ; il fait comparaître sa mémoire.
 
-### 6.3 Le dilemme du tramway
+**La scène.** Le film s'ouvre à Chełmno, avec Simon Srebnik, un survivant qui revient sur les lieux. Il chante une chanson que les nazis lui faisaient chanter enfant. Plus tard, Abraham Bomba, coiffeur à Treblinka, raconte comment il coupait les cheveux des femmes avant la chambre à gaz ; Lanzmann lui demande de continuer, et Bomba s'effondre. Ailleurs, Franz Suchomel, ancien officier SS, décrit le fonctionnement des chambres à gaz, filmé par une caméra cachée. Jan Karski raconte ce qu'il a vu et ce qu'il n'a pas pu transmettre.
 
-Un tramway fonce sur cinq personnes. Vous pouvez actionner un aiguillage pour le détourner sur une voie où se trouve une seule personne. Que faites-vous ? Le dilemme oppose une morale conséquentialiste, qui maximise le nombre de vies sauvées, et une morale déontologique, qui interdit de tuer même pour sauver davantage.
+**Ce que le cas montre.** *Shoah* est un carrefour de vérité, de fiction, de réel, d'histoire, d'art et d'autrui. La **vérité** n'est pas ici l'adéquation à un document : elle est portée par une voix, un lieu, une répétition. Le **réel** est ce qui résiste — non pas une chose que l'on montre, mais une absence qui ne se laisse pas combler. La **fiction** n'est pas l'ennemie de la vérité : le film est construit, monté, mis en scène, et pourtant il ne fabule pas ; la construction n'est pas la fiction. L'**histoire** est une mémoire critique : elle ne se contente pas de rappeler, elle fait entendre ce qui a été nié. L'**art** est une forme : la durée, le cadre, le silence sont des moyens de connaissance. **Autrui** est un visage : le témoin n'est pas un document, il est celui à qui l'on doit l'écoute.
 
-L'exemple permet de penser le carrefour de l'**action** et de la **cité**. Il montre que la liberté n'est pas seulement une question de choix individuel : elle est prise dans des institutions, des règles, des responsabilités. Il montre aussi que le calcul et le devoir ne s'excluent pas : une décision juste doit être à la fois efficace et respectueuse des personnes.
+**Pourquoi il compte.** Le film réfute deux idées reçues. La première est que seule la fiction pourrait dire la vérité de l'événement : *Shoah* montre que l'absence d'images peut être plus vraie que les images. La seconde est que l'art serait un ornement : ici, la forme est la condition de la vérité. Le film pose aussi la question de l'**irreprésentable** : ce n'est pas que l'extermination serait indicible, c'est que certaines images la trahissent en la rendant spectaculaire. La vérité de l'image n'est pas la ressemblance ; elle est la tenue.
 
-Le dilemme est une expérience de pensée : il ne dit pas ce qu'il faut faire dans la réalité, il teste nos concepts. Sa force est de rendre visible la structure du conflit ; sa limite est de simplifier le contexte. Une synthèse de l'action doit donc tenir compte de ce que le dilemme laisse de côté : l'incertitude, les affects, les relations, les institutions.
+### 6.3 *Severance* (Dan Erickson, 2022-)
 
-### 6.4 Les Demoiselles d'Avignon (Picasso)
+**Contexte.** La série *Severance* imagine une entreprise, Lumon Industries, qui propose à ses employés une procédure de « séparation » : une puce implantée dans le cerveau crée deux mémoires étanches. L'« outie » — la personne à l'extérieur — garde la mémoire de sa vie privée ; l'« innie » — la personne au travail — ne connaît que les couloirs de l'entreprise. Les deux ne communiquent pas. Mark Scout, le personnage principal, a accepté la procédure après un deuil ; Helly Riggs, une nouvelle employée, découvre qu'elle est un innie.
 
-Picasso peint cinq prostituées dans un intérieur. Les deux figures de gauche sont encore modelées dans un style ibérique ; la figure centrale est traitée en facettes ; les deux figures de droite ont des visages en masques, et l'une est vue de profil et de face simultanément. La perspective est brisée, plusieurs espaces coexistent sur la même surface.
+**La scène.** Helly veut partir. On lui répond qu'elle ne peut pas démissionner : sa demande doit être adressée à son outie, qui a signé le contrat. On lui montre une vidéo de son outie, qui déclare consentir à la procédure et affirme être une personne. Helly répond qu'elle n'a pas signé, qu'elle ne se souvient de rien, et qu'elle est enfermée. La question est posée : qui a consenti ? L'outie a signé, mais c'est l'innie qui subit les conséquences. Les deux sont la même personne physique, et deux sujets différents.
 
-L'exemple permet de penser le carrefour de l'**art** et de l'**histoire**. La toile détruit la mimésis traditionnelle, mais elle est saturée de références : l'art ibérique, les masques africains, Cézanne, Ingres. La rupture la plus radicale est aussi la plus héritée. C'est une leçon pour la synthèse : une nouveauté n'est pas une création ex nihilo ; elle est une reprise qui déplace.
+**Ce que le cas montre.** *Severance* est un carrefour de liberté, de déterminisme, d'individu, de collectif, de technique et de travail. La **liberté** est mise en question : l'outie est autonome, mais son autonomie s'exerce sur un autre sujet, l'innie, qui n'a pas consenti. Le **déterminisme** n'est pas seulement causal : il est institutionnel — la procédure, le contrat, l'entreprise produisent les conditions de l'obéissance. L'**individu** et le **collectif** sont brouillés : l'entreprise fabrique des sujets, et le sujet est divisé en deux. La **technique** n'est pas un outil : l'implant produit une forme de vie. Le **travail** est séparé de la vie, et cette séparation est présentée comme un progrès.
 
-L'exemple permet aussi de penser le carrefour du **sujet**. La multiplication des points de vue est une critique du sujet unique, immobile, dominant, qui organise la perspective de la Renaissance. L'œuvre ne représente pas un monde donné à un œil ; elle présente une pluralité d'apparitions. La synthèse est ici une pluralisation du regard.
+**Pourquoi il compte.** La série est une expérience de pensée en forme de fiction. Elle teste la thèse selon laquelle la liberté est l'autonomie : l'outie est autonome, mais l'innie ne l'est pas. Elle teste aussi la thèse selon laquelle le sujet est un carrefour : le même corps porte deux sujets, et l'unité n'est pas donnée. Elle oblige à distinguer le consentement juridique et le consentement réel, la personne et le contrat, la liberté formelle et la liberté effective. C'est exactement le type de problème que la synthèse produit : un cas qui ne figurait dans aucun cours particulier et qui oblige à repenser leurs relations.
 
-### 6.5 Le Chef-d'œuvre inconnu (Balzac)
+### 6.4 *Les Choses* (Georges Perec, 1965)
 
-Frenhofer travaille depuis dix ans à *La Belle Noiseuse*, le portrait de Catherine Lescault. Il veut peindre la vie même, non copier un modèle. Quand il dévoile la toile, Poussin et Porbus ne voient qu'une muraille de peinture, sans figure lisible, sauf un pied vivant dans un coin. Frenhofer comprend que son œuvre n'existe que pour lui, brûle ses toiles et meurt.
+**Contexte.** *Les Choses* paraît en 1965 et reçoit le prix Renaudot. Le sous-titre, « Une histoire des années soixante », indique le projet : peindre une génération, celle de la société de consommation naissante. Jérôme et Sylvie sont un jeune couple ; ils travaillent dans des emplois modestes et rêvent d'un appartement bourgeois, de meubles, de voyages, d'une vie enfin conforme à leurs désirs.
 
-L'exemple permet de penser le carrefour de l'**art** et du **réel**. L'image que l'artiste porte n'est pas l'œuvre qu'il produit. L'intention ne suffit pas à faire une œuvre ; il faut que l'image soit reçue, partagée, reconnue. Le récit montre aussi la crise de la mimésis : à force de vouloir exprimer la vie mieux que la copie, Frenhofer produit une abstraction illisible.
+**La scène.** Le récit procède par inventaires. Il énumère les objets, les pièces, les proximités, les couleurs ; il décrit l'appartement idéal comme un catalogue. Les deux personnages passent leur temps à imaginer ce qu'ils posséderont, à calculer ce qu'il faudrait pour l'acquérir, à comparer leur vie réelle à la vie rêvée. Quand ils possèdent enfin quelque chose, la possession ne comble pas le manque : elle déplace le désir vers un autre objet. Le roman se termine sur l'acceptation d'une vie plus étroite, comme si le couple renonçait à son rêve sans guérir de son désir.
 
-Le carrefour du **sujet** est également engagé : Frenhofer est un génie lucide, mais son imagination se referme sur elle-même. L'imaginaire privé, coupé du monde commun, tourne à la folie. La synthèse de l'œuvre et du réel ne consiste pas à choisir entre l'intention et la réception : elle consiste à tenir les deux, et à reconnaître que l'œuvre n'existe que dans cet écart.
+**Ce que le cas montre.** *Les Choses* est un carrefour de désir, de bonheur, de travail, d'individu et de collectif. Le **désir** n'est pas un besoin naturel : il est médiatisé par les objets, les images, les normes sociales. Le **bonheur** n'est pas la somme des plaisirs : il est une évaluation de la vie, et l'accumulation ne le garantit pas. Le **travail** n'est pas seulement une activité de production : il est une condition d'accès aux objets du désir, et il façonne le temps de la vie. L'**individu** et le **collectif** se nouent dans l'imaginaire social : le couple désire ce que son époque lui apprend à désirer.
 
-### 6.6 La Jetée (Marker)
+**Pourquoi il compte.** Le roman teste la thèse selon laquelle le désir est un manque : si le désir était un simple manque, la possession devrait le combler. Or la possession déplace le manque. Il teste aussi la thèse selon laquelle le désir est une puissance : le désir produit des images, des projets, des récits, mais il peut aussi produire une vie d'emprunt. La littérature fait ici ce que la philosophie ne peut pas faire seule : elle montre le temps du désir, sa durée, ses objets, ses illusions. C'est un cas de carrefour entre l'esthétique et l'éthique.
 
-*La Jetée* est un film presque entièrement composé de photographies fixes, avec un seul plan animé : celui où la femme ouvre les yeux. Après une guerre, des expérimentateurs envoient des prisonniers dans le passé et dans l'avenir. Un homme est choisi parce qu'il est hanté par une image d'enfance : une femme sur la jetée d'Orly, et un homme qui meurt. Il retrouve la femme, puis il demande à être renvoyé sur la jetée, où il est tué. L'homme qu'il avait vu mourir enfant, c'était lui-même.
+### 6.5 *La Montagne magique* (Thomas Mann, 1924)
 
-L'exemple permet de penser le carrefour du **temps** et de l'**imagination**. Le souvenir est une image ; l'image rend présent ce qui n'est plus. Mais l'image ne répare pas l'irréversible : le héros peut voyager dans le temps, il ne peut pas changer le passé. La fiction de mémoire est la seule vérité disponible sur le passé, et cette vérité est celle d'une intensité, non d'une exactitude.
+**Contexte.** Hans Castorp, un jeune ingénieur de Hambourg, rend visite à son cousin Joachim dans un sanatorium de Davos, le Berghof. Il devait rester trois semaines ; il reste sept ans. Le roman de Thomas Mann, publié en 1924, est à la fois une chronique de la vie de sanatorium, un essai sur le temps et une méditation sur l'Europe d'avant 1914. La cure impose un rythme : température, repos, promenades, repas, siestes.
 
-Le carrefour du **réel** est également engagé : l'image est à la fois présence et mort. Elle conserve les morts dans l'apparence de la vie, et elle les trahit en les figeant. La synthèse du temps et de l'image ne consiste pas à choisir entre la présence et l'absence : elle consiste à tenir leur tension, et à reconnaître que l'image est le lieu de cette tension.
+**La scène.** Un chapitre entier, l'« Excursus sur le sentiment du temps », interrompt le récit pour réfléchir à la manière dont le temps se dilate ou se contracte selon l'attention. Les premiers jours paraissent interminables ; les années passent ensuite de plus en plus vite, parce que l'habitude les rend invisibles. Dans la scène de la tempête de neige, Hans s'égare et a une vision : il voit un monde harmonieux, puis découvre l'horreur qui le sous-tend. À la fin, la guerre éclate ; le sanatorium est interrompu par l'histoire.
 
-### 6.7 Le Meilleur des mondes (Huxley)
+**Ce que le cas montre.** *La Montagne magique* est un carrefour de temps, d'éternité, d'histoire, de travail et de conscience. Le **temps** n'est pas une mesure uniforme : il est vécu, et sa vitesse dépend de l'attention, de l'attente, de l'habitude. L'**éternité** n'est pas un au-delà : elle est une expérience de suspension, que le sanatorium produit artificiellement. L'**histoire** est l'extérieur qui interrompt la durée close : la guerre met fin à l'éternité provisoire de la cure. Le **travail** est la vocation abandonnée : Hans devait devenir ingénieur, et il reste dans un lieu où le temps ne produit rien. La **conscience** est le lieu de cette expérience : le roman est un long monologue intérieur, traversé de dialogues.
 
-Huxley imagine une société où le bonheur est produit industriellement. Les embryons sont conditionnés selon cinq castes ; les enfants sont dressés par le conditionnement et l'hypnopédie ; les adultes disposent d'un divertissement standardisé et d'une drogue, le soma. La stabilité sociale exige la suppression de la liberté, de la vérité, de l'art et de la religion. John le Sauvage réclame le droit d'être malheureux ; Mustapha Menier lui répond qu'il est le bienvenu.
+**Pourquoi il compte.** Le roman teste la thèse selon laquelle le temps est une construction : le sanatorium construit un temps, et cette construction est une institution. Il montre aussi que l'éternité n'est pas le contraire du temps : elle peut être une modalité du temps vécu, une suspension qui révèle la fragilité du présent. Enfin, il rappelle que l'histoire ne se suspend pas : la guerre revient, et le temps clos de la cure est emporté. C'est un cas de carrefour entre l'intime et le politique.
 
-L'exemple permet de penser le carrefour de la **cité** et du **désir**. La société ne repose pas seulement sur la contrainte : elle repose sur un imaginaire qui rend la servitude désirable. Les individus aiment leur condition parce qu'ils ont été conditionnés à l'aimer ; ils ne se sentent pas prisonniers parce que le désir de liberté a été supprimé. C'est une figure de l'hétéronomie radicale : la société se cache à elle-même son auto-institution.
+### 6.6 Le bateau de Thésée
 
-Le carrefour de l'**action** est également engagé : le bonheur sans liberté est-il un bonheur ? John revendique le droit au malheur, c'est-à-dire le droit de se tromper, de risquer, de choisir. La synthèse de la cité et du désir ne consiste pas à choisir entre le bonheur et la liberté : elle consiste à se demander à quelles conditions ils peuvent coexister.
+**Contexte.** Plutarque, dans la *Vie de Thésée*, raconte que les Athéniens conservaient le navire de Thésée. Au fil des années, les planches usées étaient remplacées par des planches neuves. Le navire restait à sa place, chargé de la même fonction rituelle, mais aucun de ses matériaux d'origine ne subsistait. Les philosophes se demandèrent s'il était encore le même navire. Hobbes en propose une variante : si quelqu'un ramasse les vieilles planches et les réassemble, lequel des deux navires est le vrai ?
 
-### 6.8 Un jour sans fin (Ramis)
+**La scène.** L'expérience de pensée est simple, et sa solution dépend du critère que l'on choisit. Si l'identité est la **matière**, le navire remonté avec les vieilles planches est le vrai ; si l'identité est la **forme**, le navire entretenu est le vrai ; si l'identité est la **continuité historique**, le navire entretenu est le vrai, parce qu'il a une histoire continue ; si l'identité est la **fonction** ou l'**institution**, c'est le navire rituel qui est le vrai, parce qu'il occupe la place et remplit le rôle.
 
-Phil Connors, présentateur météo cynique, est envoyé à Punxsutawney pour le jour de la marmotte. Au réveil, il est de nouveau le 2 février, avec la même chanson à la radio. Le jour se répète indéfiniment. Phil passe par l'incrédulité, l'euphorie, le désespoir, puis l'apprentissage : il apprend le piano, la sculpture sur glace, il aide les habitants. Il séduit Rita en apprenant par cœur ses goûts, mais elle comprend qu'il est manipulé. Chaque jour, il voit un vieil homme mourir et tente de le sauver en vain.
+**Ce que le cas montre.** Le bateau de Thésée est un carrefour de temps, d'art, de technique et d'institution. Le **temps** ne conserve pas une substance : il transforme la matière et laisse subsister une forme. L'**art** et la **technique** sont les opérateurs de cette transformation : remplacer une planche, c'est conserver un objet en le modifiant. L'**institution** est ce qui fixe l'identité : le rituel, le musée, le nom, la mémoire collective. Le **réel** résiste : les planches pourrissent, et la conservation exige un travail.
 
-L'exemple permet de penser le carrefour de l'**action** et du **temps**. La boucle est une expérience de pensée : que ferais-tu si le même jour se répétait ? Elle permet d'explorer des possibles sans conséquence, de tester des conduites, d'apprendre par essai et erreur. Mais elle montre aussi la limite de cette imagination : la répétition ne donne pas le pouvoir de changer le monde ; le mendiant meurt chaque jour, quoi que fasse Phil.
+**Pourquoi il compte.** Le cas est un limite pour la thèse selon laquelle « durer, c'est changer de sens sans se dissoudre ». Le navire dure en changeant de matière, et il reste reconnaissable par sa forme, sa fonction et son histoire. Le cas montre aussi que l'identité n'est pas une propriété simple : elle est une relation entre plusieurs critères, et le choix du critère dépend de l'intérêt pratique. Il s'applique aux personnes, aux institutions et aux œuvres : une institution qui change toutes ses règles reste-t-elle la même ? Une œuvre restaurée est-elle encore l'œuvre ?
 
-La différence ne vient pas du jour, elle vient du sujet : le monde reste identique, mais Phil change. La synthèse de l'action et du temps ne consiste pas à choisir entre la liberté et la répétition : elle consiste à reconnaître que la liberté se conquiert dans la répétition, par la transformation de soi.
+### 6.7 *Antigone* (Sophocle, vers 442 av. J.-C.)
+
+**Contexte.** Dans la tragédie de Sophocle, Étéocle et Polynice, les deux fils d'Œdipe, se sont entretués devant Thèbes. Créon, le nouveau roi, ordonne que le corps de Polynice, considéré comme traître, reste sans sépulture ; quiconque l'ensevelira sera puni de mort. Antigone, leur sœur, décide de l'ensevelir selon les rites.
+
+**La scène.** Créon interroge Antigone : savait-elle l'édit ? Elle répond que oui. Elle oppose aux lois de la cité les « lois non écrites » des dieux, qui ne datent ni d'aujourd'hui ni d'hier. Elle prononce la phrase célèbre : elle n'est pas née pour partager la haine, mais pour partager l'amour. Créon la condamne à être enterrée vivante. Elle se pend ; Hémon, son fiancé et fils de Créon, se tue ; Eurydice, la femme de Créon, se tue à son tour. Créon reste seul, trop tard lucide.
+
+**Ce que le cas montre.** *Antigone* est le carrefour de tous les carrefours. La **liberté** et le **déterminisme** : Antigone agit sous une malédiction familiale, mais elle revendique son acte comme le sien. L'**individu** et le **collectif** : la famille et la cité s'affrontent, et aucune des deux ne peut absorber l'autre. Le **temps** et l'**éternité** : les rites funéraires inscrivent le mort dans une mémoire qui excède la vie. La **religion**, l'**État** et la **justice** : la piété familiale, la souveraineté et la loi divine se disputent la même scène.
+
+**Pourquoi il compte.** La tragédie ne montre pas le conflit du bien et du mal ; elle montre le conflit de deux biens. Créon n'est pas un tyran sadique : il défend l'ordre de la cité, menacé par la trahison. Antigone n'est pas une rebelle abstraite : elle défend les liens du sang et les devoirs envers les morts. Le cas teste la thèse kantienne selon laquelle le devoir est universel : quel devoir l'emporte, et au nom de quoi ? Il teste aussi la thèse hégélienne selon laquelle la tragédie est le conflit de deux droits : chacun a raison, et c'est pourquoi ils ont tort. La synthèse ne résout pas le conflit ; elle montre qu'il est structurel.
+
+### 6.8 *Un jour sans fin* (Harold Ramis, 1993)
+
+**Contexte.** Phil Connors, présentateur météo cynique, est envoyé à Punxsutawney pour couvrir la fête de la marmotte. Une tempête de neige l'oblige à rester en ville. Le lendemain matin, il se réveille à nouveau le même jour : la fête se répète, les mêmes dialogues, les mêmes visages. Il est le seul à s'en souvenir.
+
+**La scène.** Phil passe par plusieurs régimes. D'abord l'euphorie et la transgression : il vole, il séduit, il fait ce que l'occasion permet sans conséquence. Ensuite le désespoir : il multiplie les suicides, qui le ramènent chaque fois au même réveil. Enfin l'apprentissage : il apprend le piano, la sculpture sur glace, il aide les habitants, il connaît la ville par cœur. Le dernier jour, il se réveille auprès de Rita, et la boucle semble rompue.
+
+**Ce que le cas montre.** *Un jour sans fin* est un carrefour de temps, d'éternité, de liberté, de bonheur et d'autrui. Le **temps** est une répétition : le même jour revient, et pourtant il n'est jamais identique, parce que Phil change. L'**éternité** n'est pas un temps sans fin : c'est l'expérience d'un temps dont on ne peut sortir, et qui oblige à habiter le présent. La **liberté** n'est pas l'absence de déterminisme : la boucle est un déterminisme parfait, et pourtant Phil devient libre en transformant son rapport à la répétition. Le **bonheur** n'est pas la satisfaction immédiate : il est l'accomplissement d'une vie qui prend soin des autres. **Autrui** est la condition de la sortie : Phil ne sort de la boucle qu'en cessant de traiter les autres comme des moyens.
+
+**Pourquoi il compte.** Le film est une expérience de pensée sur la liberté et le temps. Il montre que la liberté n'est pas la capacité de faire n'importe quoi — Phil peut tout faire, et il est misérable —, mais la capacité de donner une forme à sa vie dans des conditions qu'il ne choisit pas. Il montre aussi que l'éternité n'est pas le contraire du temps : elle peut être une manière de vivre le temps, une répétition qui enseigne la patience. C'est un cas de carrefour entre l'éthique, l'esthétique et la métaphysique du temps.
+
+Ces huit cas ont déplacé les thèses et montré les carrefours à l'œuvre. Il reste à dresser la carte d'ensemble.
 
 ---
 
 ## 7. Synthèse
 
-### 7.1 Les six tensions
+### 7.1 La carte des vingt-deux notions
 
-| Tension | Notions concernées | Question | Risque si un terme l'emporte |
-|---|---|---|---|
-| Transparence / opacité | Conscience, inconscient, langage, autrui, réel | Que puis-je savoir de moi et de l'autre ? | Dogmatisme ou dissolution |
-| Vérité / fiction | Vérité, science, art, imagination, réel | Qu'est-ce qu'une image vraie ? | Scientisme ou relativisme |
-| Liberté / nécessité | Liberté, devoir, bonheur, histoire, technique | Suis-je l'auteur de ma vie ? | Fatalisme ou volontarisme |
-| Individu / collectif | Désir, autrui, État, justice, religion | Que dois-je à la communauté ? | Individualisme ou totalitarisme |
-| Nature / artifice | Nature, technique, travail, art | Comment habiter le monde ? | Naturalisme ou constructivisme |
-| Présence / absence | Temps, art, imagination, mémoire | Comment durer sans se figer ? | Éternalisme ou présentisme |
+Le tableau suivant ne résume pas les cours ; il indique, pour chaque notion, l'ambiguïté qui la structure, le résultat retenu, le carrefour où elle est le plus décisive et les relations qui la tirent vers les autres. Il se lit comme une carte : chaque ligne est un nœud, chaque colonne une direction.
 
-Ces six tensions ne sont pas six problèmes séparés. Elles se recoupent : la tension entre transparence et opacité traverse la vérité (puis-je connaître l'autre ?), la politique (le secret, la transparence démocratique) et l'art (l'œuvre révèle-t-elle ou cache-t-elle ?). La tension entre vérité et fiction traverse la science (les modèles), l'art (la mimésis), la politique (la propagande) et le réel (le simulacre). La carte est donc faite de lignes qui se croisent, non de cases juxtaposées.
+| Notion | Ambiguïté structurante | Résultat retenu | Carrefour principal | Relations décisives |
+|---|---|---|---|---|
+| **Conscience** | Sentience, intentionnalité, réflexivité, normativité | Le sujet est un carrefour, non une substance | Liberté / déterminisme ; individu / collectif | Inconscient, Langage, Autrui |
+| **Inconscient** | Descriptif, topique, dynamique | Le conflit et le sens, non le simple degré | Liberté / déterminisme | Conscience, Désir, Langage |
+| **Langage** | Langue, parole, capacité | Condition de la pensée propositionnelle et de l'énonciation | Vérité / fiction ; individu / collectif | Conscience, Autrui, Vérité |
+| **Vérité** | Correspondance, cohérence, consensus, efficacité | Norme, non chose ; pluralisme local des critères | Vérité / fiction | Science, Raison, Réel |
+| **Science** | Savoir, méthode, institution | Faisceau de traits, non essence | Vérité / fiction ; nature / technique | Vérité, Raison, Technique |
+| **Raison** | Faculté des principes, calcul, rationalité instrumentale | Une exigence, plusieurs usages | Vérité / fiction ; individu / collectif | Vérité, Science, État |
+| **Liberté** | Négative, positive, autonomie, puissance, émancipation | Régime de détermination, non absence de détermination | Liberté / déterminisme | Devoir, Bonheur, Inconscient |
+| **Devoir** | Obligation morale, contrainte sociale, tâche | Exigence reconnue, non contrainte pure | Individu / collectif | Liberté, Justice, Autrui |
+| **Bonheur** | Plaisir, satisfaction, épanouissement | Évaluation de la vie, non somme de plaisirs | Temps / éternité ; individu / collectif | Désir, Liberté, Travail |
+| **État** | Puissance, institution, personne juridique | Monopole de la violence légitime, ambivalent | Individu / collectif | Justice, Religion, Liberté |
+| **Justice** | Vertu, institution, norme | Norme qui excède le pouvoir et espace public | Individu / collectif | État, Devoir, Autrui |
+| **Religion** | Croyance, pratique, institution | Ambivalente : fonde et conteste | Temps / éternité ; individu / collectif | État, Justice, Vérité |
+| **Nature** | Donné, norme, origine | Opérateur de partage, non norme | Nature / technique | Technique, Travail, Réel |
+| **Technique** | Outil, système, disposition | Mode d'existence, non moyen neutre | Nature / technique | Nature, Travail, Science |
+| **Travail** | Activité, emploi, œuvre | Humanise et aliène selon les conditions | Nature / technique ; individu / collectif | Technique, Nature, Bonheur |
+| **Art** | Imitation, création, institution | Forme durable, ouverte à des temps | Temps / éternité ; vérité / fiction | Temps, Imagination, Réel |
+| **Temps** | Mesure, vécu, historique, narratif | Pluralité de régimes ; durée comme relation | Temps / éternité | Art, Histoire, Conscience |
+| **Histoire** | Événements, connaissance, récit, discipline | Travail critique, non sens donné | Temps / éternité ; vérité / fiction | Temps, Mémoire, Justice |
+| **Désir** | Manque, puissance, médiation | Tension relationnelle, ni manque ni puissance pure | Individu / collectif ; liberté / déterminisme | Bonheur, Autrui, Conscience |
+| **Autrui** | Alter ego, rival, visage, construction | Relation médiatisée, non objet | Individu / collectif ; vérité / fiction | Conscience, Justice, Langage |
+| **Réel** | Actuel, objectif, vrai, substantiel | Limite qui résiste, non substance | Vérité / fiction ; nature / technique | Vérité, Art, Technique |
+| **Imagination** | Copie, création, médiation | Fonction de l'absent ; critère de la tenue | Vérité / fiction ; temps / éternité | Art, Réel, Désir |
 
-### 7.2 Cinq résultats
+La lecture du tableau fait apparaître trois choses. D'abord, aucune notion n'est isolée : chaque ligne renvoie à au moins deux autres notions, et souvent à quatre ou cinq. Ensuite, les carrefours ne sont pas répartis également : certaines notions — la liberté, la vérité, l'individu, la nature, le temps — sont des passages obligés, parce qu'elles portent les questions les plus générales. Enfin, les relations ne sont pas symétriques : la conscience renvoie à l'inconscient et au langage, mais l'inconscient renvoie surtout au désir et à la liberté ; la vérité renvoie au réel, mais le réel renvoie aussi à l'art et à la technique.
 
-**Premier résultat.** La série a transformé des alternatives en questions de conditions. Chaque cours de notions est parti d'un « ou bien… ou bien… » et a fini par un « à quelles conditions… ». Ce geste n'est pas une fuite : c'est le travail de la philosophie, qui consiste à rendre pensable ce qui semblait devoir être choisi.
+### 7.2 Ce qu'il faut retenir
 
-**Deuxième résultat.** Les conditions sont partagées. La vérité a besoin d'institutions ; la liberté a besoin d'institutions ; la justice a besoin de vérité ; le réel a besoin d'un monde commun ; l'œuvre a besoin de temps et de transmission. Les notions ne sont pas séparées : leurs conditions se recoupent, et c'est à ces recoupements que se nouent les carrefours.
+**Première thèse.** Aucune notion n'est première. Chaque candidat à la fondation — la conscience, le langage, la raison, le désir, le pouvoir — présuppose une autre notion. L'unité de la philosophie n'est pas une pyramide ; elle est une topologie.
 
-**Troisième résultat.** La synthèse n'est ni un système ni une somme. Le système absorbe les différences ; la somme les juxtapose. La synthèse est une cartographie : elle conserve les différences, elle montre les relations, elle expose ses choix.
+**Deuxième thèse.** Une notion est un nœud de problèmes, non une essence. Elle se définit par ses ambiguïtés, ses distinctions, ses problèmes typiques et ses relations. La définir, c'est cartographier ses usages, non fixer une substance.
 
-**Quatrième résultat.** Le critère d'une bonne synthèse est la **tenue**. Une synthèse tient lorsqu'elle maintient ensemble des exigences opposées sans les confondre, lorsqu'elle ne supprime ni le réel, ni la critique, ni l'autre. La tenue n'est pas un compromis : c'est une articulation.
+**Troisième thèse.** Un carrefour est un transfert réglé, non une analogie. Il exige la réciprocité, le transfert, la productivité et la résistance à la réduction. Un bon carrefour oblige à modifier au moins une thèse de chacun des cours qu'il relie.
 
-**Cinquième résultat.** La synthèse est une décision. Elle engage une conception de ce qui compte. Elle n'est pas neutre, et elle ne doit pas prétendre l'être. Sa valeur se mesure à sa capacité de justifier ses choix, de reconnaître ses angles morts, et de laisser une place à ce qui la conteste.
+**Quatrième thèse.** Cinq opérateurs — présupposition, opposition, transfert, analogie, réduction — et cinq erreurs — circularité, fausse symétrie, métaphore, fausse homologie, réductionnisme. La typologie est un instrument de diagnostic, non un tableau définitif.
+
+**Cinquième thèse.** La synthèse produit des problèmes nouveaux. Le sujet collectif, la vérité de la fiction, la démocratie technique, la justice intergénérationnelle, la réalité de l'institution : ces questions ne figuraient dans aucun cours particulier, et elles obligent à déplacer les définitions.
+
+**Sixième thèse.** L'unité qui reste est pratique. La philosophie est une compétence : savoir s'orienter, justifier les transferts, exposer les thèses à la critique. Cette compétence est normative ; elle n'est pas une rhétorique.
+
+Les cinq carrefours peuvent se résumer en cinq phrases.
+
+La **liberté** n'est pas l'absence de détermination, mais un régime de détermination : elle se mesure à la capacité de déterminer son action selon des raisons reconnues, dans des conditions qui ne sont pas choisies.
+
+La **vérité de la fiction** n'est pas l'adéquation au fait, mais la tenue : une fiction tient lorsqu'elle est cohérente, féconde, résistante et qu'elle maintient ensemble la présence et l'absence.
+
+L'**individu et le collectif** ne sont ni deux substances ni deux niveaux d'une même substance : ils sont des institutions, c'est-à-dire des ensembles de relations et de règles qui constituent des sujets et des agents.
+
+La **nature** n'est pas une norme, et la **technique** n'est pas un destin : la norme est l'habitation, c'est-à-dire la transformation qui reconnaît ce qui résiste et qui soumet les fins à la délibération.
+
+Le **temps** est pluriel, et l'**éternité** n'est pas un temps sans fin : elle est une limite, une idée ou une expérience, qui donne à la durée humaine sa profondeur sans l'abolir.
 
 ### 7.3 Le problème central, reformulé
 
-La question initiale était : comment assembler des notions traitées séparément ? Après le parcours, elle peut être reformulée ainsi : **à quelles conditions une pensée peut-elle tenir ensemble des exigences opposées sans les confondre ?**
+La question initiale était : les vingt-deux notions forment-elles un système, ou seulement une constellation de problèmes ? Après le parcours, elle peut être reformulée ainsi : **à quelles conditions peut-on passer d'un problème à un autre sans confondre les plans ?**
 
-La réponse n'est ni le système ni la dispersion. Une pensée tient lorsqu'elle distingue les plans, lorsqu'elle nomme les conditions, lorsqu'elle expose ses choix et lorsqu'elle reste ouverte à la critique. Elle ne supprime pas les tensions : elle les habite. La philosophie n'est pas un système de réponses ; c'est une cartographie de tensions, et la sagesse consiste à y tenir.
+La réponse n'est ni le système ni la dispersion. On peut passer d'un problème à un autre lorsque le transfert est réglé : lorsqu'on dit ce qui est conservé, ce qui est transformé, et ce qui est perdu. On ne peut pas passer n'importe comment : toutes les analogies ne sont pas des carrefours, toutes les réductions ne sont pas des explications, tous les transferts ne sont pas légitimes.
 
-### 7.4 La carte des conditions
+L'unité de la philosophie est donc une unité de circulation. Elle ne se possède pas comme un système ; elle s'exerce comme une compétence. Le dernier mot n'est pas une doctrine, mais une carte : un ensemble de chemins, d'impasses et de passages obligés, que l'on peut parcourir sans croire que la carte soit le territoire.
 
-| Carrefour | Conditions communes |
-|---|---|
-| Sujet | Un corps, un langage, des autres, des institutions de reconnaissance |
-| Connaissance | Des procédures, de la publicité des raisons, de la critique, des institutions de vérité |
-| Action | L'imputabilité, l'éducation, des institutions, la fortune |
-| Cité | Une norme qui excède le pouvoir, un espace public de contestation |
-| Monde | La maîtrise des moyens, la propriété des fins, la reconnaissance du résistant |
-| Œuvre | Une forme, un temps propre, une transmission, une réception |
-
-Cette table n'est pas un système. Elle est un résumé de la carte : elle indique, pour chaque carrefour, les conditions qui reviennent. On voit que les conditions se ressemblent : la reconnaissance, l'institution, la critique, la transmission. C'est peut-être le résultat le plus important de la série : les notions changent, mais les conditions de leur exercice se répètent.
+La formule qui résume le parcours est la suivante : **la philosophie n'est pas un édifice dont les notions seraient les pierres ; elle est un réseau dont les problèmes sont les nœuds, et dont les carrefours sont les chemins.** Cette formule n'est pas une définition de la philosophie ; elle est la forme que prend son unité lorsqu'on renonce à la fonder sur un principe unique.
 
 ---
 
 ## 8. Questions d'oral
 
-1. Qu'est-ce qu'un carrefour ? En quoi diffère-t-il d'une comparaison entre notions ?
-2. Pourquoi la synthèse n'est-elle ni un système ni une somme ? Analysez les deux risques.
-3. La conscience peut-elle être transparente à elle-même ? Croisez Descartes, Freud et Wittgenstein.
-4. La vérité est-elle une ou plurielle ? Analysez la correspondance, la cohérence et le pragmatisme.
-5. La science peut-elle se passer de l'imagination ? Croisez Bachelard, Vaihinger et l'exemple de Mendeleïev.
-6. Liberté et déterminisme sont-ils compatibles ? Croisez Spinoza, Kant et Sartre.
-7. Le devoir peut-il rendre heureux ? Croisez Kant, Aristote et Mill.
-8. Qu'est-ce qui rend un pouvoir légitime ? Croisez Hobbes, Rousseau, Rawls et Castoriadis.
-9. La religion fonde-t-elle ou menace-t-elle l'État ? Croisez Augustin, Hobbes et Tocqueville.
-10. La technique est-elle une seconde nature ? Croisez Aristote, Marx, Heidegger et Ellul.
-11. L'œuvre d'art dure-t-elle par sa forme ou par son temps ? Croisez Kant, Hegel et Benjamin.
-12. L'histoire peut-elle être objective ? Croisez Ranke, Weber, Ricœur et White.
-13. Le réel résiste-t-il à l'imagination ? Croisez le critère de résistance et la fonction de l'absent.
-14. Autrui est-il un autre moi ou un irréductible ? Croisez Descartes, Hegel et Levinas.
-15. Le désir est-il manque ou puissance ? Croisez Platon, Spinoza, Hegel et Lacan.
+Ces questions ne demandent pas un plan ; elles demandent une réponse argumentée, avec des distinctions et des exemples. Elles testent la compréhension des thèses, la maîtrise des objections et la capacité à circuler entre les carrefours.
+
+1. Pourquoi la carte du Tendre est-elle une meilleure image de la synthèse qu'un arbre ou une pyramide ? Que perd-on, et que gagne-t-on, en passant de la hiérarchie au réseau ?
+
+2. Qu'est-ce qui distingue une notion d'un concept ? Pourquoi cette distinction est-elle décisive pour comprendre ce que le programme appelle « liberté » ou « nature » ?
+
+3. Un carrefour est-il une simple intersection ? Donnez un exemple de faux carrefour et expliquez précisément l'erreur commise.
+
+4. Pourquoi la distinction entre fondation et condition est-elle décisive pour la thèse selon laquelle aucune notion n'est première ?
+
+5. Le compatibilisme change-t-il le sujet du problème de la liberté, ou le résout-il ? Distinguez la question métaphysique et la question de l'imputation.
+
+6. En quel sens une fiction peut-elle être vraie ? Quels critères permettent de distinguer une fiction vraie d'une fiction idéologique ?
+
+7. L'individu est-il antérieur au collectif ? Distinguez les niveaux ontologique, explicatif et normatif, et montrez pourquoi la réponse peut différer selon le niveau.
+
+8. La nature peut-elle fonder une norme ? Pourquoi la réponse de l'habitation n'est-elle ni naturaliste ni constructiviste ?
+
+9. Le temps est-il un ou pluriel ? Comment articuler le temps physique, le temps vécu et le temps historique sans les confondre ?
+
+10. Qu'est-ce qu'un transfert réglé ? Donnez un exemple de transfert illégitime et expliquez ce qui est perdu dans le passage.
+
+11. Pourquoi la synthèse produit-elle des problèmes nouveaux ? Donnez un exemple qui ne figure dans aucun cours particulier, et montrez en quoi il déplace les définitions.
+
+12. Si l'unité de la philosophie est pratique, en quoi consiste cette pratique, et comment se distingue-t-elle de la rhétorique ?
 
 ---
 
-## 9. Transition — la sortie
+## 9. Clôture — ce qui reste ouvert
 
-Ce cours n'a pas de successeur. La série s'achève ici. Il n'y a pas de cours suivant à annoncer, et c'est pourquoi cette section ne s'appelle pas « transition » au sens ordinaire : elle est une sortie.
+Ce cours a établi une méthode et une carte. La méthode : aucune notion n'est première, les notions sont des nœuds de problèmes, les carrefours sont des transferts réglés. La carte : cinq carrefours qui traversent les vingt-deux notions et se répondent sans former un système.
 
-Ce qui s'achève, c'est un parcours. Dix-sept notions, cinq transversales, six carrefours, une carte. Ce qui ne s'achève pas, c'est le travail. Une carte n'est pas un terme : elle est un instrument. Elle vaut par les parcours qu'elle rend possibles, et par les questions qu'elle laisse ouvertes.
+Il a aussi laissé des questions ouvertes, et il faut les nommer pour ne pas donner à la synthèse l'apparence d'une clôture.
 
-La sortie consiste à choisir un carrefour et à le travailler pour lui-même. Prenez la tension qui vous paraît la plus urgente — la vérité et la fiction, la liberté et la nécessité, l'individu et le collectif, la nature et l'artifice — et demandez-vous à quelles conditions elle peut être tenue. Cherchez les auteurs qui l'ont pensée, les exemples qui la déplacent, les institutions qui la rendent possible. Ne cherchez pas à la résoudre trop vite : la résolution n'est souvent qu'une manière de ne pas voir la tension.
+La première est celle du **sixième carrefour**. Les cinq carrefours retenus ne sont pas les seuls possibles. Le corps, le mal, l'animal, la mort, la technique du vivant pourraient constituer des carrefours aussi décisifs. Le choix de cinq carrefours est une décision de méthode, non une découverte de la structure ultime de la philosophie.
 
-La philosophie n'est pas un système de réponses. C'est une cartographie de tensions, et la sagesse consiste à y tenir. Tenir, ce n'est pas s'immobiliser : c'est maintenir ouvert l'espace entre des exigences qui ne se laissent pas confondre. Cet espace est celui de la pensée. Il est aussi celui de la liberté.
+La deuxième est celle de l'**histoire**. Les notions ont une histoire, et cette histoire n'est pas seulement un contexte : elle transforme les problèmes. La synthèse a traité les notions comme des nœuds, mais elle n'a pas écrit l'histoire de ces nœuds. Une histoire des carrefours reste à faire.
+
+La troisième est celle des **institutions de la philosophie**. Si l'unité est pratique, elle dépend de conditions matérielles : l'éducation, le temps de lire, l'espace public, la liberté de contester. Une philosophie qui ne pense pas ses propres conditions de possibilité risque de confondre sa compétence avec un privilège.
+
+La quatrième est celle du **rapport entre la philosophie et les autres savoirs**. La synthèse a relié des notions philosophiques ; elle n'a pas dit comment elles se relient aux sciences, aux arts, aux droits, aux religions. Les carrefours sont des passages internes ; ils ne remplacent pas les passages externes.
+
+Ce qui reste ouvert n'est pas un défaut. C'est la condition de la philosophie : elle n'a pas de fin, parce qu'elle n'a pas de système achevé. La carte est provisoire, et c'est pourquoi elle est utile : elle indique où l'on est, et par où l'on peut passer. Le lecteur qui referme ce cours n'a pas terminé la philosophie ; il a appris à s'y orienter.
 
 ---
 
 ## Annexe A — Lexique
 
-**Antinomie.** Contradiction que la raison produit lorsqu'elle dépasse les limites de l'expérience ; les deux thèses peuvent être également démontrables (Kant).
+**Analogie.** Ressemblance de relations entre deux domaines. Elle est heuristique, non démonstrative ; confondue avec une identité de nature, elle devient une fausse homologie.
 
-**Aufhebung.** Mouvement dialectique qui supprime, conserve et élève un moment dans un moment supérieur (Hegel) ; traduit parfois par « sublation » ou « dépassement ».
+**Carrefour.** Relation d'exigence réciproque et de transfert entre au moins deux notions, telle qu'une thèse sur l'une modifie le sens d'une thèse sur l'autre. Trois propriétés : réciprocité, transfert, productivité.
 
-**Carrefour.** Point où plusieurs notions deviennent inséparables parce qu'elles répondent à la même question de manières différentes.
+**Compatibilisme.** Thèse selon laquelle la liberté et le déterminisme ne s'excluent pas : la liberté est définie comme l'absence de contrainte et la capacité d'agir selon ses désirs, non comme l'absence de causes.
 
-**Cartographie.** Représentation de relations par une carte ; elle sélectionne, oriente et expose ses choix, sans prétendre copier le territoire.
+**Concept.** Opérateur déterminé à l'intérieur d'une théorie, avec une définition et une fonction. À distinguer de la notion, qui est un site de problèmes.
 
-**Condition.** Ce qui rend possible, limite ou articule un phénomène ; la pensée des conditions transforme l'alternative en enquête.
+**Condition.** Ce sans quoi quelque chose est possible, sans que tout en dérive. À distinguer de la fondation, principe dont tout dériverait.
 
-**Critique.** Examen des conditions de possibilité et des limites d'une prétention ; elle n'est pas la condamnation, mais la mise à l'épreuve.
+**Durée.** Temps vécu, hétérogène, irréductible à la mesure ; chez Bergson, la forme même de la conscience.
 
-**Décision.** Choix orienté qui engage une conception du monde ; dans la synthèse, elle doit être justifiée et contestable.
+**Encyclopédie.** Ensemble ouvert de connaissances reliées par des renvois, sans hiérarchie déductive. Modèle de l'unité éditoriale.
 
-**Dialectique.** Mouvement de la pensée par lequel une position se nie et se reprend dans une position supérieure ; chez Adorno, elle devient négative, c'est-à-dire ouverte au non-identique.
+**Fondation.** Principe premier dont tout dériverait. Sa recherche est légitime, mais les candidats connus échouent.
 
-**Habitation.** Manière d'être dans un milieu construit par la technique et le travail, sans réduire ce milieu à une ressource.
+**Imputation.** Attribution d'une action à un agent, en vue de la responsabilité. Elle suppose des critères publics, non un simple sentiment de liberté.
 
-**Idéologie.** Ensemble d'images et de croyances qui présentent comme naturelles ou nécessaires des significations sociales instituées.
+**Institution.** Règle stable, incarnée dans des pratiques, qui produit des sujets, des attentes et des actions conjointes.
 
-**Notion.** Nœud de problèmes, de distinctions et de réponses qui se tiennent ensemble et se contestent.
+**Médiation.** Ce qui rend possible une relation sans l'abolir : le langage, le droit, l'écran, l'institution. La médiation n'est pas une négation de la relation.
 
-**Problème.** Tension entre des exigences qui ne peuvent pas être satisfaites en même temps sans une distinction.
+**Notion.** Site de problèmes historiquement constitué, défini par ses ambiguïtés, ses distinctions, ses problèmes typiques et ses relations. À distinguer du concept.
 
-**Reconnaissance.** Relation par laquelle un sujet est reconnu comme sujet par un autre et par des institutions ; elle est à la fois une expérience et un droit.
+**Opposition.** Relation de définition réciproque par contraste. Elle n'implique pas la symétrie des termes.
 
-**Système.** Totalité ordonnée par un principe ; elle a une exigence de cohérence et une tentation de clôture.
+**Présupposition.** Relation de dépendance logique ou pratique : A présuppose B si A ne peut être défini ou pratiqué sans B.
 
-**Tenue.** Capacité d'une pensée ou d'une image à maintenir ensemble des exigences opposées sans les confondre, sans supprimer le réel, la critique ou l'autre.
+**Problème.** Structure de question dont les termes supportent au moins deux déterminations argumentables. À distinguer de la question simple.
 
-**Traduction.** Passage d'un vocabulaire à un autre ; elle produit de l'intelligibilité au prix d'une perte et révèle l'untraduisible.
+**Réduction.** Explication d'un niveau par un autre. Légitime comme thèse explicative, elle devient réductionnisme lorsqu'elle nie l'autonomie du niveau réduit.
 
-**Utopie.** Image d'une société parfaite, qui sert de critère ou de fuite ; à distinguer de l'idéal, qui peut être un critère opératoire.
+**Régime de vérité.** Ensemble des critères et des procédures qui rendent une prétention valide dans un domaine déterminé. Les régimes ne sont pas équivalents : la vérité factuelle reste la base.
+
+**Réseau.** Ensemble de nœuds et d'arêtes, sans centre ni clôture. Modèle de la synthèse, à condition que les arêtes soient justifiées.
+
+**Système.** Totalité hiérarchisée et close, dont les parties sont déduites d'un principe. Sa force est la nécessité ; son risque, le dogmatisme.
+
+**Tenue.** Critère de l'image qui maintient ensemble la présence et l'absence : elle donne à voir l'absent sans prétendre l'avoir ramené, et ouvre un espace sans le combler.
+
+**Transfert.** Déplacement réglé d'un problème d'un registre à un autre, avec spécification de ce qui est conservé et de ce qui est transformé.
 
 ---
 
 ## Annexe B — Repères chronologiques
 
-| Date | Événement | Portée pour la synthèse |
+### Moments décisifs
+
+| Date | Repère | Ce qui change |
 |---|---|---|
-| v. 380 av. J.-C. | Platon, *République* VI-VII | La caverne ; le regard synoptique ; le retour |
-| v. 350 av. J.-C. | Aristote, *Métaphysique* | La science de l'être ; l'analogie *pros hen* ; la division des sciences |
-| 1781 ; 1787 | Kant, *Critique de la raison pure* | L'architectonique ; les antinomies ; la critique des systèmes |
-| 1807 | Hegel, *Phénoménologie de l'esprit* | La dialectique ; le tout comme vérité |
-| 1812-1816 | Hegel, *Science de la logique* | Le déploiement du concept |
-| 1843 | Kierkegaard, *Ou bien… ou bien* | L'existence contre le système |
-| 1846 | Kierkegaard, *Post-scriptum* | La vérité comme subjectivité |
-| 1873 | Nietzsche, *Vérité et mensonge* | La vérité comme métaphore usée |
-| 1888-1889 | Nietzsche, *Crépuscule des idoles* | La critique de la volonté de système |
-| 1927 | Heidegger, *Être et temps* | La destruction de l'histoire de l'ontologie |
-| 1947 | Adorno et Horkheimer, *Dialectique de la raison* | La critique de la rationalité instrumentale |
-| 1953 | Wittgenstein, *Recherches philosophiques* | La dissolution des problèmes ; les jeux de langage |
-| 1966 | Adorno, *Dialectique négative* | Le non-identique contre la totalité |
-| 1968 | Deleuze, *Différence et répétition* | La répétition comme production de différence |
-| 1969 | Ricœur, *Le Conflit des interprétations* | La pluralité des herméneutiques |
-| 1975 | Castoriadis, *L'Institution imaginaire de la société* | L'imaginaire instituant ; l'autonomie |
-| 1980 | Deleuze et Guattari, *Mille plateaux* | Le rhizome contre l'arbre |
-| 1983-1985 | Ricœur, *Temps et récit* | La synthèse narrative du temps |
+| IV<sup>e</sup> siècle av. J.-C. | Aristote, *Métaphysique* | L'unité par analogie : l'être se dit en plusieurs sens, orientés vers la substance |
+| 1637 | Descartes, *Discours de la méthode* | Le projet de reconstruire le savoir sur un fondement certain |
+| 1644-1647 | Descartes, *Principes de la philosophie* | L'image de l'arbre : métaphysique, physique, médecine, mécanique, morale |
+| 1751-1772 | Diderot et d'Alembert, *Encyclopédie* | L'unité éditoriale : entrées, renvois, savoir public |
+| 1781-1787 | Kant, *Critique de la raison pure* | L'architectonique et les trois questions : savoir, devoir, espérer |
+| 1788-1790 | Kant, *Critique de la raison pratique*, *Critique de la faculté de juger* | La distinction des registres : théorique, pratique, esthétique |
+| 1807-1817 | Hegel, *Phénoménologie de l'esprit*, *Encyclopédie* | Le cercle systématique : relations internes, totalité close |
+| 1882-1888 | Nietzsche, *Le Gai Savoir*, *Crépuscule des idoles* | La critique du système : aphorisme, perspectivisme |
+| 1921-1953 | Wittgenstein, *Tractatus*, *Investigations philosophiques* | La philosophie comme thérapie ; l'album contre le système |
+| 1991 | Deleuze et Guattari, *Qu'est-ce que la philosophie ?* | La philosophie comme création de concepts |
+
+### Cas et œuvres cités
+
+| Date | Œuvre ou cas | Carrefour principal |
+|---|---|---|
+| Vers 442 av. J.-C. | Sophocle, *Antigone* | Liberté, individu/collectif, religion, justice |
+| II<sup>e</sup> siècle apr. J.-C. | Plutarque, *Vie de Thésée* (le bateau de Thésée) | Temps, art, technique, institution |
+| 1628 | Le *Vasa* | Nature, technique, travail, État |
+| 1924 | Thomas Mann, *La Montagne magique* | Temps, éternité, histoire, travail |
+| 1965 | Georges Perec, *Les Choses* | Désir, bonheur, travail, imaginaire social |
+| 1985 | Claude Lanzmann, *Shoah* | Vérité, fiction, réel, histoire, autrui |
+| 1993 | Harold Ramis, *Un jour sans fin* | Temps, liberté, bonheur, autrui |
+| 2022- | Dan Erickson, *Severance* | Liberté, individu/collectif, technique, travail |
+

@@ -119,6 +119,6 @@ Aldo Leopold, dans *A Sand County Almanac* (1949), propose une « éthique de la
 
 **Auteurs.** [[Auteurs/Arne Naess|Arne Næss]] (écologie profonde, écosophie) ; [[Auteurs/Murray Bookchin|Murray Bookchin]] (écologie sociale) ; [[Auteurs/Jonas|Hans Jonas]] (responsabilité, éthique de la nature) ; [[Auteurs/Bruno Latour|Bruno Latour]] (Gaïa, critique de la Nature) ; [[Auteurs/Philippe Descola|Philippe Descola]] (ontologies, nature/culture) ; [[Auteurs/Claude Lévi-Strauss|Claude Lévi-Strauss]] (structuralisme, nature/culture) ; [[Auteurs/André Gorz|André Gorz]] (écologie politique) ; [[Auteurs/Spinoza|Spinoza]] (immanence, nature naturante).
 
-**Concepts.** [[Concepts/Anthropocène|Anthropocène]] ; [[Concepts/Milieu associé|Milieu associé]] ; [[Concepts/Responsabilité|Responsabilité]] ; Physis (la nature comme principe) ; [[Concepts/Scientisme|Scientisme]] ; [[Concepts/Providence|Providence]] (nature et finalité).
+**Concepts.** [[Concepts/Anthropocène|Anthropocène]] ; [[Concepts/Milieu associé|Milieu associé]] ; [[Concepts/Responsabilité|Responsabilité]] ; [[Concepts/Physis|Physis]] (la nature comme principe) ; [[Concepts/Scientisme|Scientisme]] ; [[Concepts/Providence|Providence]] (nature et finalité).
 
 **Repères.** [[Repères/Nature - Culture|Nature / Culture]] ; [[Repères/Naturel - Artificiel|Naturel / Artificiel]] ; [[Repères/Fait - Valeur|Fait / Valeur]] ; [[Repères/Continu - Discontinu|Continu / Discontinu]] (seuils et perturbations).

@@ -39,4 +39,4 @@ Deux moments commandent la fiche.
 - [[Exemples/Le Doute de Cézanne (Merleau-Ponty)|Le Doute de Cézanne]] — contrepoint : le doute créateur qui fait œuvre, opposé au doute qui la défait.
 - [[Auteurs/Merleau-Ponty|Merleau-Ponty]] — la peinture comme tâche inachevée, la création comme recherche de « réalisation ».
 - [[Notions/Vérité|Vérité]] — vérité de l'œuvre : est-elle dans l'intention de l'artiste ou dans son apparaître ?
-- [[Auteurs/Balzac|Balzac]] — fiche à créer ; ce récit est un jalon de la pensée romantique de la création.
+- Balzac — fiche à créer ; ce récit est un jalon de la pensée romantique de la création.

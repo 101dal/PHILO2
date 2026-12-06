@@ -88,4 +88,4 @@ Ce faisant, Winckelmann rapporte l'esthétique à une **anthropologie historique
 - **Œuvres** : [[Œuvres/Poétique|Poétique]] (la question de l'imitation artistique), [[Œuvres/République|République]] (statut de l'image et de l'imitation).
 - **Concepts** : [[Concepts/Beau|Beau]], [[Concepts/Esthétique|Esthétique]], [[Concepts/Goût|Goût]], [[Concepts/Génie|Génie]], [[Concepts/Mimésis|Mimésis]], [[Concepts/Sublime|Sublime]] (le « grand style » et le sublime antique).
 - **Repères** : [[Repères/Imitation - Création|Imitation - Création]] (imiter les Anciens n'est pas copier).
-- **À créer** : fiches [[Auteurs/Goethe|Goethe]], [[Auteurs/Mengs|Mengs]] ; [[Concepts/Idéal|Idéal]], [[Concepts/Néoclassicisme|Néoclassicisme]].
+- **À créer** : fiches Goethe, Mengs ; Idéal, Néoclassicisme.

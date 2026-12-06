@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "fe2ea7356411c687",
+        "id": "18a3df25c169e624",
         "type": "tabs",
         "children": [
           {
-            "id": "2d1e9ab8b00e1f63",
+            "id": "b411bec69b6c4307",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Résumés de cours/Résumé - Etat et Justice.md",
+                "file": "Cours/Partie I — Le sujet/01 - Le sujet — conscience, inconscient, langage.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Résumé - Etat et Justice"
+              "title": "01 - Le sujet — conscience, inconscient, langage"
             }
           }
         ]
@@ -168,8 +168,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "2d1e9ab8b00e1f63",
+  "active": "b411bec69b6c4307",
   "lastOpenFiles": [
+    "Résumés de cours/Résumé - Etat et Justice.md",
+    "Cours/Partie II — La connaissance/02 - Connaître — vérité, science, raison.md",
+    "Cours/00 - Introduction — Penser par problèmes.md",
+    "Cours/Partie IV — La cité/04 - La cité — État, justice, religion.md",
+    "Cours/Partie I — Le sujet/01 - Le sujet — conscience, inconscient, langage.md",
+    "Cours/Partie III — L'action/03 - Agir — liberté, devoir, bonheur.md",
+    "Cours/Notions transversales/S2 - Désir.md",
+    "Cours/Notions transversales/S1 - Histoire.md",
+    "Cours/PLAN.md",
     "Cours/Cours - Etat et Justice.md",
     "Exemples/F for Fake (Welles).md",
     "Exemples/Antigone (Sophocle).md",
@@ -188,16 +197,7 @@
     "Œuvres/Surveiller et punir.md",
     "Œuvres/Le Geste et la Parole.md",
     "Œuvres/L'Homme unidimensionnel.md",
-    "Œuvres/L'Obsolescence de l'homme.md",
     "Œuvres/sedw0Cy0N",
-    "Œuvres/L'Évolution créatrice.md",
-    "Œuvres/La Technique et le temps 1.md",
-    "Œuvres/Le Principe responsabilité.md",
-    "Œuvres/Métaphysique (Aristote).md",
-    "Œuvres/Superintelligence.md",
-    "Œuvres/Le Système technicien.md",
-    "Œuvres/Protagoras.md",
-    "Œuvres/Cybernetics.md",
     "prompt_anki.txt",
     "prompt.txt",
     "Sans titre.base",

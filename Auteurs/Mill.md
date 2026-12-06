@@ -13,7 +13,7 @@ Philosophe, économiste et logicien britannique, figure centrale de l'utilitaris
 
 **Problème directeur** : comment fonder la morale et la politique sur le bonheur (héritage benthamien) sans réduire l'homme à la somme de ses plaisirs — c'est-à-dire comment sauver la **qualité** de la vie dans une doctrine de la **quantité** ?
 
-*Cf. [[Notions/Bonheur|Bonheur]], [[Notions/Justice|Justice]], [[Notions/Liberté|Liberté]], [[Notions/Devoir|Devoir]], [[Bentham]]*
+*Cf. [[Notions/Bonheur|Bonheur]], [[Notions/Justice|Justice]], [[Notions/Liberté|Liberté]], [[Notions/Devoir|Devoir]], [[Auteurs/Bentham|Bentham]]*
 
 ---
 
@@ -109,8 +109,8 @@ Le pragmatisme de **William James** (*Pragmatism*, 1907, conférence II — form
 
 ## 7. Relations et usage en dissertation
 
-- **Influences** : Bentham (maître puis objet de révision), Hume (utilité et sympathie — *cf. [[Hume]]*), les économistes classiques (Smith, Ricardo).
-- **Oppositions** : Kant (la morale du devoir contre la morale du bonheur — *cf. [[Kant]]*, [[Notions/Devoir|Devoir]]), Rawls, Nozick, Aristote (eudaimonia contre plaisir — *cf. [[Aristote]]*, [[Concepts/Eudaimonia|Eudaimonia]]).
+- **Influences** : Bentham (maître puis objet de révision), Hume (utilité et sympathie — *cf. [[Auteurs/Hume|Hume]]*), les économistes classiques (Smith, Ricardo).
+- **Oppositions** : Kant (la morale du devoir contre la morale du bonheur — *cf. [[Auteurs/Kant|Kant]]*, [[Notions/Devoir|Devoir]]), Rawls, Nozick, Aristote (eudaimonia contre plaisir — *cf. [[Auteurs/Aristote|Aristote]]*, [[Concepts/Eudaimonia|Eudaimonia]]).
 - **Notions** : [[Notions/Bonheur|Bonheur]] (hédonisme qualitatif), [[Notions/Justice|Justice]] (ch. V), [[Notions/Liberté|Liberté]] (harm principle), [[Notions/Devoir|Devoir]] (utilitarisme de la règle), [[Notions/Vérité|Vérité]] (distinction avec James).
 - **Concepts** : [[Concepts/Eudaimonia|Eudaimonia]], [[Concepts/Voile d'ignorance|Voile d'ignorance]] (critique rawlsienne).
-- **Auteurs** : [[Bentham]], [[Kant]], [[Hume]], [[Aristote]], [[Rousseau]] (tyrannie de la majorité).
+- **Auteurs** : [[Auteurs/Bentham|Bentham]], [[Auteurs/Kant|Kant]], [[Auteurs/Hume|Hume]], [[Auteurs/Aristote|Aristote]], [[Auteurs/Rousseau|Rousseau]] (tyrannie de la majorité).

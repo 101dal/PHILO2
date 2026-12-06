@@ -63,7 +63,7 @@ Un autre thème politique traverse l'œuvre : l'**écriture**, que la « leçon 
 
 ## 8. Réseau
 
-**Notions** : [[Notions/Nature|Nature]] (nature/culture, science du concret) · [[Notions/Histoire|Histoire]] (histoire stationnaire/cumulative, sociétés froides/chaudes) · [[Notions/Etat|État]] (chefferie sans pouvoir, débat avec Clastres) · [[Notions/Langage|Langage]] (modèle linguistique) · [[Notions/Raison|Raison]] (raison analytique / dialectique) · [[Notions/Science|Science]] (science du concret) · [[Notions/Temps|Temps]] · [[Notions/Liberté|Liberté]] (le sujet dissous par les structures).
+**Notions** : [[Notions/Nature|Nature]] (nature/culture, science du concret) · Histoire (histoire stationnaire/cumulative, sociétés froides/chaudes) · [[Notions/Etat|État]] (chefferie sans pouvoir, débat avec Clastres) · [[Notions/Langage|Langage]] (modèle linguistique) · [[Notions/Raison|Raison]] (raison analytique / dialectique) · [[Notions/Science|Science]] (science du concret) · [[Notions/Temps|Temps]] · [[Notions/Liberté|Liberté]] (le sujet dissous par les structures).
 
 **Auteurs** : [[Auteurs/Clastres|Clastres]] (élève critique : société contre l'État) · [[Auteurs/Sartre|Sartre]] (polémique « Histoire et dialectique ») · [[Auteurs/Rousseau|Rousseau]] (filiation revendiquée) · [[Auteurs/Marx|Marx]] (méthode, non philosophie de l'histoire) · [[Auteurs/Freud|Freud]] · [[Auteurs/Bourdieu|Bourdieu]] · [[Auteurs/Foucault|Foucault]] · [[Auteurs/Louis Althusser|Althusser]] (structuralismes voisins) · Marcel Mauss ⚠️ (fiche à créer).
 

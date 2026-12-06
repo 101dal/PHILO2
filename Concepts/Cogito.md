@@ -31,13 +31,13 @@ C'est une critique interne du cogito : sa valeur est sauve (condition de l'expé
 
 Husserl (*Méditations cartésiennes*, 1931) voit dans le cogito la découverte fondatrice de toute philosophie transcendantale : la réduction ramène à l'*ego cogito*. Mais il reproche à Descartes d'avoir délaissé sa découverte la plus profonde — ⚠️ À vérifier : Husserl parle du « petit résidu » cartésien, la substance pensante, qu'il faut dissoudre en **flux intentionnel** : tout *cogito* est conscience *de* quelque chose (*cogitatum*).
 
-Sartre (*La Transcendance de l'Ego*, 1936 ; *Être et le Néant*, 1943) radicalise : le moi n'est pas dans la conscience, il est objet construit pour la conscience. Il faut distinguer le **cogito préréflexif** (conscience de soi non-positionnelle, « être conscient de soi ») du cogito réflexif (« je me pense »). Le cogito sartrien s'élargit : il découvre non un moi substantiel mais une liberté néantissante — ce qui prépare la [[Mauvaise foi]].
+Sartre (*La Transcendance de l'Ego*, 1936 ; *Être et le Néant*, 1943) radicalise : le moi n'est pas dans la conscience, il est objet construit pour la conscience. Il faut distinguer le **cogito préréflexif** (conscience de soi non-positionnelle, « être conscient de soi ») du cogito réflexif (« je me pense »). Le cogito sartrien s'élargit : il découvre non un moi substantiel mais une liberté néantissante — ce qui prépare la [[Concepts/Mauvaise foi|Mauvaise foi]].
 
 ## Distinctions
 
 - **Cogito vs syllogisme** : intuition directe, non inférence déductive (Réponses aux secondes objections).
 - **« Je pense » cartésien vs « Je pense » kantien** : substance constatée vs simple forme de l'aperception.
-- **Cogito vs inconscient freudien** : si une part de la psyché échappe à la conscience, la certitude « je pense donc je suis » ne couvre que la conscience actuelle — c'est précisément la cible de [[Freud]] (l'inconscient rend le sujet non-transparent à lui-même) et de [[Auteurs/Nietzsche|Nietzsche]] (le « je » du « je pense » est une illusion grammaticale : *Par-delà bien et mal*, §17 — « une pensée vient quand "elle" veut, non quand "je" veux »).
+- **Cogito vs inconscient freudien** : si une part de la psyché échappe à la conscience, la certitude « je pense donc je suis » ne couvre que la conscience actuelle — c'est précisément la cible de [[Auteurs/Freud|Freud]] (l'inconscient rend le sujet non-transparent à lui-même) et de [[Auteurs/Nietzsche|Nietzsche]] (le « je » du « je pense » est une illusion grammaticale : *Par-delà bien et mal*, §17 — « une pensée vient quand "elle" veut, non quand "je" veux »).
 - **Cogito vs duplication humienne** : pour [[Auteurs/Hume|Hume]] (Traité, I, iv, 6), l'introspection ne découvre jamais de « moi » mais un faisceau de perceptions — le sujet est une fiction de l'imagination.
 
 ## Œuvres et passages
@@ -58,7 +58,7 @@ Sartre (*La Transcendance de l'Ego*, 1936 ; *Être et le Néant*, 1943) radicali
 
 ## Réseau
 
-[[Notions/Conscience]] · [[Notions/Raison]] · [[Notions/Vérité]] · [[Notions/Science]] · [[Mauvaise foi]] · [[Auteurs/Descartes|Descartes]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Hume|Hume]] · [[Husserl]] · [[Sartre]] · [[Freud]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Alètheia]] (autre fondement possible de la vérité, non-subjectif)
+[[Notions/Conscience]] · [[Notions/Raison]] · [[Notions/Vérité]] · [[Notions/Science]] · [[Concepts/Mauvaise foi|Mauvaise foi]] · [[Auteurs/Descartes|Descartes]] · [[Auteurs/Kant|Kant]] · [[Auteurs/Hume|Hume]] · [[Auteurs/Husserl|Husserl]] · [[Auteurs/Sartre|Sartre]] · [[Auteurs/Freud|Freud]] · [[Auteurs/Nietzsche|Nietzsche]] · [[Concepts/Alètheia|Alètheia]] (autre fondement possible de la vérité, non-subjectif)
 
 ## Utilisation à l'oral
 
