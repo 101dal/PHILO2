@@ -1,16 +1,16 @@
 # PLAN — Cours de philosophie
 
 ## État actuel
-- Dernier cours terminé : S3 — Autrui
+- Dernier cours terminé : S4 — Réel
 - Cours en cours : aucun
-- Prochain cours : S4 — Réel
-- Cours restants : 3 (S4, S5, 99)
+- Prochain cours : S5 — Imagination
+- Cours restants : 2 (S5, 99)
 
 ## Prochaine action
-- Cours : S4 — Réel
-- Fichier : `Cours/Notions transversales/S4 - Réel.md`
+- Cours : S5 — Imagination
+- Fichier : `Cours/Notions transversales/S5 - Imagination.md`
 - Statut : à faire
-- Commencer par : cartographie du problème (le critère du réel ; apparence et vérité ; fiction et virtualité), puis §1-2 avant rédaction continue.
+- Commencer par : cartographie du problème (l'image comme copie ou comme puissance ; fiction et création ; imaginaire individuel et collectif), puis §1-2 avant rédaction continue.
 
 ## Tableau de couverture
 | # | Cours | Notions | Statut | Fichier |
@@ -25,13 +25,14 @@
 | S1 | Histoire | Histoire | fait | `Cours/Notions transversales/S1 - Histoire.md` |
 | S2 | Désir | Désir | fait | `Cours/Notions transversales/S2 - Désir.md` |
 | S3 | Autrui | Autrui | fait | `Cours/Notions transversales/S3 - Autrui.md` |
-| S4 | Réel | Réel | à faire | `Cours/Notions transversales/S4 - Réel.md` |
+| S4 | Réel | Réel | fait | `Cours/Notions transversales/S4 - Réel.md` |
 | S5 | Imagination | Imagination | à faire | `Cours/Notions transversales/S5 - Imagination.md` |
 | 99 | Synthèse — les grands carrefours | les 17 notions + les 5 transversales | à faire | `Cours/99 - Synthèse — les grands carrefours.md` |
 
 ## Journal des runs
 | Date | Cours | Livré | Décisions | Reste à faire |
 |---|---|---|---|---|
+| 2026-12-06 | S4 — Réel | `Cours/Notions transversales/S4 - Réel.md` (7 150 mots ; 9 sections + lexique + repères) | Cinq thèses (résistance, construction, expérience, inaccessibilité, simulation) et quatre figures ; §3 enrichi de Lacan (le réel comme impossible) ; exemples : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias | S5, 99 |
 | 2026-12-06 | S3 — Autrui | `Cours/Notions transversales/S3 - Autrui.md` (7 800 mots ; 9 sections + lexique + repères) | Cinq thèses (alter ego, rival, visage, construction, médiation) et synthèse en quatre figures ; après revue : Descartes (jugement de ressemblance, non analogie), « cinq thèses », visage lévinassien non corporel, itinéraire de Wiesel (Buna), stade du miroir (1949), « méconnaissance » détachée de Hegel, coquilles (intercorporéité, dialogue, inférence, juridique, à Venise), dates de R.U.R. (Hradec Králové), Garcin, Portia/Balthasar, §1.2 élargi à la construction et à la médiation, §4.5 dédoublonné, §4.7 (Spivak, médiation), §5.4 réécrit (langage, travail, tolérance, corps, pitié, hospitalité), §5.6 et §6.1 dédoublonnés, §7.2 resserré, lexique complété (autrui, semblable, prochain, étranger), Ricœur 1990 ajouté | S4, S5, 99 |
 | 2026-11-22 | S2 — Désir | `Cours/Notions transversales/S2 - Désir.md` (8 100 mots ; 9 sections + lexique + repères) | Quatre figures du désir (manque, puissance, médiation, production sociale) et thèse de la tension relationnelle ; six thèses (manque, puissance, médiation, inconscient, social, éducable) ; après revue : Freud (*Wunsch*), formule de Lacan, *Persona*, Schopenhauer (art/compassion/ascèse), Spinoza (puissance d'agir), Marx/Baudrillard séparés, Frankfurt, Augustin, étymologie, Poros/Pénia, plan, distinctions, §3.4 et §3.6 dédoublonnés, §5.4 resserré, §6.1 dédoublonné, ajout de Bataille, Pascal, Kojève et Parfit | S3 à S5, 99 |
 | 2026-11-22 | S1 — Histoire | `Cours/Notions transversales/S1 - Histoire.md` (7 800 mots ; 9 sections + lexique + repères) | Triangle histoire/mémoire/récit ; six thèses (sens, non-sens, récit, science, mémoire, action) ; après revue : citation de Marx rétablie (*18 Brumaire*), fin de *La Grande Bellezza* corrigée, scène de Candide rectifiée (Lisbonne, Surinam, prix du sucre), Ubu (la trappe), dates de Popper (1945/1957), White séparé de Ricœur, antiquaire de Nietzsche, Halbwachs, citations de Rimbaud, cinq distinctions (ajout de sens/direction/fin), réponses aux objections complétées, §5.4 en relations réciproques, §6.1 dédoublonné, chronologie remise en ordre | S2 à S5, 99 |
@@ -45,11 +46,11 @@
 
 ## Dernier run
 - Date : 2026-12-06
-- Cours : S3 — Autrui
-- Fichier : `Cours/Notions transversales/S3 - Autrui.md`
+- Cours : S4 — Réel
+- Fichier : `Cours/Notions transversales/S4 - Réel.md`
 - Statut : fait
-- Notions traitées : Autrui (alter ego, rival, visage, construction sociale, médiation) ; altérité, reconnaissance (Hegel, Honneth, Taylor, Fraser, Ricœur), regard, visage, tiers, empathie, compassion, tolérance, hospitalité
-- Relations construites : autrui-conscience (reconnaissance et constitution du sujet) ; autrui-liberté (domination, non-domination) ; autrui-justice (le tiers, la mesure) ; puis langage, travail, politique, corps, pitié, hospitalité ; tableau autrui/conscience/justice
-- Exemples ajoutés : R.U.R., Les Lettres persanes, Le Marchand de Venise, Persona, La Nuit, Le smartphone, Ubu roi, Métropolis
-- Points à reprendre : Fanon, Beauvoir, Said et Spivak sont utilisés alors qu'ils n'ont pas de fiche dans le vault ; les références sont standard mais devront être recoupées si un cours sur l'altérité postcoloniale est ajouté ; au cours S4, ne pas réutiliser la triade connaissance/reconnaissance/responsabilité comme grille du réel
-- Prochaine action : rédiger le cours S4 (Réel)
+- Notions traitées : Réel (critère de résistance, construction, expérience vécue, inaccessibilité, simulation) ; apparence, phénomène, chose en soi, simulacre, fiction, virtuel, hyperréalité
+- Relations construites : réel-vérité (conformité et critère) ; réel-art (fiction, simulacre) ; réel-technique (virtuel, dispositifs) ; puis conscience, langage, temps, autrui, politique, religion ; tableau réel/vérité/fiction
+- Exemples ajoutés : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias
+- Points à reprendre : le cours laisse de côté Berkeley et Putnam (pas de fiches dans le vault), traités en référence standard ; la question du critère reste ouverte et devra être reliée à la synthèse 99
+- Prochaine action : rédiger le cours S5 (Imagination)
