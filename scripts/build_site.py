@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -26,13 +27,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ".site-src"
 
-PUBLIC_DIRS = ["Auteurs", "Concepts", "Exemples", "Notions", "Repères", "Œuvres"]
+PUBLIC_DIRS = ["Auteurs", "Concepts", "Cours", "Exemples", "Notions", "Repères", "Œuvres"]
 PUBLIC_FILES = ["Définitions.md"]
+
+#: Public folders that may exist without any published page yet.
+OPTIONAL_DIRS = {"Cours"}
 
 #: Display title for each staged section (slug -> title).
 SECTION_TITLES = {
     "auteurs": "Auteurs",
     "concepts": "Concepts",
+    "cours": "Cours",
     "exemples": "Exemples",
     "notions": "Notions",
     "oeuvres": "Œuvres",
@@ -113,19 +118,45 @@ def strip_front_matter(text: str) -> str:
     return text
 
 
-def collect_sources() -> list[Path]:
+def tracked_files() -> set[str] | None:
+    """Paths Git knows about, so local previews match the CI build."""
+    try:
+        result = subprocess.run(
+            ["git", "-c", "core.quotepath=false", "ls-files", "-z"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return {path for path in result.stdout.split("\0") if path}
+
+
+def collect_sources() -> tuple[list[Path], list[Path]]:
+    tracked = tracked_files()
     sources: list[Path] = []
+    untracked: list[Path] = []
     for name in PUBLIC_DIRS:
         directory = ROOT / name
         if not directory.is_dir():
+            if name in OPTIONAL_DIRS:
+                continue
             raise SystemExit(f"missing public folder: {name}")
-        sources.extend(sorted(p for p in directory.rglob("*.md")))
+        for path in sorted(directory.rglob("*.md")):
+            if tracked is not None and path.relative_to(ROOT).as_posix() not in tracked:
+                untracked.append(path)
+                continue
+            sources.append(path)
     for name in PUBLIC_FILES:
         path = ROOT / name
         if not path.is_file():
             raise SystemExit(f"missing public file: {name}")
+        if tracked is not None and path.relative_to(ROOT).as_posix() not in tracked:
+            untracked.append(path)
+            continue
         sources.append(path)
-    return sources
+    return sources, untracked
 
 
 def build_map(sources: list[Path]) -> dict[str, str]:
@@ -273,7 +304,7 @@ def transform_file(
 
 
 def main() -> int:
-    sources = collect_sources()
+    sources, untracked = collect_sources()
     mapping = build_map(sources)
     lowered, by_base = build_indexes(mapping)
 
@@ -323,9 +354,18 @@ def main() -> int:
         titles.setdefault(staged.split("/")[0], {})[staged] = title
 
     for folder, title in SECTION_TITLES.items():
+        (OUT / folder).mkdir(parents=True, exist_ok=True)
         (OUT / folder / ".pages").write_text(f"title: {title}\n", encoding="utf-8")
         entries = sorted(titles.get(folder, {}).items(), key=lambda item: item[1].lower())
-        lines = [f"# {title}", "", f"{len(entries)} fiches.", ""]
+        if entries:
+            lines = [f"# {title}", "", f"{len(entries)} fiches.", ""]
+        else:
+            lines = [
+                f"# {title}",
+                "",
+                "Aucune fiche publiée dans cette section pour l'instant.",
+                "",
+            ]
         letter = ""
         for staged, page_title in entries:
             initial = page_title[0].upper()
@@ -341,6 +381,7 @@ def main() -> int:
         "  - definitions.md\n"
         "  - auteurs\n"
         "  - concepts\n"
+        "  - cours\n"
         "  - exemples\n"
         "  - notions\n"
         "  - oeuvres\n"
@@ -359,7 +400,7 @@ def main() -> int:
         home.append(f"- **[{title}]({folder}/index.md)** — {counts[folder]} fiches")
     home += [
         "",
-        "D'autres fiches du vault (méthodologie, cours, archives) ne sont pas publiées ici.",
+        "D'autres fiches du vault (méthodologie, archives) ne sont pas publiées ici.",
         "",
     ]
     (OUT / "index.md").write_text("\n".join(home), encoding="utf-8")
@@ -372,6 +413,8 @@ def main() -> int:
     print(f"  unresolved targets:  {stats['unresolved']}")
     if stats["skipped"]:
         print(f"  non-markdown files ignored: {stats['skipped']}")
+    if untracked:
+        print(f"  untracked files skipped:    {len(untracked)}")
     return 0
 
 
