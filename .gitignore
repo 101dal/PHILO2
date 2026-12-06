@@ -8,3 +8,7 @@ AGENT.md
 CAMPAGNE.md
 TODO.md
 PROMPT_CAMPAGNE_OPTIMISE.txt
+
+# Generated site
+.site-src/
+site/
