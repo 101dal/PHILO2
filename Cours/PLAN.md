@@ -1,16 +1,15 @@
 # PLAN — Cours de philosophie
 
 ## État actuel
-- Dernier cours terminé : S5 — Imagination
+- Dernier cours terminé : 99 — Synthèse — les grands carrefours
 - Cours en cours : aucun
-- Prochain cours : 99 — Synthèse — les grands carrefours
-- Cours restants : 1 (99)
+- Prochain cours : aucun (série complète)
+- Cours restants : 0
 
 ## Prochaine action
-- Cours : 99 — Synthèse — les grands carrefours
-- Fichier : `Cours/99 - Synthèse — les grands carrefours.md`
-- Statut : à faire
-- Commencer par : relire les six cours notionnels et les cinq transversales, puis construire la carte des carrefours (liberté/déterminisme, vérité/fiction, individu/collectif, nature/technique, temps/éternité) avant rédaction continue.
+- Aucune obligation de production : la série est complète.
+- Relecture éventuelle : vérifier les points ouverts signalés dans le journal (critère du réel, critère de l'image, unité de la philosophie), et harmoniser les renvois entre cours.
+- Ne pas réécrire les cours faits sans demande explicite.
 
 ## Tableau de couverture
 | # | Cours | Notions | Statut | Fichier |
@@ -27,11 +26,12 @@
 | S3 | Autrui | Autrui | fait | `Cours/Notions transversales/S3 - Autrui.md` |
 | S4 | Réel | Réel | fait | `Cours/Notions transversales/S4 - Réel.md` |
 | S5 | Imagination | Imagination | fait | `Cours/Notions transversales/S5 - Imagination.md` |
-| 99 | Synthèse — les grands carrefours | les 17 notions + les 5 transversales | à faire | `Cours/99 - Synthèse — les grands carrefours.md` |
+| 99 | Synthèse — les grands carrefours | les 17 notions + les 5 transversales | fait | `Cours/99 - Synthèse — les grands carrefours.md` |
 
 ## Journal des runs
 | Date | Cours | Livré | Décisions | Reste à faire |
 |---|---|---|---|---|
+| 2026-12-06 | 99 — Synthèse — les grands carrefours | `Cours/99 - Synthèse — les grands carrefours.md` (11 385 mots ; 9 sections + lexique + repères) | Thèse de la synthèse comme cartographie des conditions, ni système ni somme ; trois propositions (chaque notion est un carrefour ; chaque tension devient question de conditions ; la synthèse est une décision) ; six moments (Platon, Aristote, Kant, Hegel, Kierkegaard-Nietzsche-Wittgenstein, Adorno-Deleuze-Ricœur) ; cinq figures (système, impossible, cartographie, traduction, décision) ; six carrefours et cinq transversales ; tableau des 17 notions ; huit exemples ; sortie finale | — |
 | 2026-12-06 | S5 — Imagination | `Cours/Notions transversales/S5 - Imagination.md` (12 580 mots ; 9 sections + lexique + repères) | Thèse de la « fonction de l'absent » et critère de la « tenue de l'image » ; trois régimes (présentification, fiction, institution) ; sept moments (Platon, Aristote, Hume, Kant, romantisme-Nietzsche-Bachelard, Sartre, Lacan-Castoriadis-Anderson) ; cinq thèses et cinq figures ; exemples : Chef-d'œuvre inconnu, Demoiselles d'Avignon, Dorian Gray, Pierre Ménard, La Jetée, Un jour sans fin, tableau périodique, Le Meilleur des mondes | 99 |
 | 2026-12-06 | S4 — Réel | `Cours/Notions transversales/S4 - Réel.md` (7 150 mots ; 9 sections + lexique + repères) | Cinq thèses (résistance, construction, expérience, inaccessibilité, simulation) et quatre figures ; §3 enrichi de Lacan (le réel comme impossible) ; exemples : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias | S5, 99 |
 | 2026-12-06 | S3 — Autrui | `Cours/Notions transversales/S3 - Autrui.md` (7 800 mots ; 9 sections + lexique + repères) | Cinq thèses (alter ego, rival, visage, construction, médiation) et synthèse en quatre figures ; après revue : Descartes (jugement de ressemblance, non analogie), « cinq thèses », visage lévinassien non corporel, itinéraire de Wiesel (Buna), stade du miroir (1949), « méconnaissance » détachée de Hegel, coquilles (intercorporéité, dialogue, inférence, juridique, à Venise), dates de R.U.R. (Hradec Králové), Garcin, Portia/Balthasar, §1.2 élargi à la construction et à la médiation, §4.5 dédoublonné, §4.7 (Spivak, médiation), §5.4 réécrit (langage, travail, tolérance, corps, pitié, hospitalité), §5.6 et §6.1 dédoublonnés, §7.2 resserré, lexique complété (autrui, semblable, prochain, étranger), Ricœur 1990 ajouté | S4, S5, 99 |
@@ -47,11 +47,11 @@
 
 ## Dernier run
 - Date : 2026-12-06
-- Cours : S5 — Imagination
-- Fichier : `Cours/Notions transversales/S5 - Imagination.md`
+- Cours : 99 — Synthèse — les grands carrefours
+- Fichier : `Cours/99 - Synthèse — les grands carrefours.md`
 - Statut : fait
-- Notions traitées : Imagination (fonction de l'absent, trois régimes : présentification, fiction, institution ; critère de la tenue de l'image) ; image, imaginaire, imaginaire social, fiction, illusion, hallucination, mimésis, schème, idée esthétique, sublime, simulacre, utopie
-- Relations construites : imagination-réel (présentification et hyperréalité) ; imagination-vérité/science (hypothèse, fiction utile, obstacle épistémologique) ; imagination-art (mimésis, catharsis, création) ; imagination-liberté (projet et divertissement) ; imagination-autrui/politique (imaginaire social, spectacle) ; imagination-temps (mémoire, récit, anticipation) ; tableau des relations
-- Exemples ajoutés : Le Chef-d'œuvre inconnu, Les Demoiselles d'Avignon, Le Portrait de Dorian Gray, Pierre Ménard, La Jetée, Un jour sans fin, le tableau périodique de Mendeleïev, Le Meilleur des mondes
-- Points à reprendre : la question du critère de l'image (ressemblance, fécondité, autonomie, tenue) reste ouverte et devra être reliée à la synthèse 99 ; le cours mobilise Husserl et Goodman en référence standard, sans fiches dédiées dans le vault
-- Prochaine action : rédiger le cours 99 (Synthèse — les grands carrefours)
+- Thèse traitée : la synthèse comme cartographie des conditions, ni système ni somme ; trois propositions (chaque notion est un carrefour ; chaque tension se convertit en question de conditions ; la synthèse est une décision) ; critère de la tenue
+- Relations construites : les six carrefours (sujet, connaissance, action, cité, monde, œuvre) ; les cinq transversales (histoire, désir, autrui, réel, imagination) ; tableau des 17 notions ; carte des conditions
+- Exemples ajoutés : la caverne, le canard-lapin, le dilemme du tramway, Les Demoiselles d'Avignon, Le Chef-d'œuvre inconnu, La Jetée, Le Meilleur des mondes, Un jour sans fin
+- Points à reprendre : la série est complète ; restent ouverts le critère du réel, le critère de l'image et la question de l'unité de la philosophie, signalés dans les sections 5.9 et 7.4
+- Prochaine action : aucune production obligatoire ; relecture d'ensemble possible, sans réécrire les cours faits
