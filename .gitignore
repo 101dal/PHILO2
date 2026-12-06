@@ -1,0 +1,10 @@
+# AI / tooling files — kept locally, never published
+.codegraph/
+.omo/
+.campagne_tmp/
+graphify-out/
+anki/
+AGENT.md
+CAMPAGNE.md
+TODO.md
+PROMPT_CAMPAGNE_OPTIMISE.txt
