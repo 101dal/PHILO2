@@ -89,7 +89,7 @@ Comme **mensonge** : la fiction est une tromperie, elle fait passer le faux pour
 
 Comme **exploration** : la fiction est un laboratoire, elle explore des possibles, elle met en scène des situations qui n'existent pas. C'est la conception aristotélicienne de la poésie : elle dit l'universel, le possible selon la vraisemblance, non le particulier réel. Et c'est la conception moderne de la littérature : la fiction nous fait éprouver ce que nous ne vivons pas.
 
-La fiction n'est donc pas l'ennemie du réel : elle est une manière de l'explorer, en le déplaçant. Mais elle peut aussi le remplacer : c'est le danger du simulacre.
+La fiction n'est pas le mensonge : le mensonge prétend être vrai, la fiction ne prétend pas l'être ; elle demande à être crue, non à être tenue pour un fait. La fiction n'est donc pas l'ennemie du réel : elle est une manière de l'explorer, en le déplaçant. Mais elle peut aussi le remplacer : c'est le danger du simulacre.
 
 ### 2.4 Quatre distinctions opératoires
 
