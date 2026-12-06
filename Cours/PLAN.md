@@ -1,16 +1,16 @@
 # PLAN — Cours de philosophie
 
 ## État actuel
-- Dernier cours terminé : S4 — Réel
+- Dernier cours terminé : S5 — Imagination
 - Cours en cours : aucun
-- Prochain cours : S5 — Imagination
-- Cours restants : 2 (S5, 99)
+- Prochain cours : 99 — Synthèse — les grands carrefours
+- Cours restants : 1 (99)
 
 ## Prochaine action
-- Cours : S5 — Imagination
-- Fichier : `Cours/Notions transversales/S5 - Imagination.md`
+- Cours : 99 — Synthèse — les grands carrefours
+- Fichier : `Cours/99 - Synthèse — les grands carrefours.md`
 - Statut : à faire
-- Commencer par : cartographie du problème (l'image comme copie ou comme puissance ; fiction et création ; imaginaire individuel et collectif), puis §1-2 avant rédaction continue.
+- Commencer par : relire les six cours notionnels et les cinq transversales, puis construire la carte des carrefours (liberté/déterminisme, vérité/fiction, individu/collectif, nature/technique, temps/éternité) avant rédaction continue.
 
 ## Tableau de couverture
 | # | Cours | Notions | Statut | Fichier |
@@ -26,12 +26,13 @@
 | S2 | Désir | Désir | fait | `Cours/Notions transversales/S2 - Désir.md` |
 | S3 | Autrui | Autrui | fait | `Cours/Notions transversales/S3 - Autrui.md` |
 | S4 | Réel | Réel | fait | `Cours/Notions transversales/S4 - Réel.md` |
-| S5 | Imagination | Imagination | à faire | `Cours/Notions transversales/S5 - Imagination.md` |
+| S5 | Imagination | Imagination | fait | `Cours/Notions transversales/S5 - Imagination.md` |
 | 99 | Synthèse — les grands carrefours | les 17 notions + les 5 transversales | à faire | `Cours/99 - Synthèse — les grands carrefours.md` |
 
 ## Journal des runs
 | Date | Cours | Livré | Décisions | Reste à faire |
 |---|---|---|---|---|
+| 2026-12-06 | S5 — Imagination | `Cours/Notions transversales/S5 - Imagination.md` (12 580 mots ; 9 sections + lexique + repères) | Thèse de la « fonction de l'absent » et critère de la « tenue de l'image » ; trois régimes (présentification, fiction, institution) ; sept moments (Platon, Aristote, Hume, Kant, romantisme-Nietzsche-Bachelard, Sartre, Lacan-Castoriadis-Anderson) ; cinq thèses et cinq figures ; exemples : Chef-d'œuvre inconnu, Demoiselles d'Avignon, Dorian Gray, Pierre Ménard, La Jetée, Un jour sans fin, tableau périodique, Le Meilleur des mondes | 99 |
 | 2026-12-06 | S4 — Réel | `Cours/Notions transversales/S4 - Réel.md` (7 150 mots ; 9 sections + lexique + repères) | Cinq thèses (résistance, construction, expérience, inaccessibilité, simulation) et quatre figures ; §3 enrichi de Lacan (le réel comme impossible) ; exemples : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias | S5, 99 |
 | 2026-12-06 | S3 — Autrui | `Cours/Notions transversales/S3 - Autrui.md` (7 800 mots ; 9 sections + lexique + repères) | Cinq thèses (alter ego, rival, visage, construction, médiation) et synthèse en quatre figures ; après revue : Descartes (jugement de ressemblance, non analogie), « cinq thèses », visage lévinassien non corporel, itinéraire de Wiesel (Buna), stade du miroir (1949), « méconnaissance » détachée de Hegel, coquilles (intercorporéité, dialogue, inférence, juridique, à Venise), dates de R.U.R. (Hradec Králové), Garcin, Portia/Balthasar, §1.2 élargi à la construction et à la médiation, §4.5 dédoublonné, §4.7 (Spivak, médiation), §5.4 réécrit (langage, travail, tolérance, corps, pitié, hospitalité), §5.6 et §6.1 dédoublonnés, §7.2 resserré, lexique complété (autrui, semblable, prochain, étranger), Ricœur 1990 ajouté | S4, S5, 99 |
 | 2026-11-22 | S2 — Désir | `Cours/Notions transversales/S2 - Désir.md` (8 100 mots ; 9 sections + lexique + repères) | Quatre figures du désir (manque, puissance, médiation, production sociale) et thèse de la tension relationnelle ; six thèses (manque, puissance, médiation, inconscient, social, éducable) ; après revue : Freud (*Wunsch*), formule de Lacan, *Persona*, Schopenhauer (art/compassion/ascèse), Spinoza (puissance d'agir), Marx/Baudrillard séparés, Frankfurt, Augustin, étymologie, Poros/Pénia, plan, distinctions, §3.4 et §3.6 dédoublonnés, §5.4 resserré, §6.1 dédoublonné, ajout de Bataille, Pascal, Kojève et Parfit | S3 à S5, 99 |
@@ -46,11 +47,11 @@
 
 ## Dernier run
 - Date : 2026-12-06
-- Cours : S4 — Réel
-- Fichier : `Cours/Notions transversales/S4 - Réel.md`
+- Cours : S5 — Imagination
+- Fichier : `Cours/Notions transversales/S5 - Imagination.md`
 - Statut : fait
-- Notions traitées : Réel (critère de résistance, construction, expérience vécue, inaccessibilité, simulation) ; apparence, phénomène, chose en soi, simulacre, fiction, virtuel, hyperréalité
-- Relations construites : réel-vérité (conformité et critère) ; réel-art (fiction, simulacre) ; réel-technique (virtuel, dispositifs) ; puis conscience, langage, temps, autrui, politique, religion ; tableau réel/vérité/fiction
-- Exemples ajoutés : Blow-Up, canard-lapin, F for Fake, La Jetée, Persona, smartphone, Le Procès, Ozymandias
-- Points à reprendre : le cours laisse de côté Berkeley et Putnam (pas de fiches dans le vault), traités en référence standard ; la question du critère reste ouverte et devra être reliée à la synthèse 99
-- Prochaine action : rédiger le cours S5 (Imagination)
+- Notions traitées : Imagination (fonction de l'absent, trois régimes : présentification, fiction, institution ; critère de la tenue de l'image) ; image, imaginaire, imaginaire social, fiction, illusion, hallucination, mimésis, schème, idée esthétique, sublime, simulacre, utopie
+- Relations construites : imagination-réel (présentification et hyperréalité) ; imagination-vérité/science (hypothèse, fiction utile, obstacle épistémologique) ; imagination-art (mimésis, catharsis, création) ; imagination-liberté (projet et divertissement) ; imagination-autrui/politique (imaginaire social, spectacle) ; imagination-temps (mémoire, récit, anticipation) ; tableau des relations
+- Exemples ajoutés : Le Chef-d'œuvre inconnu, Les Demoiselles d'Avignon, Le Portrait de Dorian Gray, Pierre Ménard, La Jetée, Un jour sans fin, le tableau périodique de Mendeleïev, Le Meilleur des mondes
+- Points à reprendre : la question du critère de l'image (ressemblance, fécondité, autonomie, tenue) reste ouverte et devra être reliée à la synthèse 99 ; le cours mobilise Husserl et Goodman en référence standard, sans fiches dédiées dans le vault
+- Prochaine action : rédiger le cours 99 (Synthèse — les grands carrefours)
